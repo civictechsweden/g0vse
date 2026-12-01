@@ -1,5 +1,43 @@
 [
     {
+        "title": "Privat-offentlig samverkan för ett starkare totalförsvar",
+        "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202668/",
+        "published": "2026-12-01",
+        "updated": null,
+        "types": [
+            "1324",
+            "1331"
+        ],
+        "senders": [
+            "1286"
+        ],
+        "summary": "I betänkandet Privat-offentlig samverkan för ett starkare totalförsvar (SOU 2026:68) lämnas ett antal förslag till åtgärder för att näringslivet i större utsträckning ska involveras i utvecklingen av det svenska totalförsvaret.",
+        "id": "SOU 2026:68",
+        "shortcuts": [
+            {
+                "name": "Pressmeddelande: Regeringen tog emot utredning om privat-offentlig samverkan i totalförsvaretWebb-TV",
+                "url": "/pressmeddelanden/2026/12/regeringen-tog-emot-utredning-om-privat-offentlig-samverkan-i-totalforsvaret/"
+            },
+            {
+                "name": "Statens offentliga utredningar",
+                "url": "/rattsliga-dokument/statens-offentliga-utredningar/"
+            }
+        ],
+        "attachments": [
+            {
+                "name": "Privat-offentlig samverkan för ett starkare totalförsvar, SOU 2026:68 (pdf 1 MB)",
+                "url": "/contentassets/205d23231c2047b7bebb30173b6e3a2b/privat-offentlig-samverkan-for-ett-starkare-totalforsvar-sou-202668.pdf"
+            }
+        ],
+        "categories": [
+            "2248",
+            "2703"
+        ],
+        "chains": [
+            "eb75779e32ae43f2"
+        ]
+    },
+    {
         "title": "Lyssna på barnet!",
         "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/11/sou-202666/",
         "published": "2026-11-05",

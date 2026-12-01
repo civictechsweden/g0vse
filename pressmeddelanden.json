@@ -1,5 +1,190 @@
 [
     {
+        "title": "Sjukvårdsministern bjuder in till pressträff om väntetidsdatabasen",
+        "url": "/pressmeddelanden/2026/12/sjukvardsministern-bjuder-in-till-presstraff-om-vantetidsdatabasen/",
+        "published": "2026-12-01",
+        "updated": null,
+        "types": [
+            "1334",
+            "1343"
+        ],
+        "senders": [
+            "2795",
+            "1292"
+        ],
+        "summary": "Onsdag den 2 december håller sjukvårdsminister Elisabet Lann och Socialstyrelsens generaldirektör Björn Eriksson en pressträff om väntetidsdatabasen.",
+        "id": null,
+        "shortcuts": [],
+        "attachments": [],
+        "categories": [
+            "1233"
+        ]
+    },
+    {
+        "title": "Regeringen tog emot utredning om privat-offentlig samverkan i totalförsvaret",
+        "url": "/pressmeddelanden/2026/12/regeringen-tog-emot-utredning-om-privat-offentlig-samverkan-i-totalforsvaret/",
+        "published": "2026-12-01",
+        "updated": null,
+        "types": [
+            "1334",
+            "1343"
+        ],
+        "senders": [
+            "2611",
+            "1286"
+        ],
+        "summary": "Utredare Charlotte Petri Gornitzka har slutrapporterat sitt arbete som nationell rådgivare för stärkt privat-offentlig samverkan i totalförsvaret genom att överlämna ett betänkande till Carl-Oskar Bohlin, minister för civilt försvar.",
+        "id": null,
+        "shortcuts": [
+            {
+                "name": "SOU 2026:68 Privat-offentlig samverkan för ett starkare totalförsvar",
+                "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202668/"
+            },
+            {
+                "name": "Pressmeddelande: Ny nationell rådgivare för stärkt privat-offentlig samverkan i totalförsvaret",
+                "url": "/pressmeddelanden/2024/06/ny-nationell-radgivare-for-starkt-privat-offentlig-samverkan-i-totalforsvaret/"
+            }
+        ],
+        "attachments": [
+            {
+                "name": "Presentationsbilder från pressträff den 1 december vid överlämning av betänkandet Privat-offentlig samverkan för ett starkare totalförsvar (pdf 756 kB)",
+                "url": "/globalassets/regeringen/dokument/forsvarsdepartementet/presentationsbilder-fran-presstraff/2026/presstraff-1-december/presentationsbilder-fran-presstraff-den-1-december-om-overlamning-av-betankandet-privat-offentlig-samverkan-for-ett-starkare-totalforsvar.pdf"
+            }
+        ],
+        "categories": [
+            "2248",
+            "2703"
+        ]
+    },
+    {
+        "title": "Regeringen ska analysera behovet av statligt engagemang i Stegra",
+        "url": "/pressmeddelanden/2026/11/regeringen-ska-analysera-behovet-av-statligt-engagemang-i-stegra/",
+        "published": "2026-11-30",
+        "updated": null,
+        "types": [
+            "1334"
+        ],
+        "senders": [
+            "2613",
+            "1285"
+        ],
+        "summary": "Regeringen ska analysera behovet av statligt engagemang i Stegra och därför har finansiella rådgivare anlitats. De ska analysera Stegra och bedöma om det finns ett behov av ett eventuellt utvidgat engagemang från staten, med anledning av bolagets ekonomiska situation.",
+        "id": null,
+        "shortcuts": [],
+        "attachments": [],
+        "categories": []
+    },
+    {
+        "title": "Socialminister Jakob Forssmed bjuder in till pressträff om tillgången till nya läkemedel",
+        "url": "/pressmeddelanden/2026/11/socialminister-jakob-forssmed-bjuder-in-till-presstraff-om-tillgangen-till-nya-lakemedel-i-en-foranderlig-omvarld/",
+        "published": "2026-11-30",
+        "updated": null,
+        "types": [
+            "1334",
+            "1343"
+        ],
+        "senders": [
+            "2616",
+            "1292"
+        ],
+        "summary": "Tisdag den 1 december kl. 11.30 redovisar Magnus Thyberg, generaldirektör vid Tandvårds- och läkemedelsförmånsverket (TLV), myndighetens uppdrag om hur det svenska prissättningssystemet för läkemedel påverkas av utvecklingen på den internationella läkemedelsmarknaden. I uppdraget har det bland annat ingått att analysera hur tillgången till kostnadseffektiva läkemedel inom läkemedelsförmånen skulle påverkas av en förändrad betalningsvilja för läkemedel.",
+        "id": null,
+        "shortcuts": [
+            {
+                "name": "Pressmeddelande: Regeringen ändrar TLV:s uppdrag – ska även analysera betalningsvilja för läkemedel",
+                "url": "/pressmeddelanden/2026/06/regeringen-andrar-tlvs-uppdrag--ska-aven-analysera-betalningsvilja-for-lakemedel/"
+            }
+        ],
+        "attachments": [
+            {
+                "name": "Presentationsbilder från pressträff den 1 december om tillgången till nya läkemedel (pdf 345 kB)",
+                "url": "/contentassets/3bb009d4b59a49d58f5250dc0fcdab08/presentationsbilder-fran-presstraff-den-1-december-om-tillgangen-till-nya-lakemedel.pdf"
+            }
+        ],
+        "categories": [
+            "1233"
+        ]
+    },
+    {
+        "title": "Pressträff om privat-offentlig samverkan i totalförsvaret",
+        "url": "/pressmeddelanden/2026/11/presstraff-om-privat-offentlig-samverkan-i-totalforsvaret/",
+        "published": "2026-11-30",
+        "updated": null,
+        "types": [
+            "1334",
+            "1343"
+        ],
+        "senders": [
+            "2611",
+            "1286"
+        ],
+        "summary": "Tisdag den 1 december kl. 9.00 bjuder minister för civilt försvar Carl-Oskar Bohlin in till en pressträff med Charlotte Petri Gornitzka, utredare och nationell rådgivare för stärkt privat-offentlig samverkan i totalförsvaret. Under pressträffen överlämnar den särskilda utredaren betänkandet Privat-offentlig samverkan för ett starkare totalförsvar till statsrådet Bohlin.",
+        "id": null,
+        "shortcuts": [],
+        "attachments": [
+            {
+                "name": "Presentationsbilder från pressträff den 1 december vid överlämning av betänkandet Privat-offentlig samverkan för ett starkare totalförsvar (pdf 756 kB)",
+                "url": "/globalassets/regeringen/dokument/forsvarsdepartementet/presentationsbilder-fran-presstraff/2026/presstraff-1-december/presentationsbilder-fran-presstraff-den-1-december-om-overlamning-av-betankandet-privat-offentlig-samverkan-for-ett-starkare-totalforsvar.pdf"
+            }
+        ],
+        "categories": [
+            "2248",
+            "2703"
+        ]
+    },
+    {
+        "title": "Möte i Finansiella stabilitetsrådet 7 december",
+        "url": "/pressmeddelanden/2026/11/mote-i-finansiella-stabilitetsradet-7-december/",
+        "published": "2026-11-30",
+        "updated": null,
+        "types": [
+            "1334"
+        ],
+        "senders": [
+            "2623",
+            "1285"
+        ],
+        "summary": "Måndag den 7 december träffas företrädare för regeringen, Riksbanken, Finansinspektionen, samt Riksgälden för ett möte i Finansiella stabilitetsrådet. Efter mötet är finansmarknadsministern tillgänglig för frågor från media.",
+        "id": null,
+        "shortcuts": [],
+        "attachments": [],
+        "categories": [
+            "1231",
+            "2717"
+        ]
+    },
+    {
+        "title": "Benjamin Dousa deltar i möte med EU:s handelsministrar",
+        "url": "/pressmeddelanden/2026/11/benjamin-dousa-deltar-i-mote-med-eus-handelsministrar/",
+        "published": "2026-11-30",
+        "updated": null,
+        "types": [
+            "1334"
+        ],
+        "senders": [
+            "2756",
+            "1295"
+        ],
+        "summary": "I dag, måndagen den 30 november, deltar utrikeshandelsminister Benjamin Dousa i ett möte med EU:s handelsministrar (FAC handel) i Bryssel. På dagordningen står ekonomisk säkerhet samt handelsrelationen med USA och CPTPP-länderna.",
+        "id": null,
+        "shortcuts": [
+            {
+                "name": "Kommenterad dagordning inför rådets möte den 30 november 2026",
+                "url": "/kommenterade-dagordningar/2026/11/kommenterad-dagordning-infor-radet-for-utrikes-fragor-handel-den-30-november-2026/"
+            },
+            {
+                "name": "Om mötet och de viktigaste resultaten på ministerrådets webbplats- extern webbplats,",
+                "url": "https://www.consilium.europa.eu/sv/meetings/fac/2026/11/30/"
+            }
+        ],
+        "attachments": [],
+        "categories": [
+            "1235",
+            "2211",
+            "1012"
+        ]
+    },
+    {
         "title": "Regeringen ger grönt ljus till användning av svävare vid sjöräddning och sjuktransporter till sjöss",
         "url": "/pressmeddelanden/2026/11/regeringen-ger-gront-ljus-till-anvandning-av-svavare-vid-sjoraddning-och-sjuktransporter-till-sjoss/",
         "published": "2026-11-27",

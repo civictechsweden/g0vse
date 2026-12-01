@@ -176074,6 +176074,37 @@
                 }
             ]
         },
+        "eb75779e32ae43f2": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/kommittedirektiv/2024/08/dir.-202465"
+                                        }
+                                    ],
+                                    "type": "1327"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202668/"
+                                        }
+                                    ],
+                                    "type": "1331"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
+                }
+            ]
+        },
         "eb7bd41a0662c907": {
             "phases": [
                 {
