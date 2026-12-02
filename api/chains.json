@@ -147839,6 +147839,24 @@
                         }
                     ],
                     "ongoing": false
+                },
+                {
+                    "name": "Förhandling och beslut inom EU",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/kommenterade-dagordningar/2026/12/kommenterad-dagordning-radet-for-ekonomiska-och-finansiella-fragor-den-11-december-2026/"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
                 }
             ]
         },

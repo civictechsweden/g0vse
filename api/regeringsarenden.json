@@ -1,5 +1,1429 @@
 [
     {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Arbetsmarknadsdepartementet",
+        "minister": "Nina Larsson",
+        "title": "Riksdagsskrivelse 2026/27:29 med överlämnande av Arbetsmarknadsutskottets betänkande Riksrevisionens rapport om statens arbete för att motverka risker för etnisk diskriminering vid myndigheters beslut (bet. 2026/27:AU3)",
+        "agenda_number": "II:1",
+        "journal_ids": [
+            "A2026/01078"
+        ],
+        "responsible_official": "Johanna Johnsson",
+        "meeting_date": "2026-12-03",
+        "department_code": "1284",
+        "minister_code": "2784"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Finansdepartementet",
+        "minister": "Elisabeth Svantesson",
+        "title": "Anställning som departementsråd i Regeringskansliet",
+        "agenda_number": "I:1",
+        "journal_ids": [
+            "HR2026/01804"
+        ],
+        "responsible_official": "Johan Ndure",
+        "meeting_date": "2026-12-03",
+        "department_code": "1285",
+        "minister_code": "2613"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Finansdepartementet",
+        "minister": "Elisabeth Svantesson",
+        "title": "Utfärdande av lag om skatteavtal mellan Sverige och Nederländerna (rskr. 2026/27:36)",
+        "agenda_number": "I:2",
+        "journal_ids": [
+            "Fi2026/02194"
+        ],
+        "responsible_official": "Niklas Ekstrand",
+        "meeting_date": "2026-12-03",
+        "department_code": "1285",
+        "minister_code": "2613"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Finansdepartementet",
+        "minister": "Elisabeth Svantesson",
+        "title": "Underrättelse om godkännande av skatteavtalet mellan Sverige och Nederländerna",
+        "agenda_number": "I:3",
+        "journal_ids": [
+            "Fi2026/02194"
+        ],
+        "responsible_official": "Niklas Ekstrand",
+        "meeting_date": "2026-12-03",
+        "department_code": "1285",
+        "minister_code": "2613"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Finansdepartementet",
+        "minister": "Erik Slottner",
+        "title": "Sveriges justerade färdplan för EU:s digitala decennium",
+        "agenda_number": "III:1",
+        "journal_ids": [
+            "Fi2026/"
+        ],
+        "responsible_official": "Johan Ndure",
+        "meeting_date": "2026-12-03",
+        "department_code": "1285",
+        "minister_code": "2614"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Försvarsdepartementet",
+        "minister": "Carl-Oskar Bohlin",
+        "title": "Framställning från Myndigheten för civilt försvar om förlängd tid för uppdrag om vägvalsstyrning för farligt gods på järnväg",
+        "agenda_number": "II:1",
+        "journal_ids": [
+            "Fö2026/01662"
+        ],
+        "responsible_official": "Carin Bratt",
+        "meeting_date": "2026-12-03",
+        "department_code": "1286",
+        "minister_code": "2611"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Försvarsdepartementet",
+        "minister": "Carl-Oskar Bohlin",
+        "title": "Utfärdande av lagar (rskr. 2026/27:40)\na) lag (2026:000) om motståndskraft hos kritiska verksamhetsutövare\nb) lag om ändring i cybersäkerhetslagen (2025:1506)",
+        "agenda_number": "II:2",
+        "journal_ids": [
+            "Fö2024/01550",
+            "Fö2026/01684",
+            "Fö2026/"
+        ],
+        "responsible_official": "Samuel Rudvall",
+        "meeting_date": "2026-12-03",
+        "department_code": "1286",
+        "minister_code": "2611"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Försvarsdepartementet",
+        "minister": "Carl-Oskar Bohlin",
+        "title": "Förordningar\na) förordning (2026:000) om motståndskraft hos kritiska verksamhetsutövare\nb) förordning (2026:000) om ändring i förordningen (2008:1002) med instruktion för Myndigheten för civilt försvar\nc) förordning (2026:000) om ändring i cybersäkerhetsförordningen (2025:1507)\nd) förordning (2026:000) om ändring i förordningen (2026:2097) om ändring i cybersäkerhetsförordningen (2025:1507)",
+        "agenda_number": "II:3",
+        "journal_ids": [
+            "Fö2024/01550",
+            "Fö2026/"
+        ],
+        "responsible_official": "Samuel Rudvall",
+        "meeting_date": "2026-12-03",
+        "department_code": "1286",
+        "minister_code": "2611"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Försvarsdepartementet",
+        "minister": "Carl-Oskar Bohlin",
+        "title": "Ändring av regleringsbrev för budgetåret 2026 avseende Myndigheten för civilt försvar",
+        "agenda_number": "II:4",
+        "journal_ids": [
+            "Fö2026/"
+        ],
+        "responsible_official": "Carin Bratt",
+        "meeting_date": "2026-12-03",
+        "department_code": "1286",
+        "minister_code": "2611"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Försvarsdepartementet",
+        "minister": "Pål Jonson",
+        "title": "Framställning från Försvarsmakten om förlängd placering som försvarsattaché i London (Storbritannien) med sidoackreditering till Irland",
+        "agenda_number": "I:1",
+        "journal_ids": [
+            "Fö2026/"
+        ],
+        "responsible_official": "Carin Bratt",
+        "meeting_date": "2026-12-03",
+        "department_code": "1286",
+        "minister_code": "2627"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Försvarsdepartementet",
+        "minister": "Pål Jonson",
+        "title": "Ändring av regleringsbrev för budgetåret 2026 avseende Myndigheten för totalförsvarsanalys",
+        "agenda_number": "I:2",
+        "journal_ids": [
+            "Fö2026/"
+        ],
+        "responsible_official": "Carin Bratt",
+        "meeting_date": "2026-12-03",
+        "department_code": "1286",
+        "minister_code": "2627"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Försvarsdepartementet",
+        "minister": "Pål Jonson",
+        "title": "Uppdrag till Försvarsmakten att bidra finansiellt till Natos initiativ för försvars- och säkerhetskapacitetsuppbyggnad",
+        "agenda_number": "I:3",
+        "journal_ids": [
+            "Fö2026/"
+        ],
+        "responsible_official": "Carin Bratt",
+        "meeting_date": "2026-12-03",
+        "department_code": "1286",
+        "minister_code": "2627"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Försvarsdepartementet",
+        "minister": "Pål Jonson",
+        "title": "Regeringens proposition\nUtökat skydd för vissa civila vapentransporter",
+        "agenda_number": "I:4",
+        "journal_ids": [
+            "Fö2017/01366",
+            "Fö2017/01375",
+            "Fö2024/01307",
+            "Fö2026/00252",
+            "Fö2026/"
+        ],
+        "responsible_official": "Samuel Rudvall",
+        "meeting_date": "2026-12-03",
+        "department_code": "1286",
+        "minister_code": "2627"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Försvarsdepartementet",
+        "minister": "Pål Jonson",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:5",
+        "journal_ids": [
+            "Fö2026/01593"
+        ],
+        "responsible_official": "Carin Bratt",
+        "meeting_date": "2026-12-03",
+        "department_code": "1286",
+        "minister_code": "2627"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Försvarsdepartementet",
+        "minister": "Pål Jonson",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:6",
+        "journal_ids": [
+            "Fö2026/01594"
+        ],
+        "responsible_official": "Carin Bratt",
+        "meeting_date": "2026-12-03",
+        "department_code": "1286",
+        "minister_code": "2627"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Försvarsdepartementet",
+        "minister": "Pål Jonson",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:7",
+        "journal_ids": [
+            "Fö2026/01595"
+        ],
+        "responsible_official": "Carin Bratt",
+        "meeting_date": "2026-12-03",
+        "department_code": "1286",
+        "minister_code": "2627"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Ansökan om nåd i brottmål",
+        "agenda_number": "I:1",
+        "journal_ids": [
+            "JUBC2026/00597"
+        ],
+        "responsible_official": "Mattias Larsson",
+        "meeting_date": "2026-12-03",
+        "department_code": "1287",
+        "minister_code": "2615"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Förordning om ändring i offentlighets- och sekretessförordningen (2009:641)",
+        "agenda_number": "I:10",
+        "journal_ids": [
+            "Ju2026/02464",
+            "Ju2026/"
+        ],
+        "responsible_official": "Mattias Larsson",
+        "meeting_date": "2026-12-03",
+        "department_code": "1287",
+        "minister_code": "2615"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Regeringens skrivelse\n2026 års redogörelse för tillämpningen av lagen om särskild kontroll av vissa utlänningar",
+        "agenda_number": "I:11",
+        "journal_ids": [
+            "Ju2026/01091",
+            "Ju2026/"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-03",
+        "department_code": "1287",
+        "minister_code": "2615"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:12",
+        "journal_ids": [
+            "Ju2026/02399"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-03",
+        "department_code": "1287",
+        "minister_code": "2615"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:13",
+        "journal_ids": [
+            "Ju2026/02403"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-03",
+        "department_code": "1287",
+        "minister_code": "2615"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Anmälningar mot justitiekanslern m.m.",
+        "agenda_number": "I:14",
+        "journal_ids": [
+            "Ju2026/02109"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-03",
+        "department_code": "1287",
+        "minister_code": "2615"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Ansökan om nåd i brottmål",
+        "agenda_number": "I:2",
+        "journal_ids": [
+            "JUBC2026/00382"
+        ],
+        "responsible_official": "Mattias Larsson",
+        "meeting_date": "2026-12-03",
+        "department_code": "1287",
+        "minister_code": "2615"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Ansökan om överförande av straffverkställighet till Republiken Uzbekistan",
+        "agenda_number": "I:3",
+        "journal_ids": [
+            "JUBC2026/00471"
+        ],
+        "responsible_official": "Mattias Larsson",
+        "meeting_date": "2026-12-03",
+        "department_code": "1287",
+        "minister_code": "2615"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Ansökan om tillstånd enligt 31 § lagen (1963:583) om avveckling av fideikommiss att till aktiebolag tillskjuta fast och lös egendom",
+        "agenda_number": "I:4",
+        "journal_ids": [
+            "Ju2026/00416"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-03",
+        "department_code": "1287",
+        "minister_code": "2615"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Begäran att få ta del av handlingar",
+        "agenda_number": "I:5",
+        "journal_ids": [
+            "Ju2026/01590"
+        ],
+        "responsible_official": "Mattias Larsson",
+        "meeting_date": "2026-12-03",
+        "department_code": "1287",
+        "minister_code": "2615"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utfärdande av lagar (rskr. 2026/27:40)\na) lag om ändring i lagen (1998:620) om belastningsregister\nb) lag om ändring i offentlighets- och sekretesslagen (2009:400)\nc) lag om ändring i säkerhetsskyddslagen (2018:585)",
+        "agenda_number": "I:6",
+        "journal_ids": [
+            "Ju2026/02581"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-03",
+        "department_code": "1287",
+        "minister_code": "2615"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Förordning om ändring i förordningen (2026:1899) om ändring i förordningen (1999:1134) om belastningsregister",
+        "agenda_number": "I:7",
+        "journal_ids": [
+            "Ju2026/"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-03",
+        "department_code": "1287",
+        "minister_code": "2615"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Förordningar\na) förordning om ändring i förordningen (1990:415) om tillstånd till införsel av vissa farliga föremål\nb) förordning om ändring i vapenförordningen (2026:409)",
+        "agenda_number": "I:8",
+        "journal_ids": [
+            "Ju2026/"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-03",
+        "department_code": "1287",
+        "minister_code": "2615"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Förordning om ändring i förordningen (2017:504) om internationellt polisiärt samarbete",
+        "agenda_number": "I:9",
+        "journal_ids": [
+            "Ju2026/"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-03",
+        "department_code": "1287",
+        "minister_code": "2615"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Klimat- och näringslivsdepartementet",
+        "minister": "Ebba Busch",
+        "title": "Entledigande och förordnande i Fjärrvärmenämnden vid Energimyndigheten",
+        "agenda_number": "I:1",
+        "journal_ids": [
+            "KN2026/02254"
+        ],
+        "responsible_official": "Maria Åhrling",
+        "meeting_date": "2026-12-03",
+        "department_code": "1291",
+        "minister_code": "2612"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Klimat- och näringslivsdepartementet",
+        "minister": "Ebba Busch",
+        "title": "Ändring av regleringsbrev för budgetåret 2026 avseende Elsäkerhetsverket",
+        "agenda_number": "I:2",
+        "journal_ids": [
+            "KN2026/"
+        ],
+        "responsible_official": "Maria Åhrling",
+        "meeting_date": "2026-12-03",
+        "department_code": "1291",
+        "minister_code": "2612"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Klimat- och näringslivsdepartementet",
+        "minister": "Ebba Busch",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:3",
+        "journal_ids": [
+            "KN2026/02095"
+        ],
+        "responsible_official": "Maria Åhrling",
+        "meeting_date": "2026-12-03",
+        "department_code": "1291",
+        "minister_code": "2612"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Klimat- och näringslivsdepartementet",
+        "minister": "Ebba Busch",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:4",
+        "journal_ids": [
+            "KN2026/02097"
+        ],
+        "responsible_official": "Maria Åhrling",
+        "meeting_date": "2026-12-03",
+        "department_code": "1291",
+        "minister_code": "2612"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Klimat- och näringslivsdepartementet",
+        "minister": "Ebba Busch",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:5",
+        "journal_ids": [
+            "KN2026/02096"
+        ],
+        "responsible_official": "Maria Åhrling",
+        "meeting_date": "2026-12-03",
+        "department_code": "1291",
+        "minister_code": "2612"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Klimat- och näringslivsdepartementet",
+        "minister": "Romina Pourmokhtari",
+        "title": "Förordnande i Miljöprövningsdelegationen inom Länsstyrelsen i Hallands län",
+        "agenda_number": "II:1",
+        "journal_ids": [
+            "KN2026/02193"
+        ],
+        "responsible_official": "Maria Åhrling",
+        "meeting_date": "2026-12-03",
+        "department_code": "1291",
+        "minister_code": "2628"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Klimat- och näringslivsdepartementet",
+        "minister": "Romina Pourmokhtari",
+        "title": "Förordnande i Miljöprövningsdelegationen inom Länsstyrelsen i Västerbottens län",
+        "agenda_number": "II:2",
+        "journal_ids": [
+            "KN2026/02198"
+        ],
+        "responsible_official": "Maria Åhrling",
+        "meeting_date": "2026-12-03",
+        "department_code": "1291",
+        "minister_code": "2628"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Klimat- och näringslivsdepartementet",
+        "minister": "Romina Pourmokhtari",
+        "title": "Förordning om ändring i förordningen (2020:1180) om vissa utsläpp av växthusgaser",
+        "agenda_number": "II:3",
+        "journal_ids": [
+            "KN2026/00822",
+            "KN2026/"
+        ],
+        "responsible_official": "Pontus Söderström",
+        "meeting_date": "2026-12-03",
+        "department_code": "1291",
+        "minister_code": "2628"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Klimat- och näringslivsdepartementet",
+        "minister": "Romina Pourmokhtari",
+        "title": "Regeringens skrivelse\nSveriges genomförande av Agenda 2030",
+        "agenda_number": "II:4",
+        "journal_ids": [
+            "KN2026/"
+        ],
+        "responsible_official": "Maria Åhrling",
+        "meeting_date": "2026-12-03",
+        "department_code": "1291",
+        "minister_code": "2628"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Kulturdepartementet",
+        "minister": "Parisa Liljestrand",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:1",
+        "journal_ids": [
+            "Ku2026/00792"
+        ],
+        "responsible_official": "Ida Wettervik",
+        "meeting_date": "2026-12-03",
+        "department_code": "1288",
+        "minister_code": "2624"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Kulturdepartementet",
+        "minister": "Parisa Liljestrand",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:2",
+        "journal_ids": [
+            "Ku2026/00793"
+        ],
+        "responsible_official": "Ida Wettervik",
+        "meeting_date": "2026-12-03",
+        "department_code": "1288",
+        "minister_code": "2624"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Kulturdepartementet",
+        "minister": "Parisa Liljestrand",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:3",
+        "journal_ids": [
+            "Ku2026/00794"
+        ],
+        "responsible_official": "Ida Wettervik",
+        "meeting_date": "2026-12-03",
+        "department_code": "1288",
+        "minister_code": "2624"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Kulturdepartementet",
+        "minister": "Parisa Liljestrand",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:4",
+        "journal_ids": [
+            "Ku2026/00795"
+        ],
+        "responsible_official": "Ida Wettervik",
+        "meeting_date": "2026-12-03",
+        "department_code": "1288",
+        "minister_code": "2624"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Kulturdepartementet",
+        "minister": "Parisa Liljestrand",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:5",
+        "journal_ids": [
+            "Ku2026/00796"
+        ],
+        "responsible_official": "Ida Wettervik",
+        "meeting_date": "2026-12-03",
+        "department_code": "1288",
+        "minister_code": "2624"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Andreas Carlson",
+        "title": "Överklagande av Länsstyrelsen i Jämtlands läns beslut i fråga om avlägsnande av vägbelysningsstolpar i Albacken, Bräcke kommun",
+        "agenda_number": "II:1",
+        "journal_ids": [
+            "LI2026/01426"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2608"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Andreas Carlson",
+        "title": "Överklagande av Länsstyrelsen i Jämtlands läns beslut i fråga om avlägsnande av vägbelysningsstolpar i Rönnöfors, Krokoms kommun",
+        "agenda_number": "II:2",
+        "journal_ids": [
+            "LI2026/01425"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2608"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Andreas Carlson",
+        "title": "Överklagande av Transportstyrelsens beslut om avvisning av begäran om tolkning av bemanningsregler",
+        "agenda_number": "II:3",
+        "journal_ids": [
+            "LI2026/01829"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2608"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Andreas Carlson",
+        "title": "Framställning från Trafikverket om undantag från järnvägsmarknadsförordningens bestämmelser för att tidigarelägga nedläggning av plattformar på trafikplats Storlien, bandel 221 i Åre kommun, Jämtlands län",
+        "agenda_number": "II:4",
+        "journal_ids": [
+            "LI2026/01809"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2608"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Andreas Carlson",
+        "title": "Utfärdande av lagar (rskr. 2026/27:31)\na) lag om ändring i plan- och bygglagen (2010:900)\nb) lag om ändring i lagen (2021:787) om klimatdeklaration för byggnader",
+        "agenda_number": "II:5",
+        "journal_ids": [
+            "LI2026/"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2608"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Andreas Carlson",
+        "title": "Förordning om ändring i vägmärkesförordningen (2007:90)",
+        "agenda_number": "II:6",
+        "journal_ids": [
+            "LI2026/01197",
+            "LI2026/"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2608"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Andreas Carlson",
+        "title": "Förordning om ändring i förordningen (2026:1412) om ändring i förordningen (2010:185) med instruktion för Trafikverket",
+        "agenda_number": "II:7",
+        "journal_ids": [
+            "LI2026/"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2608"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Andreas Carlson",
+        "title": "Framställning från Boverket om förlängd tid för uppdraget att utvärdera och utveckla vägledning för geoteknisk säkerhet i fysisk planering",
+        "agenda_number": "II:8",
+        "journal_ids": [
+            "LI2025/01271",
+            "LI2025/01562",
+            "LI2026/02005"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2608"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Andreas Carlson",
+        "title": "Framställning från Trafikverket om förlängd tid för uppdraget att redovisa uppdaterad kostnadsutveckling för Västsvenska paketet",
+        "agenda_number": "II:9",
+        "journal_ids": [
+            "LI2026/01955"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2608"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Peter Kullgren",
+        "title": "Ansökan om förvärv av markområde på fastigheten Högvålen 7:1 i Härjedalens kommun, Jämtlands län",
+        "agenda_number": "I:1",
+        "journal_ids": [
+            "LI2025/00225"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2626"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Peter Kullgren",
+        "title": "Begäran att få ta del av handlingar",
+        "agenda_number": "I:2",
+        "journal_ids": [
+            "LI2026/01901"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2626"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Peter Kullgren",
+        "title": "Uppdrag till Länsstyrelsen i Jämtlands län, Länsstyrelsen i Norrbottens län, Länsstyrelsen i Västerbottens län och Tillväxtverket att förbereda för att vara förvaltande myndigheter för kapitel i Interregplanen för perioden 2028–2034",
+        "agenda_number": "I:3",
+        "journal_ids": [
+            "LI2026/"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2626"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Peter Kullgren",
+        "title": "Erbjudande till Gotlands kommun, Region Gävleborg, Region Stockholm, Region Sörmland, Region Uppsala, Region Västmanland, Region Örebro län och Region Östergötland att ta fram förslag till kapitel för det gränsregionala samarbetsområdet Mellersta Östersjön i Interregplanen för perioden 2028–2034",
+        "agenda_number": "I:4",
+        "journal_ids": [
+            "LI2026/"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2626"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Peter Kullgren",
+        "title": "Erbjudande till Region Blekinge, Region Kalmar län, Region Kronoberg och Region Skåne att ta fram förslag till kapitel för det gränsregionala samarbetsområdet Södra Östersjön (South Baltic) i Interregplanen för perioden 2028–2034",
+        "agenda_number": "I:5",
+        "journal_ids": [
+            "LI2026/"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2626"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Peter Kullgren",
+        "title": "Erbjudande till Region Norrbotten, Region Västerbotten och Region Västernorrland att ta fram förslag till kapitel för det gränsregionala samarbetsområdet för Sverige-Finland-Norge (Aurora) i Interregplanen för perioden 2028–2034",
+        "agenda_number": "I:6",
+        "journal_ids": [
+            "LI2026/"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2626"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Peter Kullgren",
+        "title": "Erbjudande till Region Halland, Region Skåne och Västra Götalandsregionen att ta fram förslag till kapitel för det gränsregionala samarbetsområdet Öresund-Kattegatt-Skagerrak i Interregplanen för perioden 2028–2034",
+        "agenda_number": "I:7",
+        "journal_ids": [
+            "LI2026/"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2626"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Peter Kullgren",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:8",
+        "journal_ids": [
+            "LI2026/01920"
+        ],
+        "responsible_official": "Fredrik Ahlén",
+        "meeting_date": "2026-12-03",
+        "department_code": "2425",
+        "minister_code": "2626"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Socialdepartementet",
+        "minister": "Anna Tenje",
+        "title": "Förordnande i styrelsen för Försäkringskassan",
+        "agenda_number": "IV:1",
+        "journal_ids": [
+            "S2026/"
+        ],
+        "responsible_official": "David Oredsson",
+        "meeting_date": "2026-12-03",
+        "department_code": "1292",
+        "minister_code": "2609"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Socialdepartementet",
+        "minister": "Elisabet Lann",
+        "title": "Förordnande i Nationella vårdkompetensrådet",
+        "agenda_number": "II:1",
+        "journal_ids": [
+            "S2026/"
+        ],
+        "responsible_official": "David Oredsson",
+        "meeting_date": "2026-12-03",
+        "department_code": "1292",
+        "minister_code": "2795"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Socialdepartementet",
+        "minister": "Elisabet Lann",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "II:2",
+        "journal_ids": [
+            "S2026/"
+        ],
+        "responsible_official": "Dan Leeman",
+        "meeting_date": "2026-12-03",
+        "department_code": "1292",
+        "minister_code": "2795"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Socialdepartementet",
+        "minister": "Elisabet Lann",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "II:3",
+        "journal_ids": [
+            "S2026/"
+        ],
+        "responsible_official": "Dan Leeman",
+        "meeting_date": "2026-12-03",
+        "department_code": "1292",
+        "minister_code": "2795"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Socialdepartementet",
+        "minister": "Elisabet Lann",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "II:4",
+        "journal_ids": [
+            "S2026/"
+        ],
+        "responsible_official": "Dan Leeman",
+        "meeting_date": "2026-12-03",
+        "department_code": "1292",
+        "minister_code": "2795"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Socialdepartementet",
+        "minister": "Jakob Forssmed",
+        "title": "Ändring av regleringsbrev för budgetåret 2026 avseende anslag 8:1 Stöd till trossamfund",
+        "agenda_number": "I:1",
+        "journal_ids": [
+            "S2026/"
+        ],
+        "responsible_official": "David Oredsson",
+        "meeting_date": "2026-12-03",
+        "department_code": "1292",
+        "minister_code": "2616"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Socialdepartementet",
+        "minister": "Jakob Forssmed",
+        "title": "Ändring av regleringsbrev för budgetåret 2026 avseende Myndigheten för ungdoms- och civilsamhällesfrågor",
+        "agenda_number": "I:2",
+        "journal_ids": [
+            "S2026/"
+        ],
+        "responsible_official": "David Oredsson",
+        "meeting_date": "2026-12-03",
+        "department_code": "1292",
+        "minister_code": "2616"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Socialdepartementet",
+        "minister": "Jakob Forssmed",
+        "title": "Lagrådsremiss\nFler vaccinationer ska ingå i vaccinationsregistret",
+        "agenda_number": "I:3",
+        "journal_ids": [
+            "S2026/00039",
+            "S2026/"
+        ],
+        "responsible_official": "Dan Leeman",
+        "meeting_date": "2026-12-03",
+        "department_code": "1292",
+        "minister_code": "2616"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Socialdepartementet",
+        "minister": "Jakob Forssmed",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:4",
+        "journal_ids": [
+            "S2026/02156"
+        ],
+        "responsible_official": "Dan Leeman",
+        "meeting_date": "2026-12-03",
+        "department_code": "1292",
+        "minister_code": "2616"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Socialdepartementet",
+        "minister": "Jakob Forssmed",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:5",
+        "journal_ids": [
+            "S2026/02159"
+        ],
+        "responsible_official": "Dan Leeman",
+        "meeting_date": "2026-12-03",
+        "department_code": "1292",
+        "minister_code": "2616"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Statsrådsberedningen",
+        "minister": "Jessica Rosencrantz",
+        "title": "Uppdrag att utse fyra domare i Europeiska unionens domstol",
+        "agenda_number": "II:1",
+        "journal_ids": [
+            "SB2026/"
+        ],
+        "responsible_official": "Per Hall",
+        "meeting_date": "2026-12-03",
+        "department_code": "1293",
+        "minister_code": "2754"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Statsrådsberedningen",
+        "minister": "Ulf Kristersson",
+        "title": "Förordning om ändring i förordningen (1996:1515) med instruktion för Regeringskansliet",
+        "agenda_number": "I:1",
+        "journal_ids": [
+            "SB2026/"
+        ],
+        "responsible_official": "Per Hall",
+        "meeting_date": "2026-12-03",
+        "department_code": "1293",
+        "minister_code": "2605"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Statsrådsberedningen",
+        "minister": "Ulf Kristersson",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "I:2",
+        "journal_ids": [
+            "SB2026/00205"
+        ],
+        "responsible_official": "Per Hall",
+        "meeting_date": "2026-12-03",
+        "department_code": "1293",
+        "minister_code": "2605"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Utbildningsdepartementet",
+        "minister": "Lotta Edholm",
+        "title": "Regeringens skrivelse\nRiksrevisionens rapport om statsbidrag till svenska utlandsskolor",
+        "agenda_number": "I:1",
+        "journal_ids": [
+            "U2025/02320",
+            "U2026/01220"
+        ],
+        "responsible_official": "Karin Erlingsson",
+        "meeting_date": "2026-12-03",
+        "department_code": "1294",
+        "minister_code": "2620"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Utbildningsdepartementet",
+        "minister": "Lotta Edholm",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "II:1",
+        "journal_ids": [
+            "U2026/01856",
+            "U2026/"
+        ],
+        "responsible_official": "Karin Erlingsson",
+        "meeting_date": "2026-12-03",
+        "department_code": "1294",
+        "minister_code": "2620"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Utbildningsdepartementet",
+        "minister": "Lotta Edholm",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "II:2",
+        "journal_ids": [
+            "U2026/01857"
+        ],
+        "responsible_official": "Karin Erlingsson",
+        "meeting_date": "2026-12-03",
+        "department_code": "1294",
+        "minister_code": "2620"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Utbildningsdepartementet",
+        "minister": "Lotta Edholm",
+        "title": "Förord till ordensutmärkelse",
+        "agenda_number": "II:3",
+        "journal_ids": [
+            "U2026/01854"
+        ],
+        "responsible_official": "Karin Erlingsson",
+        "meeting_date": "2026-12-03",
+        "department_code": "1294",
+        "minister_code": "2620"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Utrikesdepartementet",
+        "minister": "Benjamin Dousa",
+        "title": "Fortsatt anställning som handelssekreterare i Nederländerna",
+        "agenda_number": "II:1",
+        "journal_ids": [
+            "UD2026/13562"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-03",
+        "department_code": "1295",
+        "minister_code": "2756"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Utrikesdepartementet",
+        "minister": "Benjamin Dousa",
+        "title": "Entledigande från anställning som handelssekreterare i Filippinerna",
+        "agenda_number": "II:2",
+        "journal_ids": [
+            "UD2026/16706"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-03",
+        "department_code": "1295",
+        "minister_code": "2756"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Utrikesdepartementet",
+        "minister": "Benjamin Dousa",
+        "title": "Ändring av regleringsbrev för budgetåret 2026 avseende Styrelsen för internationellt utvecklingssamarbete",
+        "agenda_number": "II:3",
+        "journal_ids": [
+            "UD2026/"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-03",
+        "department_code": "1295",
+        "minister_code": "2756"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Utrikesdepartementet",
+        "minister": "Benjamin Dousa",
+        "title": "Ändring av regleringsbrev för budgetåret 2026 avseende anslag 1:1 Biståndsverksamhet, ap. 12, 14, 20, 41, 42, 43 och 44 Internationell civil krishantering samt ap. 15 Internationellt civilt stöd",
+        "agenda_number": "II:4",
+        "journal_ids": [
+            "UD2026/"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-03",
+        "department_code": "1295",
+        "minister_code": "2756"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Utrikesdepartementet",
+        "minister": "Maria Malmer Stenergard",
+        "title": "Begäran att få ta del av handling",
+        "agenda_number": "I:1",
+        "journal_ids": [
+            "UD2026/12525"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-03",
+        "department_code": "1295",
+        "minister_code": "2621"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Utrikesdepartementet",
+        "minister": "Maria Malmer Stenergard",
+        "title": "Begäran att få ta del av handlingar",
+        "agenda_number": "I:2",
+        "journal_ids": [
+            "UD2026/14831"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-03",
+        "department_code": "1295",
+        "minister_code": "2621"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Utrikesdepartementet",
+        "minister": "Maria Malmer Stenergard",
+        "title": "Begäran att få ta del av handlingar",
+        "agenda_number": "I:3",
+        "journal_ids": [
+            "UD2026/15910"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-03",
+        "department_code": "1295",
+        "minister_code": "2621"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Utrikesdepartementet",
+        "minister": "Maria Malmer Stenergard",
+        "title": "Antagande av rådsbeslut om ändring av rådets beslut om Europeiska unionens övervakningsuppdrag i Georgien (EUMM Georgia)",
+        "agenda_number": "I:4",
+        "journal_ids": [
+            "UD2026/"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-03",
+        "department_code": "1295",
+        "minister_code": "2621"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Utrikesdepartementet",
+        "minister": "Maria Malmer Stenergard",
+        "title": "Antagande av rådsbeslut om ändring av rådets beslut om restriktiva åtgärder med hänsyn till situationen i Demokratiska republiken Kongo",
+        "agenda_number": "I:5",
+        "journal_ids": [
+            "UD2026/"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-03",
+        "department_code": "1295",
+        "minister_code": "2621"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
+        "year": 2026,
+        "week": 49,
+        "department": "Utrikesdepartementet",
+        "minister": "Maria Malmer Stenergard",
+        "title": "Antagande av rådsbeslut om ändring av rådets beslut om restriktiva åtgärder med hänsyn till situationen i Mali",
+        "agenda_number": "I:6",
+        "journal_ids": [
+            "UD2026/"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-03",
+        "department_code": "1295",
+        "minister_code": "2621"
+    },
+    {
         "source": "/regeringsarenden/regeringsarenden-vecka-48-2026/",
         "year": 2026,
         "week": 48,

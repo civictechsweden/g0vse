@@ -1,5 +1,122 @@
 [
     {
+        "title": "Bättre statistik om väntetider ska göra vården mer tillgänglig",
+        "url": "/pressmeddelanden/2026/12/battre-statistik-om-vantetider-ska-gora-varden-mer-tillganglig/",
+        "published": "2026-12-02",
+        "updated": null,
+        "types": [
+            "1334"
+        ],
+        "senders": [
+            "2795",
+            "1292"
+        ],
+        "summary": "Socialstyrelsen har tagit över ansvaret för väntetidsdatabasen från SKR. På sikt ska uppgifterna integreras i nationella jämförelsetjänster och vårdsökstjänster, vilket ger bättre underlag för att fatta informerade beslut och hitta vård med kortare väntetider.",
+        "id": null,
+        "shortcuts": [
+            {
+                "name": "Uppdrag att förbereda för att samla in väntetidsdata",
+                "url": "/regeringsuppdrag/2025/01/uppdrag-att-forbereda-for-att-samla-in-vantetidsdata/"
+            }
+        ],
+        "attachments": [],
+        "categories": [
+            "1233"
+        ]
+    },
+    {
+        "title": "Nya ambassadörer till Sverige",
+        "url": "/pressmeddelanden/2026/12/nya-ambassadorer-till-sverige/",
+        "published": "2026-12-02",
+        "updated": null,
+        "types": [
+            "1334"
+        ],
+        "senders": [
+            "1295"
+        ],
+        "summary": "Följande ambassadörer överlämnade onsdagen den 2 december 2026 sina kreditivbrev till H.M. Konungen: Nikolaos Sapountzis från Grekland, Elvira Isufi från Albanien, Esteban Penrod Padilla från Costa Rica och Snežana Radović från Montenegro.",
+        "id": null,
+        "shortcuts": [],
+        "attachments": [],
+        "categories": [
+            "1013",
+            "1016",
+            "1045",
+            "1069",
+            "1132"
+        ]
+    },
+    {
+        "title": "EU-minister Jessica Rosencrantz till Paris för möte om AI och europeisk konkurrenskraft",
+        "url": "/pressmeddelanden/2026/12/eu-minister-jessica-rosencrantz-till-paris-for-mote-om-ai-och-europeisk-konkurrenskraft/",
+        "published": "2026-12-02",
+        "updated": null,
+        "types": [
+            "1334"
+        ],
+        "senders": [
+            "2754",
+            "1293"
+        ],
+        "summary": "Den 2 december reser EU-minister Jessica Rosencrantz till Paris för att delta i ett rundabordssamtal med europeiska ledare och techbolag inom ramen för European Tech Creators Coalition (TCC).",
+        "id": null,
+        "shortcuts": [
+            {
+                "name": "Sveriges AI-strategi",
+                "url": "/informationsmaterial/2026/02/sveriges-ai-strategi/"
+            }
+        ],
+        "attachments": [],
+        "categories": [
+            "1238",
+            "1279",
+            "2734",
+            "2807",
+            "1012",
+            "1063"
+        ]
+    },
+    {
+        "title": "Utrikesminister Maria Malmer Stenergard deltar i Natos utrikesministermöte",
+        "url": "/pressmeddelanden/2026/12/utrikesminister-maria-malmer-stenergard-deltar-i-natos-utrikesministermote/",
+        "published": "2026-12-01",
+        "updated": null,
+        "types": [
+            "1334"
+        ],
+        "senders": [
+            "2621",
+            "1295"
+        ],
+        "summary": "Den 2 december deltar utrikesminister Maria Malmer Stenergard i Natos utrikesministermöte i Bryssel.",
+        "id": null,
+        "shortcuts": [],
+        "attachments": [],
+        "categories": [
+            "1279",
+            "1013"
+        ]
+    },
+    {
+        "title": "Information och schema för regeringsskiftet den 4 december",
+        "url": "/pressmeddelanden/2026/12/information-och-schema-for-regeringsskiftet-den-4-december/",
+        "published": "2026-12-01",
+        "updated": null,
+        "types": [
+            "1334"
+        ],
+        "senders": [
+            "1297",
+            "1293"
+        ],
+        "summary": "Måndagen den 30 november röstade riksdagen för talman Andreas Norléns förslag att utse Ulf Kristersson (M) till statsminister. Den tillträdande statsministern avger regeringsförklaringen i riksdagen fredagen den 4 december. Det formella regeringsskiftet sker därefter vid en konselj på slottet.",
+        "id": null,
+        "shortcuts": [],
+        "attachments": [],
+        "categories": []
+    },
+    {
         "title": "Sjukvårdsministern bjuder in till pressträff om väntetidsdatabasen",
         "url": "/pressmeddelanden/2026/12/sjukvardsministern-bjuder-in-till-presstraff-om-vantetidsdatabasen/",
         "published": "2026-12-01",
@@ -15,7 +132,12 @@
         "summary": "Onsdag den 2 december håller sjukvårdsminister Elisabet Lann och Socialstyrelsens generaldirektör Björn Eriksson en pressträff om väntetidsdatabasen.",
         "id": null,
         "shortcuts": [],
-        "attachments": [],
+        "attachments": [
+            {
+                "name": "Presentationsbilder från pressträff den 2 december 2026 om väntetidsdatabasen (pdf 143 kB)",
+                "url": "/contentassets/e6e81562fc0d4d1693bf46bd22e78ca9/presentationsbilder-fran-presstraff-den-2-december-2026-om-vantetidsdatabasen.pdf"
+            }
+        ],
         "categories": [
             "1233"
         ]
@@ -53,6 +175,7 @@
         ],
         "categories": [
             "2248",
+            "1241",
             "2703"
         ]
     },
