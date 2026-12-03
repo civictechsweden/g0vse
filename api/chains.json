@@ -22244,6 +22244,14 @@
                                         }
                                     ],
                                     "type": "2085"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/proposition/2026/12/prop.20262729"
+                                        }
+                                    ],
+                                    "type": "1329"
                                 }
                             ]
                         }
@@ -32641,6 +32649,42 @@
                             ]
                         }
                     ]
+                }
+            ]
+        },
+        "2a1d7aa07ac59e4c": {
+            "phases": [
+                {
+                    "name": "Förslag till ny rättsakt inom EU",
+                    "actors": [
+                        {
+                            "name": "EU-kommissionen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://eur-lex.europa.eu/legal-content/SV/ALL/?uri=CELEX:52026PC0579",
+                                            "title": "Förslag till EUROPAPARLAMENTETS OCH RÅDETS BESLUT om inrättande av Europeiska unionens insats för den europeiska kulturarvslistan och om upphävande av beslut nr 1194/2011/EU",
+                                            "date": "2026-10-23"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/faktapromemoria/2026/12/202627fpm18/"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": false
                 }
             ]
         },
@@ -66996,6 +67040,15 @@
                                         }
                                     ],
                                     "type": "1325"
+                                },
+                                {
+                                    "type": "2099",
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2026/12/remiss-av-ds-en-ny-vaxtskyddslag/",
+                                            "inferred": true
+                                        }
+                                    ]
                                 },
                                 {
                                     "documents": [
@@ -156010,6 +156063,9 @@
                                 },
                                 {
                                     "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202667/"
+                                        },
                                         {
                                             "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/06/sou-202647/"
                                         }
