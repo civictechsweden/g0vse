@@ -23,7 +23,7 @@ Tobias Karlström, minister för civilt försvar
 
 Peter Kullgren, jord- och skogsbruksminister  
 Parisa Liljestrand, infrastruktur- och bostadsminister  
-Hanna Wagenius, landsbygdsminister
+Hanna Mattsson Wagenius, landsbygdsminister
 
 ## Justitiedepartementet
 
@@ -81,7 +81,7 @@ Tobias Karlström, minister för civilt försvar
 
 Peter Kullgren, jord- och skogsbruksminister  
 Parisa Liljestrand, infrastruktur- och bostadsminister  
-Hanna Wagenius, landsbygdsminister
+Hanna Mattsson Wagenius, landsbygdsminister
 
 ## Justitiedepartementet
 
