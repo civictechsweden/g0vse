@@ -57656,6 +57656,28 @@
                 }
             ]
         },
+        "4d19ec0c744c291c": {
+            "phases": [
+                {
+                    "name": "Förslag till ny rättsakt inom EU",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/faktapromemoria/2026/12/202627fpm21/"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": false
+                }
+            ]
+        },
         "4d439decef45ebea": {
             "phases": [
                 {
@@ -159935,6 +159957,32 @@
                 }
             ]
         },
+        "d627e62527f77cc3": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/kommittedirektiv/2026/12/dir.-2026125"
+                                        },
+                                        {
+                                            "url": "/rattsliga-dokument/kommittedirektiv/2025/09/dir.-202583"
+                                        }
+                                    ],
+                                    "type": "1327"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
+                }
+            ]
+        },
         "d62f82b5e0568c5e": {
             "phases": [
                 {
@@ -163470,6 +163518,28 @@
                         }
                     ],
                     "ongoing": true
+                }
+            ]
+        },
+        "d9d98e785138b7b7": {
+            "phases": [
+                {
+                    "name": "Förslag till ny rättsakt inom EU",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/faktapromemoria/2026/12/202627fpm20/"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": false
                 }
             ]
         },

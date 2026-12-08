@@ -1,5 +1,37 @@
 [
     {
+        "title": "Tilläggsdirektiv till Utredningen om bakgrundskontroller (Ju 2025:19)",
+        "url": "/rattsliga-dokument/kommittedirektiv/2026/12/dir.-2026125",
+        "published": "2026-12-07",
+        "updated": null,
+        "types": [
+            "1327",
+            "1324"
+        ],
+        "senders": [
+            "1287",
+            "1296"
+        ],
+        "summary": "Regeringen beslutade den 11 september 2025 kommittédirektiv Ett ändamålsenligt regelverk för bakgrundskontroller (dir. 2025:83). Uppdraget skulle enligt direktiven redovisas senast den 11 mars 2027. Utredningstiden förlängs. Uppdraget ska i stället redovisas senast den 11 maj 2027.",
+        "id": "Dir. 2026:125",
+        "shortcuts": [],
+        "attachments": [
+            {
+                "name": "Tilläggsdirektiv till Utredningen om bakgrundskontroller, dir. 2026:125 (pdf 98 kB)",
+                "url": "/contentassets/2e7c6a4630544e8786c10dce44a99f69/tillaggsdirektiv---tillaggsdirektiv-till-utredningen-om-bakgrundskontroller-ju-2025_19.pdf"
+            }
+        ],
+        "categories": [
+            "1263",
+            "2690",
+            "2688",
+            "2710"
+        ],
+        "chains": [
+            "d627e62527f77cc3"
+        ]
+    },
+    {
         "title": "Tilläggsdirektiv till Utredningen om hemliga och preventiva tvångsmedel (Ju 2025:04)",
         "url": "/rattsliga-dokument/kommittedirektiv/2026/11/dir.-2026124",
         "published": "2026-11-20",
@@ -5548,7 +5580,8 @@
             "2710"
         ],
         "chains": [
-            "7be0b504e25a021d"
+            "7be0b504e25a021d",
+            "d627e62527f77cc3"
         ]
     },
     {
