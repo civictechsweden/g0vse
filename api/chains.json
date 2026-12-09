@@ -20071,6 +20071,29 @@
                 }
             ]
         },
+        "1b61041d3216ed8a": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/lagradsremiss/2026/12/fler-vaccinationer-ska-inga-i-vaccinationsregistret/"
+                                        }
+                                    ],
+                                    "type": "2085"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
+                }
+            ]
+        },
         "1b61fcd546e88bb9": {
             "phases": [
                 {
@@ -46016,6 +46039,28 @@
                 }
             ]
         },
+        "3c1afb43cc72ec3c": {
+            "phases": [
+                {
+                    "name": "Förslag till ny rättsakt inom EU",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/faktapromemoria/2026/12/202627fpm19/"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": false
+                }
+            ]
+        },
         "3c1be7d602b164a2": {
             "phases": [
                 {
@@ -51760,6 +51805,28 @@
                                     "documents": [
                                         {
                                             "url": "/faktapromemoria/2020/12/202021fpm59/"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": false
+                }
+            ]
+        },
+        "4458bcd9c463af22": {
+            "phases": [
+                {
+                    "name": "Förslag till ny rättsakt inom EU",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/faktapromemoria/2026/12/202627fpm22/"
                                         }
                                     ]
                                 }
@@ -131571,6 +131638,37 @@
                 }
             ]
         },
+        "b2072b710a511c98": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/kommittedirektiv/2026/01/dir.-20267"
+                                        }
+                                    ],
+                                    "type": "1327"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202671/"
+                                        }
+                                    ],
+                                    "type": "1331"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
+                }
+            ]
+        },
         "b2102196873d2a54": {
             "phases": [
                 {
@@ -152293,6 +152391,41 @@
                         }
                     ],
                     "ongoing": false
+                }
+            ]
+        },
+        "cc1bf11b80a6562c": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/departementsserien-och-promemorior/2026/12/ds-202624/"
+                                        }
+                                    ],
+                                    "type": "1325"
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Remiss",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2026/12/remissinstanser-ds-202624/"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
                 }
             ]
         },

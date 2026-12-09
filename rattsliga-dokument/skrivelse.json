@@ -1,5 +1,92 @@
 [
     {
+        "title": "Riksrevisionens rapport om statsbidrag till svenska utlandsskolor",
+        "url": "/rattsliga-dokument/skrivelse/2026/12/skr.-20262727",
+        "published": "2026-12-08",
+        "updated": null,
+        "types": [
+            "1324",
+            "1330"
+        ],
+        "senders": [
+            "1296",
+            "1294"
+        ],
+        "summary": "I skrivelsen redovisar regeringen sin bedömning av de iakttagelser och slutsatser samt rekommendationer som Riksrevisionen lämnar till regeringen i sin granskningsrapport Statsbidrag till svenska utlandsskolor – ett föråldrat och ineffektivt system (RiR 2026:11).",
+        "id": "Skr. 2026/27:27",
+        "shortcuts": [
+            {
+                "name": "Statsbidrag till svenska utlandsskolor – ett föråldrat och ineffektivt system, RiR 2026:11 (Riksrevisionens webbplats)- extern webbplats,",
+                "url": "https://www.riksrevisionen.se/granskningar/granskningsrapporter/2026/statsbidrag-till-svenska-utlandsskolor---ett-foraldrat-och-ineffektivt-system.html"
+            }
+        ],
+        "attachments": [
+            {
+                "name": "Riksrevisionens rapport om statsbidrag till svenska utlandsskolor, Skr. 2026/27:27 (pdf 4 MB)",
+                "url": "/contentassets/98ca58bd988240e49fe63e8a0ed1fa41/riksrevisionens-rapport-om-statsbidrag-till-svenska-utlandsskolor-skr.-20262727.pdf"
+            }
+        ],
+        "categories": [
+            "1276"
+        ]
+    },
+    {
+        "title": "Sveriges genomförande av Agenda 2030",
+        "url": "/rattsliga-dokument/skrivelse/2026/12/skr.-20262730",
+        "published": "2026-12-08",
+        "updated": null,
+        "types": [
+            "1324",
+            "1330"
+        ],
+        "senders": [
+            "1291",
+            "1296"
+        ],
+        "summary": "I skrivelsen redogörs för regeringens samlade arbete med att genomföra Agenda 2030 och de globala målen för hållbar utveckling som antogs av FN:s generalförsamling i september 2015.",
+        "id": "Skr. 2026/27:30",
+        "shortcuts": [],
+        "attachments": [
+            {
+                "name": "Sveriges genomförande av Agenda 2030, Skr. 2026/27:30 (pdf 499 kB)",
+                "url": "/contentassets/89c68f22941c4f2e8ba16233425a6b39/sveriges-genomforande-av-agenda-2030-skr.-20262730.pdf"
+            }
+        ],
+        "categories": [
+            "1252",
+            "2293"
+        ]
+    },
+    {
+        "title": "2026 års redogörelse för tillämpningen av lagen om särskild kontroll av vissa utlänningar",
+        "url": "/rattsliga-dokument/skrivelse/2026/12/skr.-20262723",
+        "published": "2026-12-08",
+        "updated": null,
+        "types": [
+            "1324",
+            "1330"
+        ],
+        "senders": [
+            "1287",
+            "1296"
+        ],
+        "summary": "I skrivelsen redogör regeringen för tillämpningen av lagen (2022:700) om särskild kontroll av vissa utlänningar från och med den 1 juli 2025 till och med den 30 juni 2026.",
+        "id": "Skr. 2026/27:23",
+        "shortcuts": [],
+        "attachments": [
+            {
+                "name": "2026 års redogörelse för tillämpningen av lagen om särskild kontroll av vissa utlänningar, Skr. 2026/27:23 (pdf 277 kB)",
+                "url": "/contentassets/a234303a37664fd29bb646386e14ebc8/2026-ars-redogorelse-for-tillampningen-av-lagen-om-sarskild-kontroll-av-vissa-utlanningar-skr.-20262723.pdf"
+            }
+        ],
+        "categories": [
+            "1264",
+            "1249",
+            "1263",
+            "2709"
+        ]
+    },
+    {
         "title": "Integritetsskydd vid signalspaning i försvarsunderrättelseverksamhet",
         "url": "/rattsliga-dokument/skrivelse/2026/12/skr.-20262770",
         "published": "2026-12-01",
