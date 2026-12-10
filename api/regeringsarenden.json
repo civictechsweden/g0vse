@@ -1,5 +1,996 @@
 [
     {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Arbetsmarknadsdepartementet",
+        "minister": "Magnus Demervall",
+        "title": "Begäran att få ta del av handlingar",
+        "agenda_number": "I:1",
+        "journal_ids": [
+            "A2026/01087"
+        ],
+        "responsible_official": "Johanna Johnsson",
+        "meeting_date": "2026-12-10",
+        "department_code": "1284",
+        "minister_code": "2829"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Finansdepartementet",
+        "minister": "Elisabeth Svantesson",
+        "title": "Anställning som departementsråd i Regeringskansliet",
+        "agenda_number": "I:1",
+        "journal_ids": [
+            "HR2026/01693"
+        ],
+        "responsible_official": "Johan Ndure",
+        "meeting_date": "2026-12-10",
+        "department_code": "1285"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Finansdepartementet",
+        "minister": "Elisabeth Thand Ringqvist",
+        "title": "Förlängd tid för uppdraget att vara nationella behöriga myndigheter enligt Al-förordningen",
+        "agenda_number": "III:1",
+        "journal_ids": [
+            "Fi2026/"
+        ],
+        "responsible_official": "Johan Ndure",
+        "meeting_date": "2026-12-10",
+        "department_code": "1285",
+        "minister_code": "2825"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Finansdepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Uppdrag att under 2027 vara nationella behöriga marknadskontrollmyndigheter, centralt samordningskontor och nationell kontaktpunkt samt ingå i nätverk enligt EU-förordningen om allmän produktsäkerhet",
+        "agenda_number": "IV:1",
+        "journal_ids": [
+            "Fi2026/"
+        ],
+        "responsible_official": "Johan Ndure",
+        "meeting_date": "2026-12-10",
+        "department_code": "1285"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Finansdepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Regeringens skrivelse\nRiksrevisionens rapport om systemet för alternativ tvistlösning för konsumenter",
+        "agenda_number": "IV:2",
+        "journal_ids": [
+            "Fi2026/01906",
+            "Fi2026/"
+        ],
+        "responsible_official": "Johan Ndure",
+        "meeting_date": "2026-12-10",
+        "department_code": "1285"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Finansdepartementet",
+        "minister": "Niklas Wykman",
+        "title": "Bemyndigande att företräda staten på bolagsstämma",
+        "agenda_number": "II:1",
+        "journal_ids": [
+            "Fi2026/"
+        ],
+        "responsible_official": "Johan Ndure",
+        "meeting_date": "2026-12-10",
+        "department_code": "1285"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Försvarsdepartementet",
+        "minister": "Pål Jonson",
+        "title": "Förordnande i integritetsskyddsrådet vid Försvarets radioanstalt",
+        "agenda_number": "I:1",
+        "journal_ids": [
+            "Fö2026/"
+        ],
+        "responsible_official": "Carin Bratt",
+        "meeting_date": "2026-12-10",
+        "department_code": "1286"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Försvarsdepartementet",
+        "minister": "Pål Jonson",
+        "title": "Begäran att få ta del av handlingar",
+        "agenda_number": "I:2",
+        "journal_ids": [
+            "Fö2026/01715"
+        ],
+        "responsible_official": "Carin Bratt",
+        "meeting_date": "2026-12-10",
+        "department_code": "1286"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Försvarsdepartementet",
+        "minister": "Pål Jonson",
+        "title": "Begäran att få ta del av handlingar",
+        "agenda_number": "I:3",
+        "journal_ids": [
+            "Fö2026/01701"
+        ],
+        "responsible_official": "Carin Bratt",
+        "meeting_date": "2026-12-10",
+        "department_code": "1286"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Försvarsdepartementet",
+        "minister": "Pål Jonson",
+        "title": "Uppdrag till Försvarsmakten att bidra med extrabudgetärt stöd till projekt inom ramen för Förenta nationerna",
+        "agenda_number": "I:4",
+        "journal_ids": [
+            "Fö2026/"
+        ],
+        "responsible_official": "Carin Bratt",
+        "meeting_date": "2026-12-10",
+        "department_code": "1286"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Benjamin Dousa",
+        "title": "Begäran att få ta del av handlingar",
+        "agenda_number": "II:1",
+        "journal_ids": [
+            "Ju2026/02611"
+        ],
+        "responsible_official": "Magnus Hermansson",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Förvaltningsrätten i Malmö",
+        "agenda_number": "I:1",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02518"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av kammarrättsråd i Kammarrätten i Göteborg",
+        "agenda_number": "I:10",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02522"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Linköpings tingsrätt",
+        "agenda_number": "I:11",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02523"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Lunds tingsrätt",
+        "agenda_number": "I:12",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02544"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Lunds tingsrätt",
+        "agenda_number": "I:13",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02544"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Lunds tingsrätt",
+        "agenda_number": "I:14",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02544"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Solna tingsrätt",
+        "agenda_number": "I:15",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02534"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Solna tingsrätt",
+        "agenda_number": "I:16",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02534"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Solna tingsrätt",
+        "agenda_number": "I:17",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02534"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Solna tingsrätt",
+        "agenda_number": "I:18",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02534"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Södertälje tingsrätt",
+        "agenda_number": "I:19",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02517"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Förvaltningsrätten i Malmö",
+        "agenda_number": "I:2",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02518"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Södertälje tingsrätt",
+        "agenda_number": "I:20",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02517"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av hovrättsråd i Svea hovrätt",
+        "agenda_number": "I:21",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02520"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av hovrättsråd i Svea hovrätt",
+        "agenda_number": "I:22",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02520"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av hovrättsråd i Svea hovrätt",
+        "agenda_number": "I:23",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02520"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av hovrättsråd i Svea hovrätt",
+        "agenda_number": "I:24",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02520"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av hovrättsråd i Svea hovrätt",
+        "agenda_number": "I:25",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02520"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av hovrättsråd i Svea hovrätt",
+        "agenda_number": "I:26",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02520"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av hovrättsråd i Svea hovrätt",
+        "agenda_number": "I:27",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02520"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av hovrättsråd i Svea hovrätt",
+        "agenda_number": "I:28",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02520"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av hovrättsråd i Svea hovrätt",
+        "agenda_number": "I:29",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02520"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Förvaltningsrätten i Växjö",
+        "agenda_number": "I:3",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02525"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av hovrättsråd i Svea hovrätt",
+        "agenda_number": "I:30",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02520"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Malmö tingsrätt",
+        "agenda_number": "I:31",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02537"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Malmö tingsrätt",
+        "agenda_number": "I:32",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02537"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Malmö tingsrätt",
+        "agenda_number": "I:33",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02537"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Malmö tingsrätt",
+        "agenda_number": "I:34",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02537"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Västmanlands tingsrätt",
+        "agenda_number": "I:35",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02543"
+        ],
+        "responsible_official": "Jonas Pontén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Tidsbegränsad anställning som hovrättsråd i Svea hovrätt",
+        "agenda_number": "I:36",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02535"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Riksdagsskrivelse 2026/27:26 med överlämnande av justitieutskottets betänkande Riksrevisionens rapport om infiltration i staten (bet. 2026/27:JuU5)",
+        "agenda_number": "I:37",
+        "journal_ids": [
+            "Ju2026/02510"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Riksdagsskrivelse 2026/27:43 med överlämnande av justitieutskottets betänkande Uppföljning av den brottsförebyggande strategin Barriärer mot brott (bet. 2026/27:JuU6)",
+        "agenda_number": "I:38",
+        "journal_ids": [
+            "Ju2026/02563"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av rådman i Helsingborgs tingsrätt",
+        "agenda_number": "I:4",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02519"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av hovrättsråd tillika vice ordförande på avdelning i Hovrätten för Övre Norrland",
+        "agenda_number": "I:5",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02527"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av hovrättsråd i Hovrätten för Övre Norrland",
+        "agenda_number": "I:6",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02526"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av hovrättsråd i Hovrätten för Övre Norrland",
+        "agenda_number": "I:7",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02526"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av hovrättsråd i Hovrätten för Övre Norrland",
+        "agenda_number": "I:8",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02526"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Justitiedepartementet",
+        "minister": "Gunnar Strömmer",
+        "title": "Utnämning av kammarrättsråd i Kammarrätten i Göteborg",
+        "agenda_number": "I:9",
+        "journal_ids": [
+            "Ju2026/02502",
+            "Ju2026/02522"
+        ],
+        "responsible_official": "Helena Swenzén",
+        "meeting_date": "2026-12-10",
+        "department_code": "1287"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Klimat- och näringslivsdepartementet",
+        "minister": "Emma Ytterell",
+        "title": "Förordnande i valberedningen vid Klimatpolitiska rådet",
+        "agenda_number": "III:1",
+        "journal_ids": [
+            "KN2026/"
+        ],
+        "responsible_official": "Maria Åhrling",
+        "meeting_date": "2026-12-10",
+        "department_code": "1291",
+        "minister_code": "2826"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Klimat- och näringslivsdepartementet",
+        "minister": "Emma Ytterell",
+        "title": "Begäran om inhibition av Miljöprövningsdelegationen inom Länsstyrelsen i Norrbottens läns beslut om tillstånd till skjut- och övningsverksamhet vid Arvidsjaurs övnings- och skjutfält, Arvidsjaurs kommun",
+        "agenda_number": "III:2",
+        "journal_ids": [
+            "KN2026/02209"
+        ],
+        "responsible_official": "Maria Åhrling",
+        "meeting_date": "2026-12-10",
+        "department_code": "1291",
+        "minister_code": "2826"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Klimat- och näringslivsdepartementet",
+        "minister": "Emma Ytterell",
+        "title": "Ändring av regleringsbrev för budgetåret 2026 avseende Naturvårdsverket",
+        "agenda_number": "III:3",
+        "journal_ids": [
+            "KN2026/"
+        ],
+        "responsible_official": "Maria Åhrling",
+        "meeting_date": "2026-12-10",
+        "department_code": "1291",
+        "minister_code": "2826"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Landsbygds- och infrastrukturdepartementet",
+        "minister": "Hanna Mattsson Wagenius",
+        "title": "Förordningar\na) förordning om ändring i förordningen (2022:1379) om förvaltning av program för vissa EU-fonder\nb) förordning om ändring i förordningen (2022:1379) om förvaltning av program för vissa EU-fonder",
+        "agenda_number": "III:1",
+        "journal_ids": [
+            "LI2026/02024",
+            "LI2026/"
+        ],
+        "responsible_official": "Egon Abresparr",
+        "meeting_date": "2026-12-10",
+        "department_code": "2425",
+        "minister_code": "2842"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Socialdepartementet",
+        "minister": "Lina Nordquist",
+        "title": "Anställning som departementsråd i Regeringskansliet",
+        "agenda_number": "I:1",
+        "journal_ids": [
+            "HR2026/01477"
+        ],
+        "responsible_official": "David Oredsson",
+        "meeting_date": "2026-12-10",
+        "department_code": "1292",
+        "minister_code": "2848"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Utbildningsdepartementet",
+        "minister": "Romina Pourmokhtari",
+        "title": "Entledigande i styrelsen för Karlstads universitet",
+        "agenda_number": "II:1",
+        "journal_ids": [
+            "U2026/01758",
+            "U2026/01912"
+        ],
+        "responsible_official": "Karin Erlingsson",
+        "meeting_date": "2026-12-10",
+        "department_code": "1294"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Utrikesdepartementet",
+        "minister": "Ebba Busch",
+        "title": "Förordnande som sändebud i Timphu (Bhutan)",
+        "agenda_number": "I:1",
+        "journal_ids": [
+            "UD2026/13485"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-10",
+        "department_code": "1295"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Utrikesdepartementet",
+        "minister": "Ebba Busch",
+        "title": "Begäran att få ta del av handlingar",
+        "agenda_number": "I:2",
+        "journal_ids": [
+            "UD2025/10743"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-10",
+        "department_code": "1295"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Utrikesdepartementet",
+        "minister": "Ebba Busch",
+        "title": "Begäran att få ta del av handlingar",
+        "agenda_number": "I:3",
+        "journal_ids": [
+            "UD2026/13030"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-10",
+        "department_code": "1295"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Utrikesdepartementet",
+        "minister": "Ebba Busch",
+        "title": "Antagande av rådsbeslut om en stödåtgärd inom ramen för den europeiska fredsfaciliteten till stöd för Bosnien och Hercegovinas försvarsmakt",
+        "agenda_number": "I:4",
+        "journal_ids": [
+            "UD2026/"
+        ],
+        "responsible_official": "Rebecca Appelgren",
+        "meeting_date": "2026-12-10",
+        "department_code": "1295"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Utrikesdepartementet",
+        "minister": "Ebba Busch",
+        "title": "Antagande av rådsbeslut om en stödåtgärd inom ramen för den europeiska fredsfaciliteten till stöd för Ghanas försvarsmakt",
+        "agenda_number": "I:5",
+        "journal_ids": [
+            "UD2026/"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-10",
+        "department_code": "1295"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Utrikesdepartementet",
+        "minister": "Ebba Busch",
+        "title": "Antagande av rådsbeslut om en stödåtgärd inom ramen för den europeiska fredsfaciliteten till stöd för Montenegros försvarsmakt",
+        "agenda_number": "I:6",
+        "journal_ids": [
+            "UD2026/"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-10",
+        "department_code": "1295"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Utrikesdepartementet",
+        "minister": "Ebba Busch",
+        "title": "Antagande av rådsbeslut om Europeiska unionens säkerhets- och försvarsinitiativ till stöd för Sahelländerna (EUSDI Sahel)",
+        "agenda_number": "I:7",
+        "journal_ids": [
+            "UD2026/"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-10",
+        "department_code": "1295"
+    },
+    {
+        "source": "/regeringsarenden/regeringsarenden-vecka-50-2026/",
+        "year": 2026,
+        "week": 50,
+        "department": "Utrikesdepartementet",
+        "minister": "Ebba Busch",
+        "title": "Riksdagsskrivelse 2022/23:184 med överlämnande av utrikesutskottets betänkande Mänskliga rättigheter (bet. 2022/23:UU15)",
+        "agenda_number": "I:8",
+        "journal_ids": [
+            "UD2023/07112"
+        ],
+        "responsible_official": "Peter A Lindström",
+        "meeting_date": "2026-12-10",
+        "department_code": "1295"
+    },
+    {
         "source": "/regeringsarenden/regeringsarenden-vecka-49-2026/",
         "year": 2026,
         "week": 49,

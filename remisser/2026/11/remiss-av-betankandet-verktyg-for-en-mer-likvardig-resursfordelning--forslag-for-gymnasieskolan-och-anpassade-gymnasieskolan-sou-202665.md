@@ -1,4 +1,4 @@
-# Remiss av betänkandet Verktyg för en mer likvärdig resursfördelning – förslag för gymnasieskolan och anpassade gymnasieskolan (SOU 2026:65)
+# Remiss av SOU 2026:65 Verktyg för en mer likvärdig resursfördelning – förslag för gymnasieskolan och anpassade gymnasieskolan
 
 Här kan du ta del av svaren från dem som har ombetts att svara på remissen av SOU 2026:65 Verktyg för en mer likvärdig resursfördelning – förslag för gymnasieskolan och anpassade gymnasieskolan. Övriga yttranden finns tillgängliga i departementet.
 
