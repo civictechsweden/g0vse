@@ -1,5 +1,107 @@
 [
     {
+        "title": "Infrastruktur- och bostadsminister Parisa Liljestrand besöker Göteborg",
+        "url": "/pressmeddelanden/2026/12/infrastruktur--och-bostadsminister-parisa-liljestrand-besoker-goteborg/",
+        "published": "2026-12-11",
+        "updated": null,
+        "types": [
+            "1334"
+        ],
+        "senders": [
+            "2840",
+            "2425"
+        ],
+        "summary": "Fredagen den 11 december besöker infrastruktur- och bostadsminister Parisa Liljestrand Göteborg för att delta vid invigningen av den första delen av Västlänken.",
+        "id": null,
+        "shortcuts": [],
+        "attachments": [],
+        "categories": [
+            "1274"
+        ]
+    },
+    {
+        "title": "Miljö- och klimatminister Emma Ytterell deltar i miljörådet",
+        "url": "/pressmeddelanden/2026/12/miljo--och-klimatminister-emma-ytterell-deltar-i-miljoradet/",
+        "published": "2026-12-11",
+        "updated": null,
+        "types": [
+            "1334"
+        ],
+        "senders": [
+            "2826",
+            "1291"
+        ],
+        "summary": "Miljö- och klimatminister Emma Ytterell deltar i miljörådet i Bryssel den 11 december. I fokus står EU:s utsläppshandelssystem (EU ETS) där målet är att rådet ska anta en allmän riktlinje.",
+        "id": null,
+        "shortcuts": [
+            {
+                "name": "Kommenterad dagordning inför miljörådet den 11 december 2026",
+                "url": "/kommenterade-dagordningar/2026/12/kommenterad-dagordning-infor-miljoradet-11-december-2026/"
+            },
+            {
+                "name": "Om miljörådet på ministerrådets webbplats- extern webbplats,",
+                "url": "https://www.consilium.europa.eu/sv/meetings/env/2026/12/11/"
+            }
+        ],
+        "attachments": [],
+        "categories": [
+            "1252",
+            "2211",
+            "1012"
+        ]
+    },
+    {
+        "title": "15 miljoner kronor ska stärka FN:s fredsbevarande insatser",
+        "url": "/pressmeddelanden/2026/12/medel-till-fns-fredsbevarande-insatser/",
+        "published": "2026-12-10",
+        "updated": null,
+        "types": [
+            "1334"
+        ],
+        "senders": [
+            "2835",
+            "1286"
+        ],
+        "summary": "Regeringen har gett Försvarsmakten i uppdrag att bidra med 15 miljoner kronor till projekt under 2027 som kan stärka, effektivisera och modernisera FN:s fredsbevarande insatser.",
+        "id": null,
+        "shortcuts": [
+            {
+                "name": "FN och Sverige",
+                "url": "/sa-styrs-sverige/internationellt-samarbete/fn-och-sverige/"
+            }
+        ],
+        "attachments": [],
+        "categories": [
+            "2247",
+            "1279",
+            "2751",
+            "1013"
+        ]
+    },
+    {
+        "title": "Sju svenska företag utvalda till Natos innovationsprogram Diana",
+        "url": "/pressmeddelanden/2026/12/sju-svenska-foretag-ingar-natos-innovationsprogram-diana/",
+        "published": "2026-12-10",
+        "updated": null,
+        "types": [
+            "1334"
+        ],
+        "senders": [
+            "2835",
+            "1286"
+        ],
+        "summary": "Den 10 december tillkännagavs att sju svenska företag har valts ut till Natos innovationsprogram Diana 2027.",
+        "id": null,
+        "shortcuts": [],
+        "attachments": [],
+        "categories": [
+            "2247",
+            "2670",
+            "2593",
+            "1013"
+        ]
+    },
+    {
         "title": "Ny statssekreterare i Regeringskansliet",
         "url": "/pressmeddelanden/2026/12/ny-statssekreterare-i-regeringskansliet/",
         "published": "2026-12-10",
@@ -11,7 +113,7 @@
             "2825",
             "1291"
         ],
-        "summary": "Regeringen har i dag utsett en statssekreterare i Regeringskansliet.",
+        "summary": "(Ny version) Regeringen har i dag utsett en statssekreterare i Regeringskansliet.",
         "id": null,
         "shortcuts": [],
         "attachments": [],
