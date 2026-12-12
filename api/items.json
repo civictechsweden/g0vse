@@ -1,53 +1,90 @@
 [
     {
-        "title": "Infrastruktur- och bostadsminister Parisa Liljestrand besöker Göteborg",
-        "url": "/pressmeddelanden/2026/12/infrastruktur--och-bostadsminister-parisa-liljestrand-besoker-goteborg/",
+        "title": "Remiss av departementspromemoria Ökat skydd för hundar och andra tamdjur vid rovdjursangrepp",
+        "url": "/remisser/2026/12/remiss-av-remiss-av-departementspromemoria-okat-skydd-for-hundar-och-andra-tamdjur-vid-rovdjursangrepp/",
+        "published": "2026-12-11",
+        "updated": null,
+        "types": [
+            "2099"
+        ],
+        "senders": [
+            "2425"
+        ],
+        "summary": "Här kan du ta del av till vilka instanser som regeringen har remitterat departementspromemoria Ökat skydd för hundar och andra tamdjur vid rovdjursangrepp.",
+        "id": "Diarienummer: LI2026/01961",
+        "shortcuts": [],
+        "attachments": [
+            {
+                "name": "Remissinstanser för departementspromemoria Ökat skydd för hundar och andra tamdjur vid rovdjursangrepp Ds 2026:22 (pdf 160 kB)",
+                "url": "/contentassets/b9fa1136afef4b8dab54cf043eed73a9/remissbrev.pdf"
+            }
+        ],
+        "categories": [
+            "1243"
+        ]
+    },
+    {
+        "title": "Sverige behåller låg skatt på vitt snus",
+        "url": "/pressmeddelanden/2026/12/sverige-behaller-lag-skatt-pa-vitt-snus/",
         "published": "2026-12-11",
         "updated": null,
         "types": [
             "1334"
         ],
         "senders": [
-            "2840",
-            "2425"
+            "2828",
+            "1285"
         ],
-        "summary": "Fredagen den 11 december besöker infrastruktur- och bostadsminister Parisa Liljestrand Göteborg för att delta vid invigningen av den första delen av Västlänken.",
+        "summary": "Efter framgångsrika förhandlingar har Sverige fått gehör för sin linje om vitt snus. EU-länderna har enats om en kompromiss som innebär att Sverige kan behålla låg skatt på vitt snus.",
         "id": null,
         "shortcuts": [],
         "attachments": [],
         "categories": [
-            "1274"
+            "1267",
+            "1012"
         ]
     },
     {
-        "title": "Miljö- och klimatminister Emma Ytterell deltar i miljörådet",
-        "url": "/pressmeddelanden/2026/12/miljo--och-klimatminister-emma-ytterell-deltar-i-miljoradet/",
+        "title": "Sveriges prioriteringar för Hagasamarbetet 2027",
+        "url": "/pressmeddelanden/2026/12/sveriges-prioriteringar-for-hagasamarbetet-2027/",
         "published": "2026-12-11",
         "updated": null,
         "types": [
             "1334"
         ],
         "senders": [
-            "2826",
-            "1291"
+            "2836",
+            "1286"
         ],
-        "summary": "Miljö- och klimatminister Emma Ytterell deltar i miljörådet i Bryssel den 11 december. I fokus står EU:s utsläppshandelssystem (EU ETS) där målet är att rådet ska anta en allmän riktlinje.",
+        "summary": "Den 10 och 11 december träffades ministrar och företrädare med ansvar för krisberedskap och civilt försvar i Köpenhamn inom Hagasamarbetet. Minister för civilt försvar Tobias Karlström presenterade Sveriges prioriteringar för 2027 inför att Sverige tar över ordförandeskapet från Danmark.",
         "id": null,
-        "shortcuts": [
-            {
-                "name": "Kommenterad dagordning inför miljörådet den 11 december 2026",
-                "url": "/kommenterade-dagordningar/2026/12/kommenterad-dagordning-infor-miljoradet-11-december-2026/"
-            },
-            {
-                "name": "Om miljörådet på ministerrådets webbplats- extern webbplats,",
-                "url": "https://www.consilium.europa.eu/sv/meetings/env/2026/12/11/"
-            }
-        ],
+        "shortcuts": [],
         "attachments": [],
         "categories": [
-            "1252",
-            "2211",
-            "1012"
+            "2248",
+            "1241"
+        ]
+    },
+    {
+        "title": "Utrikesminister Ebba Busch tar emot Jordaniens utrikesminister Ayman Safadi",
+        "url": "/pressmeddelanden/2026/12/utrikesminister-ebba-busch-tar-emot-jordaniens-utrikesminister-ayman-safadi/",
+        "published": "2026-12-11",
+        "updated": null,
+        "types": [
+            "1334"
+        ],
+        "senders": [
+            "2827",
+            "1295"
+        ],
+        "summary": "I dag den 11 december tar utrikesminister Ebba Busch emot Jordaniens utrikesminister Ayman Safadi för att diskutera utvecklingen i Mellanöstern.",
+        "id": null,
+        "shortcuts": [],
+        "attachments": [],
+        "categories": [
+            "1279",
+            "1013",
+            "1089"
         ]
     },
     {
@@ -77,6 +114,14 @@
             {
                 "name": "Remissinstanser för Jämställdhet i en föränderlig tid – nuläge och vägar framåt, SOU 2026:41  (pdf 147 kB)",
                 "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/remissinstanser-for-jamstalldhet-i-en-foranderlig-tid--nulage-och-vagar-framat-sou-202641-.pdf"
+            },
+            {
+                "name": "Akademikerförbundet SSR (pdf 169 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/akademikerforbundet-ssr.pdf"
+            },
+            {
+                "name": "Akavia (pdf 94 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/akavia.pdf"
             },
             {
                 "name": "Arbetsförmedlingen (pdf 130 kB)",
@@ -335,6 +380,10 @@
                 "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/pensionsmyndigheten.pdf"
             },
             {
+                "name": "Polarforskningssekretariatet (pdf 153 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/polarforskningssekretariatet.pdf"
+            },
+            {
                 "name": "Polismyndigheten (pdf 460 kB)",
                 "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/polismyndigheten.pdf"
             },
@@ -345,6 +394,10 @@
             {
                 "name": "Region Värmland (pdf 175 kB)",
                 "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/region-varmland.pdf"
+            },
+            {
+                "name": "Region Östergötland (pdf 589 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/region-ostergotland.pdf"
             },
             {
                 "name": "RFSU (pdf 947 kB)",
@@ -381,6 +434,10 @@
             {
                 "name": "Specialpedagogiska skolmyndigheten (pdf 346 kB)",
                 "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/specialpedagogiska-skolmyndigheten.pdf"
+            },
+            {
+                "name": "SRAT (pdf 60 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/srat.pdf"
             },
             {
                 "name": "Statens kulturråd (pdf 137 kB)",
@@ -439,12 +496,24 @@
                 "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-akademikers-centralorganisation-saco.pdf"
             },
             {
+                "name": "Sveriges Ingenjörer (pdf 191 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-ingenjorer.pdf"
+            },
+            {
                 "name": "Sveriges Kvinnoorganisationer (pdf 229 kB)",
                 "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-kvinnoorganisationer.pdf"
             },
             {
+                "name": "Sveriges läkarförbund (pdf 117 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-lakarforbund.pdf"
+            },
+            {
                 "name": "Sveriges universitets- och högskoleförbund (pdf 137 kB)",
                 "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-universitets--och-hogskoleforbund.pdf"
+            },
+            {
+                "name": "Sveriges universitetslärare och forskare (SULF) (pdf 200 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-universitetslarare-och-forskare-sulf.pdf"
             },
             {
                 "name": "TechSverige (pdf 69 kB)",
@@ -512,6 +581,1060 @@
         ],
         "chains": [
             "720e7035dd20f9c5"
+        ]
+    },
+    {
+        "title": "Remiss av Förslag till Europaparlamentets och rådets förordning om europeisk standardisering och om upphävande av Europaparlamentets och rådets förordning (EU) nr 1025/2012",
+        "url": "/remisser/2026/11/remiss-av-forslag-till-europaparlamentets-och-radets-forordning-om-europeisk-standardisering-och-om-upphavande-av-europaparlamentets-och-radets-forordning-eu-nr-10252012-ud202615243/",
+        "published": "2026-11-06",
+        "updated": "2026-12-10",
+        "types": [
+            "2099"
+        ],
+        "senders": [
+            "1295"
+        ],
+        "summary": "Här kan du ta del svaren från dem som har ombetts att svara på remissen UD2026/15243 Förslag till Europaparlamentets och rådets förordning om\neuropeisk standardisering och om upphävande av\nEuropaparlamentets och rådets förordning (EU) nr 1025/2012. Övriga yttranden finns tillgängliga i departementet.",
+        "id": "Diarienummer: UD2026/15243",
+        "shortcuts": [
+            {
+                "name": "Proposal for a regulation of the European Parliament and of the Council on European standardisation, repealing Regulation (EU) No 1025/2012 of the European Parliament and of the Council (på engelska)",
+                "url": "/contentassets/b71b0645d20d4730b25f4858634747de/proposal-for-a-regulation-of-the-european-parliament-and-of-the-council-on-european-standardisation-repealing-regulation-eu-no-10252012-of-the-european-parliament-and-of-the-council.pdf"
+            },
+            {
+                "name": "Faktapromemoria: Förslag till revidering av EU:s standardiseringsförordning",
+                "url": "/faktapromemoria/2026/11/202627fpm13/"
+            }
+        ],
+        "attachments": [
+            {
+                "name": "Remissinstanser för Förslag till Europaparlamentets och rådets förordning om europeisk standardisering och rådets förordning (EU) nr 1025/2012, UD2026/15243 (pdf 89 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/remissinstanser-for-forslag-till-europaparlamentets-och-radets-forordning-om-europeisk-standardisering-och-radets-forordning-eu-nr-10252012-ud202615243.pdf"
+            },
+            {
+                "name": "Bolagsverket (pdf 39 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/bolagsverket.pdf"
+            },
+            {
+                "name": "Boverket (pdf 111 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/boverket.pdf"
+            },
+            {
+                "name": "Brandskyddsföreningen (pdf 38 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/brandskyddsforeningen.pdf"
+            },
+            {
+                "name": "Byggmaterialindustrierna (pdf 195 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/byggmaterialindustrierna-ud2026-15243.pdf"
+            },
+            {
+                "name": "E-hälsomyndigheten (pdf 67 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/e-halsomyndigheten.pdf"
+            },
+            {
+                "name": "Elsäkerhetsverket (pdf 122 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/elsakerhetsverket-ud2026-15243.pdf"
+            },
+            {
+                "name": "Energiföretagen (pdf 187 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/energiforetagen.pdf"
+            },
+            {
+                "name": "Energimyndigheten (pdf 130 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/energimyndigheten.pdf"
+            },
+            {
+                "name": "Epiroc (pdf 238 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/epiroc.pdf"
+            },
+            {
+                "name": "Folkhälsomyndigheten (pdf 82 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/folkhalsomyndigheten.pdf"
+            },
+            {
+                "name": "Funktionsrätt Sverige (pdf 69 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/funktionsratt-sverige.pdf"
+            },
+            {
+                "name": "Försvarets materielverk (FMV) (pdf 241 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/forsvarets-materielverk-fmv.pdf"
+            },
+            {
+                "name": "Försvarsmakten (pdf 31 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/forsvarsmakten.pdf"
+            },
+            {
+                "name": "Inspektionen för vård och omsorg (IVO) (pdf 62 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/inspektionen-for-vard-och-omsorg-ivo.pdf"
+            },
+            {
+                "name": "Jordbruksverket (pdf 20 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/jordbruksverket-ud2026-15243.pdf"
+            },
+            {
+                "name": "Jämställdhetsmyndigheten (pdf 94 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/jamstalldhetsmyndigheten.pdf"
+            },
+            {
+                "name": "Kemikalieinspektionen (pdf 41 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/kemikalieinspektionen.pdf"
+            },
+            {
+                "name": "Kommerskollegium (pdf 174 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/kommerskollegium-ud2026_15243.pdf"
+            },
+            {
+                "name": "Konkurrensverket (pdf 250 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/konkurrensverket.pdf"
+            },
+            {
+                "name": "Konsumentverket (pdf 40 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/konsumentverket.pdf"
+            },
+            {
+                "name": "Kungliga Tekniska Högskolan (KTH) (pdf 59 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/kungliga-tekniska-hogskolan-kth.pdf"
+            },
+            {
+                "name": "Livsmedelsverket (pdf 292 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/livsmedelsverket.pdf"
+            },
+            {
+                "name": "LO (pdf 47 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/lo.pdf"
+            },
+            {
+                "name": "Läkemedelsverket (pdf 29 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/lakemedelsverket.pdf"
+            },
+            {
+                "name": "Mediemyndigheten (pdf 58 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/mediemyndigheten.pdf"
+            },
+            {
+                "name": "Mobility Sweden (pdf 140 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/mobility-sweden.pdf"
+            },
+            {
+                "name": "Myndigheten för delaktighet (pdf 55 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/myndigheten-for-delaktighet.pdf"
+            },
+            {
+                "name": "Myndigheten för digital förvaltning (DIGG) (pdf 105 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/myndigheten-for-digital-forvaltning-digg.pdf"
+            },
+            {
+                "name": "Näringslivets Producentansvar (pdf 432 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/naringslivets-producentansvar.pdf"
+            },
+            {
+                "name": "Patent- och marknadsdomstolen (PMD) (pdf 72 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/patent--och-marknadsdomstolen-pmd.pdf"
+            },
+            {
+                "name": "Patent- och registreringsverket (PRV) (pdf 225 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/patent--och-registreringsverket-prv.pdf"
+            },
+            {
+                "name": "Polismyndigheten (pdf 61 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/polismyndigheten.pdf"
+            },
+            {
+                "name": "Post- och telestyrelsen (PTS) (pdf 142 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/post--och-telestyrelsen-pts-ud2026_15243.pdf"
+            },
+            {
+                "name": "RISE (pdf 124 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/rise-ud202615243.pdf"
+            },
+            {
+                "name": "Rymdstyrelsen (pdf 45 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/rymdstyrelsen.pdf"
+            },
+            {
+                "name": "SLU (pdf 23 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/slu.pdf"
+            },
+            {
+                "name": "SMHI (pdf 79 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/smhi.pdf"
+            },
+            {
+                "name": "Socialstyrelsen (pdf 100 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/socialstyrelsen.pdf"
+            },
+            {
+                "name": "Strålsäkerhetsmyndigheten (pdf 261 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/stralsakerhetsmyndigheten.pdf"
+            },
+            {
+                "name": "Svenska Informations- och Telekommunikationsstandardiseringen (pdf 116 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/svenska-informations--och-telekommunikationsstandardiseringen.pdf"
+            },
+            {
+                "name": "Svenskt Näringsliv (pdf 226 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/svenskt-naringsliv-ud2026-15243.pdf"
+            },
+            {
+                "name": "Sveriges kommuner och regioner (SKR) (pdf 19 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/sveriges-kommuner-och-regioner-skr.pdf"
+            },
+            {
+                "name": "Sveriges Konsumenter (pdf 297 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/sveriges-konsumenter-ud2026-15243.pdf"
+            },
+            {
+                "name": "Swedisol (pdf 462 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/swedisol-ud2026-15243.pdf"
+            },
+            {
+                "name": "TCO (pdf 103 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/tco-ud2026-15243.pdf"
+            },
+            {
+                "name": "Teknikföretagen (pdf 93 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/teknikforetagen.pdf"
+            },
+            {
+                "name": "Tillväxtverket (pdf 145 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/tillvaxtverket.pdf"
+            },
+            {
+                "name": "Trafikverket (pdf 171 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/trafikverket.pdf"
+            },
+            {
+                "name": "Transportstyrelsen (pdf 121 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/transportstyrelsen.pdf"
+            },
+            {
+                "name": "VA & VVS-Fabrikanterna (pdf 215 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/va--vvs-fabrikanterna-ud2026-15243.pdf"
+            },
+            {
+                "name": "Verket för innovationssystem (Vinnova) (pdf 58 kB)",
+                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/verket-for-innovationssystem-vinnova.pdf"
+            }
+        ],
+        "categories": []
+    },
+    {
+        "title": "Remiss av promemorian EU:s nya tullkodex – kompletteringar i svensk rätt",
+        "url": "/remisser/2026/10/remiss-av-promemorian-eus-nya-tullkodex--kompletteringar-i-svensk-ratt/",
+        "published": "2026-10-27",
+        "updated": null,
+        "types": [
+            "2099"
+        ],
+        "senders": [
+            "1285"
+        ],
+        "summary": "Här kan du ta del av till vilka instanser som regeringen har remitterat promemorian EU:s nya tullkodex – kompletteringar i svensk rätt.",
+        "id": "Diarienummer: Fi2026/02070",
+        "shortcuts": [
+            {
+                "name": "Promemoria: EU:s nya tullkodex – kompletteringar i svensk rätt",
+                "url": "/rattsliga-dokument/departementsserien-och-promemorior/2026/10/eus-nya-tullkodex--kompletteringar-i-svensk-ratt/"
+            }
+        ],
+        "attachments": [
+            {
+                "name": "Remissinstanser för promemorian EU:s nya tullkodex – kompletteringar i svensk rätt (pdf 155 kB)",
+                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/remissinstanser-for-promemorian-eus-nya-tullkodex--kompletteringar-i-svensk-ratt.pdf"
+            },
+            {
+                "name": "Brottsförebyggande rådet (pdf 110 kB)",
+                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/brottsforebyggande-radet.pdf"
+            },
+            {
+                "name": "Förvaltningsrätten i Malmö (pdf 149 kB)",
+                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/forvaltningsratten-i-malmo.pdf"
+            },
+            {
+                "name": "Havs- och vattenmyndigheten (pdf 135 kB)",
+                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/havs--och-vattenmyndigheten.pdf"
+            },
+            {
+                "name": "Institutet för mänskliga rättigheter (pdf 439 kB)",
+                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/institutet-for-manskliga-rattigheter.pdf"
+            },
+            {
+                "name": "Livsmedelsverket (pdf 102 kB)",
+                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/livsmedelsverket.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Norrbottens län (pdf 370 kB)",
+                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/lansstyrelsen-i-norrbottens-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Stockholms län (pdf 60 kB)",
+                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/lansstyrelsen-i-stockholms-lan.pdf"
+            },
+            {
+                "name": "Myndigheten för digital förvaltning (pdf 395 kB)",
+                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/myndigheten-for-digital-forvaltning.pdf"
+            },
+            {
+                "name": "Sjöfartsverket (pdf 147 kB)",
+                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/sjofartsverket.pdf"
+            },
+            {
+                "name": "Statens jordbruksverk (pdf 99 kB)",
+                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/statens-jordbruksverk.pdf"
+            },
+            {
+                "name": "Statskontoret (pdf 369 kB)",
+                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/statskontoret.pdf"
+            },
+            {
+                "name": "Sveriges Bryggerier (pdf 296 kB)",
+                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/sveriges-bryggerier.pdf"
+            },
+            {
+                "name": "Upphandlingsmyndigheten (pdf 71 kB)",
+                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/upphandlingsmyndigheten.pdf"
+            }
+        ],
+        "categories": [
+            "1267",
+            "1012"
+        ],
+        "chains": [
+            "8005b024cc4a7caa"
+        ]
+    },
+    {
+        "title": "Remiss av Europeiska kommissionens förslag till förordning om offentliga kontrakt och koncessioner (rättsakten om offentlig upphandling) COM (2026) 590",
+        "url": "/remisser/2026/10/remiss-av-europeiska-kommissionens-forslag-till-forordning-om-offentliga-kontrakt-och-koncessioner-rattsakten-om-offentlig-upphandling-com-2026-590/",
+        "published": "2026-10-08",
+        "updated": null,
+        "types": [
+            "2099"
+        ],
+        "senders": [
+            "1285"
+        ],
+        "summary": "Här kan du ta del av till vilka instanser som regeringen har remitterat Europeiska kommissionens förslag till förordning om offentliga kontrakt och koncessioner (rättsakten om offentlig upphandling) COM (2026) 590.",
+        "id": "Diarienummer: Fi2026/01885",
+        "shortcuts": [
+            {
+                "name": "Kommissionens förslag till en förordning om offentlig upphandling (pdf)",
+                "url": "/contentassets/212b69bc90644c0991bf527e92ace7d2/kommissionens-forslag-till-en-forordning-om-offentlig-upphandling.pdf"
+            },
+            {
+                "name": "Bilagor till kommissionens förslag (pdf)",
+                "url": "/contentassets/212b69bc90644c0991bf527e92ace7d2/bilagor-till-kommissionens-forslag.pdf"
+            },
+            {
+                "name": "Kommissionens förslag till förordning om offentliga kontrakt och koncessioner (rättsakten om offentlig upphandling) COM (2026) 59, på webbplatsen EUR-Lex- extern webbplats,",
+                "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52026PC0590"
+            }
+        ],
+        "attachments": [
+            {
+                "name": "Remissinstanser för Europeiska kommissionens förslag till förordning om offentliga kontrakt och koncessioner (rättsakten om offentlig upphandling) (pdf 177 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/remissinstanser-for-europeiska-kommissionens-forslag-till-forordning-om-offentliga-kontrakt-och-koncessioner-rattsakten-om-offentlig-upphandling/"
+            },
+            {
+                "name": "165. Svenskt Näringsliv.PDF (pdf 464 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/165.-svenskt-naringsliv.pdf"
+            },
+            {
+                "name": "166. Svenskt Vatten.PDF (pdf 2 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/166.-svenskt-vatten.pdf"
+            },
+            {
+                "name": "167.  Sveriges advokatsamfund.PDF (pdf 338 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/167.--sveriges-advokatsamfund.pdf"
+            },
+            {
+                "name": "168. Saco.PDF (pdf 4 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/168.-saco.pdf"
+            },
+            {
+                "name": "170. Sveriges Arkitekter.PDF (pdf 4 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/170.-sveriges-arkitekter.pdf"
+            },
+            {
+                "name": "172. Sveriges Kommuner och Regioner.PDF (pdf 12 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/172.-sveriges-kommuner-och-regioner.pdf"
+            },
+            {
+                "name": "175. Sveriges Offentliga Inköpare (SOI).PDF (pdf 339 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/175.-sveriges-offentliga-inkopare-soi.pdf"
+            },
+            {
+                "name": "176.  SVT.PDF (pdf 873 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/176.--svt.pdf"
+            },
+            {
+                "name": "179. Swedavia AB.PDF (pdf 3 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/179.-swedavia-ab.pdf"
+            },
+            {
+                "name": "Advokatfirman Kahn Pedersen KB (pdf 648 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/advokatfirman-kahn-pedersen-kb.pdf"
+            },
+            {
+                "name": "Advokatfirman Ulfsdotter AB (pdf 218 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/advokatfirman-ulfsdotter-ab.pdf"
+            },
+            {
+                "name": "Almega (pdf 11 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/almega.pdf"
+            },
+            {
+                "name": "Antirio AB (pdf 41 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/antirio-ab.pdf"
+            },
+            {
+                "name": "Arbetsförmedlingen (pdf 4 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/arbetsformedlingen.pdf"
+            },
+            {
+                "name": "Arbetsgivarverket (pdf 2 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/arbetsgivarverket.pdf"
+            },
+            {
+                "name": "Arbetsmiljöverket (pdf 158 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/arbetsmiljoverket.pdf"
+            },
+            {
+                "name": "Avfall Sverige (pdf 7 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/avfall-sverige.pdf"
+            },
+            {
+                "name": "BIM Alliance (pdf 211 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/bim-alliance.pdf"
+            },
+            {
+                "name": "Bodens kommun (pdf 768 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/bodens-kommun.pdf"
+            },
+            {
+                "name": "Bolagsverket (pdf 3 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/bolagsverket.pdf"
+            },
+            {
+                "name": "Borgholms kommun (pdf 91 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/borgholms-kommun.pdf"
+            },
+            {
+                "name": "Borås kommun (pdf 67 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/boras-kommun.pdf"
+            },
+            {
+                "name": "Boverket (pdf 1 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/boverket.pdf"
+            },
+            {
+                "name": "Bräcke kommun (pdf 1 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/bracke-kommun.pdf"
+            },
+            {
+                "name": "Byggföretagen (pdf 272 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/byggforetagen.pdf"
+            },
+            {
+                "name": "Byggherrarna (pdf 3 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/byggherrarna.pdf"
+            },
+            {
+                "name": "Domstolsverket (pdf 162 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/domstolsverket.pdf"
+            },
+            {
+                "name": "Ekobrottsmyndigheten (pdf 2 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/ekobrottsmyndigheten.pdf"
+            },
+            {
+                "name": "Ellevio.PDF (pdf 2 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/ellevio.pdf"
+            },
+            {
+                "name": "Energiföretagen Sverige (pdf 7 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/energiforetagen-sverige.pdf"
+            },
+            {
+                "name": "Energigas Sverige (pdf 460 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/energigas-sverige.pdf"
+            },
+            {
+                "name": "Famna (pdf 7 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/famna.pdf"
+            },
+            {
+                "name": "Fortifikationsverket (pdf 2 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/fortifikationsverket.pdf"
+            },
+            {
+                "name": "Fremia (pdf 8 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/fremia.pdf"
+            },
+            {
+                "name": "Funktionsrätt Sverige (pdf 146 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/funktionsratt-sverige.pdf"
+            },
+            {
+                "name": "Företagarna (pdf 241 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/foretagarna.pdf"
+            },
+            {
+                "name": "Försvarets materialverk (pdf 20 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/forsvarets-materialverk.pdf"
+            },
+            {
+                "name": "Försvarsmakten (pdf 4 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/forsvarsmakten.pdf"
+            },
+            {
+                "name": "Försäkringskassan (pdf 78 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/forsakringskassan.pdf"
+            },
+            {
+                "name": "Förvaltningsrätten i Malmö (pdf 2 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/forvaltningsratten-i-malmo.pdf"
+            },
+            {
+                "name": "Förvaltningsrätten i Stockholm (pdf 293 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/forvaltningsratten-i-stockholm.pdf"
+            },
+            {
+                "name": "Gislaveds kommun (pdf 3 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/gislaveds-kommun.pdf"
+            },
+            {
+                "name": "Gotlands kommun (pdf 3 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/gotlands-kommun.pdf"
+            },
+            {
+                "name": "Göteborgs kommun (pdf 3 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/goteborgs-kommun.pdf"
+            },
+            {
+                "name": "Herrljunga kommun (pdf 60 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/herrljunga-kommun.pdf"
+            },
+            {
+                "name": "Hovrätten för Övre Norrland (pdf 134 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/hovratten-for-ovre-norrland.pdf"
+            },
+            {
+                "name": "Hudiksvalls kommun (pdf 143 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/hudiksvalls-kommun.pdf"
+            },
+            {
+                "name": "Husbyggnadsvaror HBV Förening (pdf 207 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/husbyggnadsvaror-hbv-forening.pdf"
+            },
+            {
+                "name": "Ideella Sverige (pdf 104 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/ideella-sverige.pdf"
+            },
+            {
+                "name": "Implementeringsrådet (pdf 79 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/implementeringsradet.pdf"
+            },
+            {
+                "name": "Industriarbetsgivarna (pdf 4 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/industriarbetsgivarna.pdf"
+            },
+            {
+                "name": "Instituet Mot Mutor (pdf 3 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/instituet-mot-mutor.pdf"
+            },
+            {
+                "name": "IVL Svenska Miljöinstitutet (pdf 9 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/ivl-svenska-miljoinstitutet.pdf"
+            },
+            {
+                "name": "Kammarkollegiet (pdf 212 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kammarkollegiet.pdf"
+            },
+            {
+                "name": "Kammarrätten i Göteborg (pdf 168 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kammarratten-i-goteborg.pdf"
+            },
+            {
+                "name": "Karlstads kommun (pdf 400 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/karlstads-kommun.pdf"
+            },
+            {
+                "name": "Kiruna kommun (pdf 2 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kiruna-kommun.pdf"
+            },
+            {
+                "name": "Klimatkommunerna (pdf 5 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/klimatkommunerna.pdf"
+            },
+            {
+                "name": "Kommerskollegium (pdf 10 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kommerskollegium.pdf"
+            },
+            {
+                "name": "Konkurrensverket (pdf 41 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/konkurrensverket.pdf"
+            },
+            {
+                "name": "Kriminalvården (pdf 86 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kriminalvarden.pdf"
+            },
+            {
+                "name": "Kronofogdemyndigheten (pdf 128 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kronofogdemyndigheten.pdf"
+            },
+            {
+                "name": "Kungsbacka kommun (pdf 194 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kungsbacka-kommun.pdf"
+            },
+            {
+                "name": "Kungsörs kommun (pdf 121 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kungsors-kommun.pdf"
+            },
+            {
+                "name": "Kustbevakningen (pdf 1 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kustbevakningen.pdf"
+            },
+            {
+                "name": "Lantbrukarnas Riksförbund (pdf 3 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/lantbrukarnas-riksforbund.pdf"
+            },
+            {
+                "name": "Lif - de förskande läkemedelsföretagen (pdf 10 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/lif---de-forskande-lakemedelsforetagen.pdf"
+            },
+            {
+                "name": "Linköpings kommun (pdf 1 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/linkopings-kommun.pdf"
+            },
+            {
+                "name": "Livsmedelsverket (pdf 371 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/livsmedelsverket.pdf"
+            },
+            {
+                "name": "LO (pdf 112 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/lo.pdf"
+            },
+            {
+                "name": "Ludvika kommun (pdf 3 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/ludvika-kommun.pdf"
+            },
+            {
+                "name": "Luftfartsverkets (LFV) (pdf 2 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/luftfartsverkets-lfv.pdf"
+            },
+            {
+                "name": "Luleå kommun (pdf 563 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/lulea-kommun.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Norrbottens län (pdf 415 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/lansstyrelsen-i-norrbottens-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Uppsala (pdf 71 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/lansstyrelsen-i-uppsala.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Värmland (pdf 499 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/lansstyrelsen-i-varmland.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Västra Götaland (pdf 3 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/lansstyrelsen-i-vastra-gotaland.pdf"
+            },
+            {
+                "name": "Migrationsverket (pdf 1 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/migrationsverket.pdf"
+            },
+            {
+                "name": "Miljömärkning Sverige AB (pdf 2 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/miljomarkning-sverige-ab.pdf"
+            },
+            {
+                "name": "Mobility Sweden (pdf 391 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/mobility-sweden.pdf"
+            },
+            {
+                "name": "Myndigheten för digital förvaltning (pdf 3 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/myndigheten-for-digital-forvaltning.pdf"
+            },
+            {
+                "name": "Mölndals kommun (pdf 3 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/molndals-kommun.pdf"
+            },
+            {
+                "name": "Naturvårdsverket (pdf 210 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/naturvardsverket.pdf"
+            },
+            {
+                "name": "Norrköpings kommun (pdf 227 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/norrkopings-kommun.pdf"
+            },
+            {
+                "name": "Nykvarns kommun (pdf 3 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/nykvarns-kommun.pdf"
+            },
+            {
+                "name": "Nynäshamns kommun (pdf 182 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/nynashamns-kommun.pdf"
+            },
+            {
+                "name": "Orsa kommun (pdf 1 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/orsa-kommun.pdf"
+            },
+            {
+                "name": "Patent- och registreringsverket (PRV) (pdf 6 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/patent--och-registreringsverket-prv.pdf"
+            },
+            {
+                "name": "Piteå kommun (pdf 1 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/pitea-kommun.pdf"
+            },
+            {
+                "name": "Post- och telestyrelsen (PTS) (pdf 365 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/post--och-telestyrelsen-pts.pdf"
+            },
+            {
+                "name": "PostNord  AB (pdf 1 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/postnord--ab.pdf"
+            },
+            {
+                "name": "Regelrådet (pdf 98 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/regelradet.pdf"
+            },
+            {
+                "name": "Region Gävleborg (pdf 2 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/region-gavleborg.pdf"
+            },
+            {
+                "name": "Region Jönköpings län (pdf 269 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/region-jonkopings-lan.pdf"
+            },
+            {
+                "name": "Region Skåne (pdf 4 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/region-skane.pdf"
+            },
+            {
+                "name": "Region Stockholm (pdf 5 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/region-stockholm.pdf"
+            },
+            {
+                "name": "Region Västernorrland (pdf 4 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/region-vasternorrland.pdf"
+            },
+            {
+                "name": "Riksantikvarieämbetet (pdf 145 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/riksantikvarieambetet.pdf"
+            },
+            {
+                "name": "RISE (pdf 1017 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/rise.pdf"
+            },
+            {
+                "name": "Rättviks kommun (pdf 6 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/rattviks-kommun.pdf"
+            },
+            {
+                "name": "Sinfra (pdf 4 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sinfra.pdf"
+            },
+            {
+                "name": "SJ AB (pdf 166 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sj-ab.pdf"
+            },
+            {
+                "name": "Sjöfartsverket (pdf 156 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sjofartsverket.pdf"
+            },
+            {
+                "name": "Skatteverket (pdf 3 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/skatteverket.pdf"
+            },
+            {
+                "name": "Skellefteå kommun (pdf 2 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/skelleftea-kommun.pdf"
+            },
+            {
+                "name": "Skellefteå Kraft AB (pdf 85 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/skelleftea-kraft-ab.pdf"
+            },
+            {
+                "name": "Smedjebackens kommun (pdf 1 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/smedjebackens-kommun.pdf"
+            },
+            {
+                "name": "Statens veterinärmedicinska anstalt (pdf 1 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/statens-veterinarmedicinska-anstalt.pdf"
+            },
+            {
+                "name": "Statskontoret (pdf 89 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/statskontoret.pdf"
+            },
+            {
+                "name": "Stockholms stad (pdf 5 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/stockholms-stad.pdf"
+            },
+            {
+                "name": "Stockholms universitet (pdf 239 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/stockholms-universitet.pdf"
+            },
+            {
+                "name": "Strömsunds kommun (pdf 258 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/stromsunds-kommun.pdf"
+            },
+            {
+                "name": "Styrelsen för ackreditering och teknisk kontroll (Swedac) (pdf 2 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/styrelsen-for-ackreditering-och-teknisk-kontroll-swedac.pdf"
+            },
+            {
+                "name": "Svensk Kollektivtrafik (pdf 108 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/svensk-kollektivtrafik.pdf"
+            },
+            {
+                "name": "Svenska institutet för standarder (SIS) (pdf 377 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/svenska-institutet-for-standarder-sis.pdf"
+            },
+            {
+                "name": "Svenska Naturskyddsföreningen (pdf 7 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/svenska-naturskyddsforeningen.pdf"
+            },
+            {
+                "name": "Svenska Taxiförbundet (pdf 2 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/svenska-taxiforbundet.pdf"
+            },
+            {
+                "name": "Svenskt Näringsliv (pdf 417 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/svenskt-naringsliv.pdf"
+            },
+            {
+                "name": "Svenskt Vatten (pdf 2 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/svenskt-vatten.pdf"
+            },
+            {
+                "name": "Sveriges advokatsamfund (pdf 338 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sveriges-advokatsamfund.pdf"
+            },
+            {
+                "name": "Sveriges Arkitekter (pdf 4 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sveriges-arkitekter.pdf"
+            },
+            {
+                "name": "Sveriges Kommuner och Regioner (pdf 12 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sveriges-kommuner-och-regioner.pdf"
+            },
+            {
+                "name": "Sveriges Offentliga Inköpare (SOI) (pdf 328 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sveriges-offentliga-inkopare-soi.pdf"
+            },
+            {
+                "name": "SVT (pdf 877 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/svt.pdf"
+            },
+            {
+                "name": "Swedavia AB (pdf 3 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/swedavia-ab.pdf"
+            },
+            {
+                "name": "Swedish Medtech (pdf 268 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/swedish-medtech.pdf"
+            },
+            {
+                "name": "Säkerhets- och försvarsföretagen (SOFF) (pdf 6 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sakerhets--och-forsvarsforetagen-soff.pdf"
+            },
+            {
+                "name": "Säkerhetspolisen (pdf 1 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sakerhetspolisen.pdf"
+            },
+            {
+                "name": "Södertälje kommun (pdf 1 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sodertalje-kommun.pdf"
+            },
+            {
+                "name": "Södertörns högskola (pdf 254 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sodertorns-hogskola.pdf"
+            },
+            {
+                "name": "TCO (pdf 179 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/tco.pdf"
+            },
+            {
+                "name": "Teknikföretagen (pdf 78 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/teknikforetagen.pdf"
+            },
+            {
+                "name": "Totalförsvarets forskningsinstitut (FOI) (pdf 3 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/totalforsvarets-forskningsinstitut-foi.pdf"
+            },
+            {
+                "name": "Trafikverket (pdf 368 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/trafikverket.pdf"
+            },
+            {
+                "name": "Transparency International Sverige (pdf 2 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/transparency-international-sverige.pdf"
+            },
+            {
+                "name": "Transportföretagen (pdf 160 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/transportforetagen.pdf"
+            },
+            {
+                "name": "Umeå kommun (pdf 338 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/umea-kommun.pdf"
+            },
+            {
+                "name": "Upphandlingsmyndigheten (pdf 1 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/upphandlingsmyndigheten.pdf"
+            },
+            {
+                "name": "Vinnova (pdf 7 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/vinnova.pdf"
+            },
+            {
+                "name": "Visita (pdf 5 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/visita.pdf"
+            },
+            {
+                "name": "Västra Götalandsregionen (pdf 169 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/vastra-gotalandsregionen.pdf"
+            },
+            {
+                "name": "Åmåls kommun (pdf 153 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/amals-kommun.pdf"
+            },
+            {
+                "name": "Åsele kommun (pdf 1 MB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/asele-kommun.pdf"
+            },
+            {
+                "name": "Örnsköldsviks kommun (pdf 298 kB)",
+                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/ornskoldsviks-kommun.pdf"
+            }
+        ],
+        "categories": [
+            "2194",
+            "1012"
+        ]
+    },
+    {
+        "title": "Remiss av Promemoria Genomförande av det reviderade direktivet om hamnstatskontroll",
+        "url": "/remisser/2026/09/remiss-av-promemoria-genomforande-av-det-reviderade-direktivet-om-hamnstatskontroll/",
+        "published": "2026-09-11",
+        "updated": null,
+        "types": [
+            "2099"
+        ],
+        "senders": [
+            "2425"
+        ],
+        "summary": "Här kan du ta del av till vilka instanser som regeringen har remitterat promemorian Genomförande av det reviderade direktivet om hamnstatskontroll.",
+        "id": "Diarienummer: LI2026/01634",
+        "shortcuts": [
+            {
+                "name": "Promemoria: Genomförande av det reviderade direktivet om hamnstatskontroll.pdf",
+                "url": "/contentassets/86cd0dc3a7f34f38a80dc816ca03af57/promemoria-hamnstatskontroll.pdf"
+            }
+        ],
+        "attachments": [
+            {
+                "name": "Remissinstanser för promemorian Genomförande av det reviderade direktivet om hamnstatskontroll (pdf 135 kB)",
+                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/remissinstanser-for-promemorian-genomforande-av-det-reviderade-direktivet-om-hamnstatskontroll.pdf"
+            },
+            {
+                "name": "Förvaltningsrätten i Linköping (pdf 105 kB)",
+                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/forvaltningsratten-i-linkoping.pdf"
+            },
+            {
+                "name": "Kammarrätten i Jönköping (pdf 111 kB)",
+                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/kammarratten-i-jonkoping.pdf"
+            },
+            {
+                "name": "Kustbevakningen (pdf 124 kB)",
+                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/kustbevakningen.pdf"
+            },
+            {
+                "name": "Seko  (pdf 285 kB)",
+                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/seko-.pdf"
+            },
+            {
+                "name": "Sjöbefälsföreningen (pdf 290 kB)",
+                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/sjobefalsforeningen.pdf"
+            },
+            {
+                "name": "Sjöfartsverket (pdf 131 kB)",
+                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/sjofartsverket.pdf"
+            },
+            {
+                "name": "Stockholms universitet (pdf 121 kB)",
+                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/stockholms-universitet.pdf"
+            },
+            {
+                "name": "Svensk Sjöfart (pdf 152 kB)",
+                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/svensk-sjofart.pdf"
+            },
+            {
+                "name": "Sveriges hamnar (pdf 196 kB)",
+                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/sveriges-hamnar.pdf"
+            },
+            {
+                "name": "Transportstyrelsen (pdf 142 kB)",
+                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/transportstyrelsen.pdf"
+            }
+        ],
+        "categories": [
+            "1274"
+        ]
+    },
+    {
+        "title": "Infrastruktur- och bostadsminister Parisa Liljestrand besöker Göteborg",
+        "url": "/pressmeddelanden/2026/12/infrastruktur--och-bostadsminister-parisa-liljestrand-besoker-goteborg/",
+        "published": "2026-12-11",
+        "updated": null,
+        "types": [
+            "1334"
+        ],
+        "senders": [
+            "2840",
+            "2425"
+        ],
+        "summary": "Fredagen den 11 december besöker infrastruktur- och bostadsminister Parisa Liljestrand Göteborg för att delta vid invigningen av den första delen av Västlänken.",
+        "id": null,
+        "shortcuts": [],
+        "attachments": [],
+        "categories": [
+            "1274"
+        ]
+    },
+    {
+        "title": "Miljö- och klimatminister Emma Ytterell deltar i miljörådet",
+        "url": "/pressmeddelanden/2026/12/miljo--och-klimatminister-emma-ytterell-deltar-i-miljoradet/",
+        "published": "2026-12-11",
+        "updated": null,
+        "types": [
+            "1334"
+        ],
+        "senders": [
+            "2826",
+            "1291"
+        ],
+        "summary": "Miljö- och klimatminister Emma Ytterell deltar i miljörådet i Bryssel den 11 december. I fokus står EU:s utsläppshandelssystem (EU ETS) där målet är att rådet ska anta en allmän riktlinje.",
+        "id": null,
+        "shortcuts": [
+            {
+                "name": "Kommenterad dagordning inför miljörådet den 11 december 2026",
+                "url": "/kommenterade-dagordningar/2026/12/kommenterad-dagordning-infor-miljoradet-11-december-2026/"
+            },
+            {
+                "name": "Om miljörådet på ministerrådets webbplats- extern webbplats,",
+                "url": "https://www.consilium.europa.eu/sv/meetings/env/2026/12/11/"
+            }
+        ],
+        "attachments": [],
+        "categories": [
+            "1252",
+            "2211",
+            "1012"
         ]
     },
     {
@@ -1418,197 +2541,6 @@
         "chains": [
             "fd7953248a14c7ed"
         ]
-    },
-    {
-        "title": "Remiss av Förslag till Europaparlamentets och rådets förordning om europeisk standardisering och om upphävande av Europaparlamentets och rådets förordning (EU) nr 1025/2012",
-        "url": "/remisser/2026/11/remiss-av-forslag-till-europaparlamentets-och-radets-forordning-om-europeisk-standardisering-och-om-upphavande-av-europaparlamentets-och-radets-forordning-eu-nr-10252012-ud202615243/",
-        "published": "2026-11-06",
-        "updated": "2026-12-10",
-        "types": [
-            "2099"
-        ],
-        "senders": [
-            "1295"
-        ],
-        "summary": "Här kan du ta del svaren från dem som har ombetts att svara på remissen UD2026/15243 Förslag till Europaparlamentets och rådets förordning om\neuropeisk standardisering och om upphävande av\nEuropaparlamentets och rådets förordning (EU) nr 1025/2012. Övriga yttranden finns tillgängliga i departementet.",
-        "id": "Diarienummer: UD2026/15243",
-        "shortcuts": [
-            {
-                "name": "Proposal for a regulation of the European Parliament and of the Council on European standardisation, repealing Regulation (EU) No 1025/2012 of the European Parliament and of the Council (på engelska)",
-                "url": "/contentassets/b71b0645d20d4730b25f4858634747de/proposal-for-a-regulation-of-the-european-parliament-and-of-the-council-on-european-standardisation-repealing-regulation-eu-no-10252012-of-the-european-parliament-and-of-the-council.pdf"
-            },
-            {
-                "name": "Faktapromemoria: Förslag till revidering av EU:s standardiseringsförordning",
-                "url": "/faktapromemoria/2026/11/202627fpm13/"
-            }
-        ],
-        "attachments": [
-            {
-                "name": "Remissinstanser för Förslag till Europaparlamentets och rådets förordning om europeisk standardisering och rådets förordning (EU) nr 1025/2012, UD2026/15243 (pdf 89 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/remissinstanser-for-forslag-till-europaparlamentets-och-radets-forordning-om-europeisk-standardisering-och-radets-forordning-eu-nr-10252012-ud202615243.pdf"
-            },
-            {
-                "name": "Bolagsverket (pdf 39 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/bolagsverket.pdf"
-            },
-            {
-                "name": "Boverket (pdf 111 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/boverket.pdf"
-            },
-            {
-                "name": "Brandskyddsföreningen (pdf 38 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/brandskyddsforeningen.pdf"
-            },
-            {
-                "name": "E-hälsomyndigheten (pdf 67 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/e-halsomyndigheten.pdf"
-            },
-            {
-                "name": "Energiföretagen (pdf 187 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/energiforetagen.pdf"
-            },
-            {
-                "name": "Energimyndigheten (pdf 130 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/energimyndigheten.pdf"
-            },
-            {
-                "name": "Epiroc (pdf 238 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/epiroc.pdf"
-            },
-            {
-                "name": "Folkhälsomyndigheten (pdf 82 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/folkhalsomyndigheten.pdf"
-            },
-            {
-                "name": "Funktionsrätt Sverige (pdf 69 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/funktionsratt-sverige.pdf"
-            },
-            {
-                "name": "Försvarets materielverk (FMV) (pdf 241 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/forsvarets-materielverk-fmv.pdf"
-            },
-            {
-                "name": "Försvarsmakten (pdf 31 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/forsvarsmakten.pdf"
-            },
-            {
-                "name": "Inspektionen för vård och omsorg (IVO) (pdf 62 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/inspektionen-for-vard-och-omsorg-ivo.pdf"
-            },
-            {
-                "name": "Jämställdhetsmyndigheten (pdf 94 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/jamstalldhetsmyndigheten.pdf"
-            },
-            {
-                "name": "Kemikalieinspektionen (pdf 41 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/kemikalieinspektionen.pdf"
-            },
-            {
-                "name": "Konkurrensverket (pdf 250 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/konkurrensverket.pdf"
-            },
-            {
-                "name": "Konsumentverket (pdf 40 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/konsumentverket.pdf"
-            },
-            {
-                "name": "Kungliga Tekniska Högskolan (KTH) (pdf 59 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/kungliga-tekniska-hogskolan-kth.pdf"
-            },
-            {
-                "name": "Livsmedelsverket (pdf 292 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/livsmedelsverket.pdf"
-            },
-            {
-                "name": "LO (pdf 47 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/lo.pdf"
-            },
-            {
-                "name": "Läkemedelsverket (pdf 29 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/lakemedelsverket.pdf"
-            },
-            {
-                "name": "Mediemyndigheten (pdf 58 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/mediemyndigheten.pdf"
-            },
-            {
-                "name": "Mobility Sweden (pdf 140 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/mobility-sweden.pdf"
-            },
-            {
-                "name": "Myndigheten för delaktighet (pdf 55 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/myndigheten-for-delaktighet.pdf"
-            },
-            {
-                "name": "Myndigheten för digital förvaltning (DIGG) (pdf 105 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/myndigheten-for-digital-forvaltning-digg.pdf"
-            },
-            {
-                "name": "Näringslivets Producentansvar (pdf 432 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/naringslivets-producentansvar.pdf"
-            },
-            {
-                "name": "Patent- och marknadsdomstolen (PMD) (pdf 72 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/patent--och-marknadsdomstolen-pmd.pdf"
-            },
-            {
-                "name": "Patent- och registreringsverket (PRV) (pdf 225 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/patent--och-registreringsverket-prv.pdf"
-            },
-            {
-                "name": "Polismyndigheten (pdf 61 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/polismyndigheten.pdf"
-            },
-            {
-                "name": "Rymdstyrelsen (pdf 45 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/rymdstyrelsen.pdf"
-            },
-            {
-                "name": "SLU (pdf 23 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/slu.pdf"
-            },
-            {
-                "name": "SMHI (pdf 79 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/smhi.pdf"
-            },
-            {
-                "name": "Socialstyrelsen (pdf 100 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/socialstyrelsen.pdf"
-            },
-            {
-                "name": "Strålsäkerhetsmyndigheten (pdf 261 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/stralsakerhetsmyndigheten.pdf"
-            },
-            {
-                "name": "Svenska Informations- och Telekommunikationsstandardiseringen (pdf 116 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/svenska-informations--och-telekommunikationsstandardiseringen.pdf"
-            },
-            {
-                "name": "Sveriges kommuner och regioner (SKR) (pdf 19 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/sveriges-kommuner-och-regioner-skr.pdf"
-            },
-            {
-                "name": "Teknikföretagen (pdf 93 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/teknikforetagen.pdf"
-            },
-            {
-                "name": "Tillväxtverket (pdf 145 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/tillvaxtverket.pdf"
-            },
-            {
-                "name": "Trafikverket (pdf 171 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/trafikverket.pdf"
-            },
-            {
-                "name": "Transportstyrelsen (pdf 121 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/transportstyrelsen.pdf"
-            },
-            {
-                "name": "Verket för innovationssystem (Vinnova) (pdf 58 kB)",
-                "url": "/contentassets/d32193fb110c4d23b2565338d517fcdd/verket-for-innovationssystem-vinnova.pdf"
-            }
-        ],
-        "categories": []
     },
     {
         "title": "Remiss av promemoria Ändring av detaljplan",
@@ -2766,580 +3698,6 @@
         ],
         "categories": [
             "1233"
-        ]
-    },
-    {
-        "title": "Remiss av Europeiska kommissionens förslag till förordning om offentliga kontrakt och koncessioner (rättsakten om offentlig upphandling) COM (2026) 590",
-        "url": "/remisser/2026/10/remiss-av-europeiska-kommissionens-forslag-till-forordning-om-offentliga-kontrakt-och-koncessioner-rattsakten-om-offentlig-upphandling-com-2026-590/",
-        "published": "2026-10-08",
-        "updated": null,
-        "types": [
-            "2099"
-        ],
-        "senders": [
-            "1285"
-        ],
-        "summary": "Här kan du ta del av till vilka instanser som regeringen har remitterat Europeiska kommissionens förslag till förordning om offentliga kontrakt och koncessioner (rättsakten om offentlig upphandling) COM (2026) 590.",
-        "id": "Diarienummer: Fi2026/01885",
-        "shortcuts": [
-            {
-                "name": "Kommissionens förslag till en förordning om offentlig upphandling (pdf)",
-                "url": "/contentassets/212b69bc90644c0991bf527e92ace7d2/kommissionens-forslag-till-en-forordning-om-offentlig-upphandling.pdf"
-            },
-            {
-                "name": "Bilagor till kommissionens förslag (pdf)",
-                "url": "/contentassets/212b69bc90644c0991bf527e92ace7d2/bilagor-till-kommissionens-forslag.pdf"
-            },
-            {
-                "name": "Kommissionens förslag till förordning om offentliga kontrakt och koncessioner (rättsakten om offentlig upphandling) COM (2026) 59, på webbplatsen EUR-Lex- extern webbplats,",
-                "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52026PC0590"
-            }
-        ],
-        "attachments": [
-            {
-                "name": "Remissinstanser för Europeiska kommissionens förslag till förordning om offentliga kontrakt och koncessioner (rättsakten om offentlig upphandling) (pdf 177 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/remissinstanser-for-europeiska-kommissionens-forslag-till-forordning-om-offentliga-kontrakt-och-koncessioner-rattsakten-om-offentlig-upphandling/"
-            },
-            {
-                "name": "Advokatfirman Kahn Pedersen KB (pdf 648 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/advokatfirman-kahn-pedersen-kb.pdf"
-            },
-            {
-                "name": "Advokatfirman Ulfsdotter AB (pdf 218 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/advokatfirman-ulfsdotter-ab.pdf"
-            },
-            {
-                "name": "Almega (pdf 11 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/almega.pdf"
-            },
-            {
-                "name": "Antirio AB (pdf 41 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/antirio-ab.pdf"
-            },
-            {
-                "name": "Arbetsförmedlingen (pdf 4 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/arbetsformedlingen.pdf"
-            },
-            {
-                "name": "Arbetsgivarverket (pdf 2 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/arbetsgivarverket.pdf"
-            },
-            {
-                "name": "Arbetsmiljöverket (pdf 158 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/arbetsmiljoverket.pdf"
-            },
-            {
-                "name": "Avfall Sverige (pdf 7 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/avfall-sverige.pdf"
-            },
-            {
-                "name": "BIM Alliance (pdf 211 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/bim-alliance.pdf"
-            },
-            {
-                "name": "Bodens kommun (pdf 768 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/bodens-kommun.pdf"
-            },
-            {
-                "name": "Bolagsverket (pdf 3 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/bolagsverket.pdf"
-            },
-            {
-                "name": "Borgholms kommun (pdf 91 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/borgholms-kommun.pdf"
-            },
-            {
-                "name": "Borås kommun (pdf 67 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/boras-kommun.pdf"
-            },
-            {
-                "name": "Boverket (pdf 1 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/boverket.pdf"
-            },
-            {
-                "name": "Bräcke kommun (pdf 1 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/bracke-kommun.pdf"
-            },
-            {
-                "name": "Byggföretagen (pdf 272 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/byggforetagen.pdf"
-            },
-            {
-                "name": "Byggherrarna (pdf 3 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/byggherrarna.pdf"
-            },
-            {
-                "name": "Domstolsverket (pdf 162 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/domstolsverket.pdf"
-            },
-            {
-                "name": "Ekobrottsmyndigheten (pdf 2 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/ekobrottsmyndigheten.pdf"
-            },
-            {
-                "name": "Ellevio.PDF (pdf 2 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/ellevio.pdf"
-            },
-            {
-                "name": "Energiföretagen Sverige (pdf 7 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/energiforetagen-sverige.pdf"
-            },
-            {
-                "name": "Energigas Sverige (pdf 460 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/energigas-sverige.pdf"
-            },
-            {
-                "name": "Famna (pdf 7 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/famna.pdf"
-            },
-            {
-                "name": "Fortifikationsverket (pdf 2 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/fortifikationsverket.pdf"
-            },
-            {
-                "name": "Fremia (pdf 8 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/fremia.pdf"
-            },
-            {
-                "name": "Funktionsrätt Sverige (pdf 146 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/funktionsratt-sverige.pdf"
-            },
-            {
-                "name": "Företagarna (pdf 241 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/foretagarna.pdf"
-            },
-            {
-                "name": "Försvarets materialverk (pdf 20 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/forsvarets-materialverk.pdf"
-            },
-            {
-                "name": "Försvarsmakten (pdf 4 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/forsvarsmakten.pdf"
-            },
-            {
-                "name": "Försäkringskassan (pdf 78 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/forsakringskassan.pdf"
-            },
-            {
-                "name": "Förvaltningsrätten i Malmö (pdf 2 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/forvaltningsratten-i-malmo.pdf"
-            },
-            {
-                "name": "Förvaltningsrätten i Stockholm (pdf 293 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/forvaltningsratten-i-stockholm.pdf"
-            },
-            {
-                "name": "Gislaveds kommun (pdf 3 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/gislaveds-kommun.pdf"
-            },
-            {
-                "name": "Göteborgs kommun (pdf 3 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/goteborgs-kommun.pdf"
-            },
-            {
-                "name": "Herrljunga kommun (pdf 60 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/herrljunga-kommun.pdf"
-            },
-            {
-                "name": "Hovrätten för Övre Norrland (pdf 134 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/hovratten-for-ovre-norrland.pdf"
-            },
-            {
-                "name": "Hudiksvalls kommun (pdf 143 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/hudiksvalls-kommun.pdf"
-            },
-            {
-                "name": "Husbyggnadsvaror HBV Förening (pdf 207 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/husbyggnadsvaror-hbv-forening.pdf"
-            },
-            {
-                "name": "Ideella Sverige (pdf 104 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/ideella-sverige.pdf"
-            },
-            {
-                "name": "Implementeringsrådet (pdf 79 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/implementeringsradet.pdf"
-            },
-            {
-                "name": "Industriarbetsgivarna (pdf 4 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/industriarbetsgivarna.pdf"
-            },
-            {
-                "name": "Instituet Mot Mutor (pdf 3 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/instituet-mot-mutor.pdf"
-            },
-            {
-                "name": "IVL Svenska Miljöinstitutet (pdf 9 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/ivl-svenska-miljoinstitutet.pdf"
-            },
-            {
-                "name": "Kammarkollegiet (pdf 212 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kammarkollegiet.pdf"
-            },
-            {
-                "name": "Kammarrätten i Göteborg (pdf 168 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kammarratten-i-goteborg.pdf"
-            },
-            {
-                "name": "Karlstads kommun (pdf 400 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/karlstads-kommun.pdf"
-            },
-            {
-                "name": "Kiruna kommun (pdf 2 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kiruna-kommun.pdf"
-            },
-            {
-                "name": "Klimatkommunerna (pdf 5 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/klimatkommunerna.pdf"
-            },
-            {
-                "name": "Kommerskollegium (pdf 10 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kommerskollegium.pdf"
-            },
-            {
-                "name": "Konkurrensverket (pdf 41 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/konkurrensverket.pdf"
-            },
-            {
-                "name": "Kriminalvården (pdf 86 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kriminalvarden.pdf"
-            },
-            {
-                "name": "Kronofogdemyndigheten (pdf 128 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kronofogdemyndigheten.pdf"
-            },
-            {
-                "name": "Kungsbacka kommun (pdf 194 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kungsbacka-kommun.pdf"
-            },
-            {
-                "name": "Kungsörs kommun (pdf 121 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kungsors-kommun.pdf"
-            },
-            {
-                "name": "Kustbevakningen (pdf 1 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/kustbevakningen.pdf"
-            },
-            {
-                "name": "Lantbrukarnas Riksförbund (pdf 3 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/lantbrukarnas-riksforbund.pdf"
-            },
-            {
-                "name": "Lif - de förskande läkemedelsföretagen (pdf 10 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/lif---de-forskande-lakemedelsforetagen.pdf"
-            },
-            {
-                "name": "Linköpings kommun (pdf 1 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/linkopings-kommun.pdf"
-            },
-            {
-                "name": "Livsmedelsverket (pdf 371 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/livsmedelsverket.pdf"
-            },
-            {
-                "name": "LO (pdf 112 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/lo.pdf"
-            },
-            {
-                "name": "Ludvika kommun (pdf 3 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/ludvika-kommun.pdf"
-            },
-            {
-                "name": "Luftfartsverkets (LFV) (pdf 2 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/luftfartsverkets-lfv.pdf"
-            },
-            {
-                "name": "Luleå kommun (pdf 563 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/lulea-kommun.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Norrbottens län (pdf 415 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/lansstyrelsen-i-norrbottens-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Uppsala (pdf 71 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/lansstyrelsen-i-uppsala.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Värmland (pdf 499 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/lansstyrelsen-i-varmland.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Västra Götaland (pdf 3 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/lansstyrelsen-i-vastra-gotaland.pdf"
-            },
-            {
-                "name": "Migrationsverket (pdf 1 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/migrationsverket.pdf"
-            },
-            {
-                "name": "Miljömärkning Sverige AB (pdf 2 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/miljomarkning-sverige-ab.pdf"
-            },
-            {
-                "name": "Mobility Sweden (pdf 391 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/mobility-sweden.pdf"
-            },
-            {
-                "name": "Myndigheten för digital förvaltning (pdf 3 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/myndigheten-for-digital-forvaltning.pdf"
-            },
-            {
-                "name": "Mölndals kommun (pdf 3 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/molndals-kommun.pdf"
-            },
-            {
-                "name": "Naturvårdsverket (pdf 210 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/naturvardsverket.pdf"
-            },
-            {
-                "name": "Norrköpings kommun (pdf 227 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/norrkopings-kommun.pdf"
-            },
-            {
-                "name": "Nykvarns kommun (pdf 3 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/nykvarns-kommun.pdf"
-            },
-            {
-                "name": "Nynäshamns kommun (pdf 182 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/nynashamns-kommun.pdf"
-            },
-            {
-                "name": "Orsa kommun (pdf 1 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/orsa-kommun.pdf"
-            },
-            {
-                "name": "Patent- och registreringsverket (PRV) (pdf 6 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/patent--och-registreringsverket-prv.pdf"
-            },
-            {
-                "name": "Piteå kommun (pdf 1 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/pitea-kommun.pdf"
-            },
-            {
-                "name": "Post- och telestyrelsen (PTS) (pdf 365 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/post--och-telestyrelsen-pts.pdf"
-            },
-            {
-                "name": "PostNord  AB (pdf 1 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/postnord--ab.pdf"
-            },
-            {
-                "name": "Regelrådet (pdf 98 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/regelradet.pdf"
-            },
-            {
-                "name": "Region Gävleborg (pdf 2 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/region-gavleborg.pdf"
-            },
-            {
-                "name": "Region Jönköpings län (pdf 269 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/region-jonkopings-lan.pdf"
-            },
-            {
-                "name": "Region Skåne (pdf 4 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/region-skane.pdf"
-            },
-            {
-                "name": "Region Stockholm (pdf 5 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/region-stockholm.pdf"
-            },
-            {
-                "name": "Region Västernorrland (pdf 4 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/region-vasternorrland.pdf"
-            },
-            {
-                "name": "Riksantikvarieämbetet (pdf 145 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/riksantikvarieambetet.pdf"
-            },
-            {
-                "name": "RISE (pdf 1017 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/rise.pdf"
-            },
-            {
-                "name": "Rättviks kommun (pdf 6 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/rattviks-kommun.pdf"
-            },
-            {
-                "name": "Sinfra (pdf 4 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sinfra.pdf"
-            },
-            {
-                "name": "SJ AB (pdf 166 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sj-ab.pdf"
-            },
-            {
-                "name": "Sjöfartsverket (pdf 156 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sjofartsverket.pdf"
-            },
-            {
-                "name": "Skatteverket (pdf 3 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/skatteverket.pdf"
-            },
-            {
-                "name": "Skellefteå kommun (pdf 2 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/skelleftea-kommun.pdf"
-            },
-            {
-                "name": "Skellefteå Kraft AB (pdf 85 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/skelleftea-kraft-ab.pdf"
-            },
-            {
-                "name": "Smedjebackens kommun (pdf 1 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/smedjebackens-kommun.pdf"
-            },
-            {
-                "name": "Statens veterinärmedicinska anstalt (pdf 1 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/statens-veterinarmedicinska-anstalt.pdf"
-            },
-            {
-                "name": "Statskontoret (pdf 89 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/statskontoret.pdf"
-            },
-            {
-                "name": "Stockholms stad (pdf 5 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/stockholms-stad.pdf"
-            },
-            {
-                "name": "Stockholms universitet (pdf 239 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/stockholms-universitet.pdf"
-            },
-            {
-                "name": "Strömsunds kommun (pdf 258 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/stromsunds-kommun.pdf"
-            },
-            {
-                "name": "Styrelsen för ackreditering och teknisk kontroll (Swedac) (pdf 2 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/styrelsen-for-ackreditering-och-teknisk-kontroll-swedac.pdf"
-            },
-            {
-                "name": "Svensk Kollektivtrafik (pdf 108 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/svensk-kollektivtrafik.pdf"
-            },
-            {
-                "name": "Svenska institutet för standarder (SIS) (pdf 377 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/svenska-institutet-for-standarder-sis.pdf"
-            },
-            {
-                "name": "Svenska Naturskyddsföreningen (pdf 7 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/svenska-naturskyddsforeningen.pdf"
-            },
-            {
-                "name": "Svenska Taxiförbundet (pdf 2 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/svenska-taxiforbundet.pdf"
-            },
-            {
-                "name": "Svenskt Näringsliv (pdf 417 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/svenskt-naringsliv.pdf"
-            },
-            {
-                "name": "Svenskt Vatten (pdf 2 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/svenskt-vatten.pdf"
-            },
-            {
-                "name": "Sveriges advokatsamfund (pdf 338 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sveriges-advokatsamfund.pdf"
-            },
-            {
-                "name": "Sveriges Arkitekter (pdf 4 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sveriges-arkitekter.pdf"
-            },
-            {
-                "name": "Sveriges Kommuner och Regioner (pdf 12 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sveriges-kommuner-och-regioner.pdf"
-            },
-            {
-                "name": "Sveriges Offentliga Inköpare (SOI) (pdf 328 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sveriges-offentliga-inkopare-soi.pdf"
-            },
-            {
-                "name": "SVT (pdf 877 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/svt.pdf"
-            },
-            {
-                "name": "Swedavia AB (pdf 3 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/swedavia-ab.pdf"
-            },
-            {
-                "name": "Swedish Medtech (pdf 268 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/swedish-medtech.pdf"
-            },
-            {
-                "name": "Säkerhets- och försvarsföretagen (SOFF) (pdf 6 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sakerhets--och-forsvarsforetagen-soff.pdf"
-            },
-            {
-                "name": "Säkerhetspolisen (pdf 1 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sakerhetspolisen.pdf"
-            },
-            {
-                "name": "Södertälje kommun (pdf 1 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sodertalje-kommun.pdf"
-            },
-            {
-                "name": "Södertörns högskola (pdf 254 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/sodertorns-hogskola.pdf"
-            },
-            {
-                "name": "TCO (pdf 179 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/tco.pdf"
-            },
-            {
-                "name": "Teknikföretagen (pdf 78 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/teknikforetagen.pdf"
-            },
-            {
-                "name": "Totalförsvarets forskningsinstitut (FOI) (pdf 3 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/totalforsvarets-forskningsinstitut-foi.pdf"
-            },
-            {
-                "name": "Trafikverket (pdf 368 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/trafikverket.pdf"
-            },
-            {
-                "name": "Transparency International Sverige (pdf 2 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/transparency-international-sverige.pdf"
-            },
-            {
-                "name": "Transportföretagen (pdf 160 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/transportforetagen.pdf"
-            },
-            {
-                "name": "Umeå kommun (pdf 338 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/umea-kommun.pdf"
-            },
-            {
-                "name": "Upphandlingsmyndigheten (pdf 1 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/upphandlingsmyndigheten.pdf"
-            },
-            {
-                "name": "Vinnova (pdf 7 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/vinnova.pdf"
-            },
-            {
-                "name": "Visita (pdf 5 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/visita.pdf"
-            },
-            {
-                "name": "Västra Götalandsregionen (pdf 169 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/vastra-gotalandsregionen.pdf"
-            },
-            {
-                "name": "Åmåls kommun (pdf 153 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/amals-kommun.pdf"
-            },
-            {
-                "name": "Åsele kommun (pdf 1 MB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/asele-kommun.pdf"
-            },
-            {
-                "name": "Örnsköldsviks kommun (pdf 298 kB)",
-                "url": "/contentassets/8d489d12dd874a3bb91bfa391d5c0274/ornskoldsviks-kommun.pdf"
-            }
-        ],
-        "categories": [
-            "2194",
-            "1012"
         ]
     },
     {
@@ -4804,71 +5162,6 @@
         ],
         "chains": [
             "d49d8d9be70375c4"
-        ]
-    },
-    {
-        "title": "Remiss av Promemoria Genomförande av det reviderade direktivet om hamnstatskontroll",
-        "url": "/remisser/2026/09/remiss-av-promemoria-genomforande-av-det-reviderade-direktivet-om-hamnstatskontroll/",
-        "published": "2026-09-11",
-        "updated": null,
-        "types": [
-            "2099"
-        ],
-        "senders": [
-            "2425"
-        ],
-        "summary": "Här kan du ta del av till vilka instanser som regeringen har remitterat promemorian Genomförande av det reviderade direktivet om hamnstatskontroll.",
-        "id": "Diarienummer: LI2026/01634",
-        "shortcuts": [
-            {
-                "name": "Promemoria: Genomförande av det reviderade direktivet om hamnstatskontroll.pdf",
-                "url": "/contentassets/86cd0dc3a7f34f38a80dc816ca03af57/promemoria-hamnstatskontroll.pdf"
-            }
-        ],
-        "attachments": [
-            {
-                "name": "Remissinstanser för promemorian Genomförande av det reviderade direktivet om hamnstatskontroll (pdf 135 kB)",
-                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/remissinstanser-for-promemorian-genomforande-av-det-reviderade-direktivet-om-hamnstatskontroll.pdf"
-            },
-            {
-                "name": "Förvaltningsrätten i Linköping (pdf 105 kB)",
-                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/forvaltningsratten-i-linkoping.pdf"
-            },
-            {
-                "name": "Kammarrätten i Jönköping (pdf 111 kB)",
-                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/kammarratten-i-jonkoping.pdf"
-            },
-            {
-                "name": "Kustbevakningen (pdf 124 kB)",
-                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/kustbevakningen.pdf"
-            },
-            {
-                "name": "Seko  (pdf 285 kB)",
-                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/seko-.pdf"
-            },
-            {
-                "name": "Sjöfartsverket (pdf 131 kB)",
-                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/sjofartsverket.pdf"
-            },
-            {
-                "name": "Stockholms universitet (pdf 121 kB)",
-                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/stockholms-universitet.pdf"
-            },
-            {
-                "name": "Svensk Sjöfart (pdf 152 kB)",
-                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/svensk-sjofart.pdf"
-            },
-            {
-                "name": "Sveriges hamnar (pdf 196 kB)",
-                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/sveriges-hamnar.pdf"
-            },
-            {
-                "name": "Transportstyrelsen (pdf 142 kB)",
-                "url": "/contentassets/62475cecada74fa5ae64da8ca5cca03e/transportstyrelsen.pdf"
-            }
-        ],
-        "categories": [
-            "1274"
         ]
     },
     {
@@ -11464,67 +11757,6 @@
         ],
         "chains": [
             "3099a3d661e039ca"
-        ]
-    },
-    {
-        "title": "Remiss av promemorian EU:s nya tullkodex – kompletteringar i svensk rätt",
-        "url": "/remisser/2026/10/remiss-av-promemorian-eus-nya-tullkodex--kompletteringar-i-svensk-ratt/",
-        "published": "2026-10-27",
-        "updated": null,
-        "types": [
-            "2099"
-        ],
-        "senders": [
-            "1285"
-        ],
-        "summary": "Här kan du ta del av till vilka instanser som regeringen har remitterat promemorian EU:s nya tullkodex – kompletteringar i svensk rätt.",
-        "id": "Diarienummer: Fi2026/02070",
-        "shortcuts": [
-            {
-                "name": "Promemoria: EU:s nya tullkodex – kompletteringar i svensk rätt",
-                "url": "/rattsliga-dokument/departementsserien-och-promemorior/2026/10/eus-nya-tullkodex--kompletteringar-i-svensk-ratt/"
-            }
-        ],
-        "attachments": [
-            {
-                "name": "Remissinstanser för promemorian EU:s nya tullkodex – kompletteringar i svensk rätt (pdf 155 kB)",
-                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/remissinstanser-for-promemorian-eus-nya-tullkodex--kompletteringar-i-svensk-ratt.pdf"
-            },
-            {
-                "name": "Förvaltningsrätten i Malmö (pdf 149 kB)",
-                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/forvaltningsratten-i-malmo.pdf"
-            },
-            {
-                "name": "Institutet för mänskliga rättigheter (pdf 439 kB)",
-                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/institutet-for-manskliga-rattigheter.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Norrbottens län (pdf 370 kB)",
-                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/lansstyrelsen-i-norrbottens-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Stockholms län (pdf 60 kB)",
-                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/lansstyrelsen-i-stockholms-lan.pdf"
-            },
-            {
-                "name": "Sjöfartsverket (pdf 147 kB)",
-                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/sjofartsverket.pdf"
-            },
-            {
-                "name": "Statskontoret (pdf 369 kB)",
-                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/statskontoret.pdf"
-            },
-            {
-                "name": "Upphandlingsmyndigheten (pdf 71 kB)",
-                "url": "/contentassets/40b17409d7384898b3ecffc7accacbe8/upphandlingsmyndigheten.pdf"
-            }
-        ],
-        "categories": [
-            "1267",
-            "1012"
-        ],
-        "chains": [
-            "8005b024cc4a7caa"
         ]
     },
     {
