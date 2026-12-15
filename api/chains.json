@@ -21820,6 +21820,37 @@
                 }
             ]
         },
+        "1d2525f909e2f1af": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/departementsserien-och-promemorior/2026/12/prioritetsfunktioner-i-mobila-kommunikationsnat-till-vissa-myndigheter-inom-allman-ordning-sakerhet-halsa-och-forsvar/"
+                                        }
+                                    ],
+                                    "type": "1325"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2026/12/remiss-av-promemoria-prioritetsfunktioner-i-mobila-kommunikationsnat-till-vissa-myndigheter-inom-allman-ordning-sakerhet-halsa-och-forsvar/"
+                                        }
+                                    ],
+                                    "type": "2099"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
+                }
+            ]
+        },
         "1d350e4be3b3d826": {
             "phases": [
                 {
