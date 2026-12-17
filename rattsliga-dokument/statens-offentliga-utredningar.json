@@ -1,5 +1,70 @@
 [
     {
+        "title": "Ett förbättrat genomförande av vattendirektivet – vägen till enklare prövning",
+        "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202670/",
+        "published": "2026-12-16",
+        "updated": null,
+        "types": [
+            "1324",
+            "1331"
+        ],
+        "senders": [
+            "1291"
+        ],
+        "summary": "Delbetänkande av Miljötillståndsutredningen.",
+        "id": "SOU 2026:70",
+        "shortcuts": [],
+        "attachments": [
+            {
+                "name": "Ett förbättrat genomförande av vattendirektivet – vägen till enklare prövning, SOU 2026:70, Del 1 (pdf 4 MB)",
+                "url": "/contentassets/b62597c113384da494908514f40f0d3d/ett-forbattrat-genomforande-av-vattendirektivet--vagen-till-enklare-provning-sou-202670-del-1.pdf"
+            },
+            {
+                "name": "Ett förbättrat genomförande av vattendirektivet – vägen till enklare prövning, SOU 2026:70, Del 2 (pdf 4 MB)",
+                "url": "/contentassets/b62597c113384da494908514f40f0d3d/ett-forbattrat-genomforande-av-vattendirektivet--vagen-till-enklare-provning-sou-202670-del-2.pdf"
+            }
+        ],
+        "categories": [
+            "1252"
+        ],
+        "chains": [
+            "1c07114525a2967d"
+        ]
+    },
+    {
+        "title": "Tryggare tillgång till läkemedel",
+        "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202669/",
+        "published": "2026-12-16",
+        "updated": null,
+        "types": [
+            "1324",
+            "1331"
+        ],
+        "senders": [
+            "1292"
+        ],
+        "summary": "Ett utvecklat system för säkrare läkemedelsförsörjning",
+        "id": "SOU 2026:69",
+        "shortcuts": [
+            {
+                "name": "Pressmeddelande: Utredning föreslår åtgärder för tryggare tillgång till läkemedel",
+                "url": "/pressmeddelanden/2026/12/utredning-foreslar-atgarder-for-tryggare-tillgang-till-lakemedel/"
+            }
+        ],
+        "attachments": [
+            {
+                "name": "Tryggare tillgång till läkemedel, SOU 2026:69 (pdf 5 MB)",
+                "url": "/contentassets/f42de9d774c84f0e99b6d629c378ec6d/sou-2026_69.pdf"
+            }
+        ],
+        "categories": [
+            "1269"
+        ],
+        "chains": [
+            "6b1b3341192a0784"
+        ]
+    },
+    {
         "title": "Ändamålsenliga vattenmiljökrav i Natura 2000-områden",
         "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202671/",
         "published": "2026-12-08",

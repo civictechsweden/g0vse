@@ -20626,6 +20626,45 @@
                 }
             ]
         },
+        "1c07114525a2967d": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/departementsserien-och-promemorior/2025/01/ds-20252/"
+                                        }
+                                    ],
+                                    "type": "1325"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2025/01/remiss-ds-20252-moderna--en-ny-myndighet-for-modern-konst-arkitektur-och-design/"
+                                        }
+                                    ],
+                                    "type": "2099"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202670/"
+                                        }
+                                    ],
+                                    "type": "1331"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
+                }
+            ]
+        },
         "1c1144bcaad30cca": {
             "phases": [
                 {
@@ -79057,6 +79096,9 @@
                                 },
                                 {
                                     "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202669/"
+                                        },
                                         {
                                             "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/03/sou-202622/"
                                         }

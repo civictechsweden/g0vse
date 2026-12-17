@@ -1,5 +1,578 @@
 [
     {
+        "title": "Remiss av SOU 2026:41 Jämställdhet i en föränderlig tid – nuläge och vägar framåt",
+        "url": "/remisser/2026/09/remiss-av-sou-202641-jamstalldhet-i-en-foranderlig-tid--nulage-och-vagar-framat/",
+        "published": "2026-09-03",
+        "updated": "2026-12-16",
+        "types": [
+            "2099"
+        ],
+        "senders": [
+            "1284"
+        ],
+        "summary": "Här kan du ta del av svaren från dem som har ombetts att svara på remissen SOU 2026:41 Jämställdhet i en föränderlig tid – nuläge och vägar framåt. Övriga yttranden finns tillgängliga i departementet.",
+        "id": "Diarienummer: A2026/00661",
+        "shortcuts": [
+            {
+                "name": "Pressmeddelande: Regeringen remitterar förslag för att stärka jämställdhetspolitiken (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/09/regeringen-remitterar-forslag-for-att-starka-jamstalldhetspolitiken/"
+            },
+            {
+                "name": "SOU 2026:41 Jämställdhet i en föränderlig tid – nuläge och vägar framåt",
+                "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/06/sou-202641/"
+            }
+        ],
+        "attachments": [
+            {
+                "name": "Remissinstanser för Jämställdhet i en föränderlig tid – nuläge och vägar framåt, SOU 2026:41  (pdf 147 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/remissinstanser-for-jamstalldhet-i-en-foranderlig-tid--nulage-och-vagar-framat-sou-202641-.pdf"
+            },
+            {
+                "name": "Akademikerförbundet SSR (pdf 169 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/akademikerforbundet-ssr.pdf"
+            },
+            {
+                "name": "Akavia (pdf 94 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/akavia.pdf"
+            },
+            {
+                "name": "Arbetsförmedlingen (pdf 130 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/arbetsformedlingen.pdf"
+            },
+            {
+                "name": "Arbetsgivarverket (pdf 193 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/arbetsgivarverket.pdf"
+            },
+            {
+                "name": "Barnombudsmannen (pdf 187 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/barnombudsmannen.pdf"
+            },
+            {
+                "name": "Brottsförebyggande rådet (pdf 70 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/brottsforebyggande-radet.pdf"
+            },
+            {
+                "name": "Brottsoffermyndigheten (pdf 68 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/brottsoffermyndigheten.pdf"
+            },
+            {
+                "name": "Diskrimineringsombudsmannen (pdf 275 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/diskrimineringsombudsmannen.pdf"
+            },
+            {
+                "name": "Domstolsverket (pdf 110 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/domstolsverket.pdf"
+            },
+            {
+                "name": "Finansinspektionen (pdf 306 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/finansinspektionen.pdf"
+            },
+            {
+                "name": "Folkbildningsrådet (pdf 91 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/folkbildningsradet.pdf"
+            },
+            {
+                "name": "Folke Bernadotteakademin (pdf 122 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/folke-bernadotteakademin.pdf"
+            },
+            {
+                "name": "Folkhälsomyndigheten (pdf 322 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/folkhalsomyndigheten.pdf"
+            },
+            {
+                "name": "Funktionsrätt Sverige (pdf 255 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/funktionsratt-sverige.pdf"
+            },
+            {
+                "name": "Förhandlings- och samverkansrådet PTK (pdf 89 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/forhandlings--och-samverkansradet-ptk2.pdf"
+            },
+            {
+                "name": "Försvarets materielverk (pdf 3 MB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/forsvarets-materielverk.pdf"
+            },
+            {
+                "name": "Försvarshögskolan (pdf 544 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/forsvarshogskolan.pdf"
+            },
+            {
+                "name": "Försvarsmakten (pdf 71 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/forsvarsmakten.pdf"
+            },
+            {
+                "name": "Försäkringskassan (pdf 112 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/forsakringskassan.pdf"
+            },
+            {
+                "name": "GAPF (pdf 203 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/gapf.pdf"
+            },
+            {
+                "name": "Göteborgs kommun (pdf 184 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/goteborgs-kommun.pdf"
+            },
+            {
+                "name": "Göteborgs universitet (pdf 243 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/goteborgs-universitet.pdf"
+            },
+            {
+                "name": "Industriarbetsgivarna (pdf 160 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/industriarbetsgivarna.pdf"
+            },
+            {
+                "name": "Inspektionen för socialförsäkringen (pdf 480 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/inspektionen-for-socialforsakringen.pdf"
+            },
+            {
+                "name": "Institutet för arbetsmarknads- och utbildningspolitisk utvärdering (pdf 129 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/institutet-for-arbetsmarknads--och-utbildningspolitisk-utvardering.pdf"
+            },
+            {
+                "name": "Institutet för mänskliga rättigheter (pdf 141 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/institutet-for-manskliga-rattigheter.pdf"
+            },
+            {
+                "name": "Jämställdhetsmyndigheten (pdf 390 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/jamstalldhetsmyndigheten.pdf"
+            },
+            {
+                "name": "Jönköpings kommun (pdf 241 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/jonkopings-kommun.pdf"
+            },
+            {
+                "name": "Karlstads kommun (pdf 3 MB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/karlstads-kommun.pdf"
+            },
+            {
+                "name": "Konstnärsnämnden (pdf 119 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/konstnarsnamnden.pdf"
+            },
+            {
+                "name": "Kriminalvården (pdf 133 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/kriminalvarden.pdf"
+            },
+            {
+                "name": "Landsorganisationen i Sverige (LO) (pdf 223 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/landsorganisationen-i-sverige-lo.pdf"
+            },
+            {
+                "name": "Lidköpings kommun (pdf 148 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lidkopings-kommun.pdf"
+            },
+            {
+                "name": "Linköpings kommun (pdf 100 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/linkopings-kommun.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Blekinge län (pdf 173 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-blekinge-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Dalarnas län (pdf 171 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-dalarnas-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Gotlands län (pdf 73 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-gotlands-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Gävleborgs län (pdf 93 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-gavleborgs-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Hallands län (pdf 111 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-hallands-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Jämtlands län (pdf 190 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-jamtlands-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Jönköpings län (pdf 142 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-jonkopings-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Kalmar län (pdf 94 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-kalmar-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Kronobergs län (pdf 87 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-kronobergs-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Norrbottens län (pdf 90 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-norrbottens-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Skåne län (pdf 142 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-skane-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Stockholms län (pdf 121 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-stockholms-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Södermanlands län (pdf 75 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-sodermanlands-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Uppsala län (pdf 90 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-uppsala-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Värmlands län (pdf 139 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-varmlands-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Västerbottens län (pdf 145 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-vasterbottens-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Västernorrlands län (pdf 98 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-vasternorrlands-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Västmanland län (pdf 237 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-vastmanland-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Västra Götalands län (pdf 165 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-vastra-gotalands-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Örebro län (pdf 119 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-orebro-lan.pdf"
+            },
+            {
+                "name": "Länsstyrelsen i Östergötlands län (pdf 112 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-ostergotlands-lan.pdf"
+            },
+            {
+                "name": "Malmö kommun (pdf 129 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/malmo-kommun.pdf"
+            },
+            {
+                "name": "Medlingsinstitutet (pdf 150 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/medlingsinstitutet.pdf"
+            },
+            {
+                "name": "Munkfors kommun (pdf 2 MB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/munkfors-kommun.pdf"
+            },
+            {
+                "name": "Myndigheten för civilt försvar (pdf 131 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/myndigheten-for-civilt-forsvar.pdf"
+            },
+            {
+                "name": "Myndigheten för delaktighet (pdf 503 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/myndigheten-for-delaktighet.pdf"
+            },
+            {
+                "name": "Myndigheten för kulturanalys (pdf 200 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/myndigheten-for-kulturanalys.pdf"
+            },
+            {
+                "name": "Myndigheten för ungdoms- och civilsamhällesfrågor (pdf 246 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/myndigheten-for-ungdoms--och-civilsamhallesfragor.pdf"
+            },
+            {
+                "name": "Myndigheten för yrkeshögskolan (pdf 384 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/myndigheten-for-yrkeshogskolan.pdf"
+            },
+            {
+                "name": "Nacka kommun (pdf 184 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/nacka-kommun.pdf"
+            },
+            {
+                "name": "Norrköpings kommun (pdf 196 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/norrkopings-kommun.pdf"
+            },
+            {
+                "name": "Nyköpings kommun (pdf 208 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/nykopings-kommun.pdf"
+            },
+            {
+                "name": "Pensionsmyndigheten (pdf 107 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/pensionsmyndigheten.pdf"
+            },
+            {
+                "name": "Polarforskningssekretariatet (pdf 153 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/polarforskningssekretariatet.pdf"
+            },
+            {
+                "name": "Polismyndigheten (pdf 460 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/polismyndigheten.pdf"
+            },
+            {
+                "name": "Region Jämtland Härjedalen (pdf 164 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/region-jamtland-harjedalen.pdf"
+            },
+            {
+                "name": "Region Norrbotten (pdf 129 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/region-norrbotten.pdf"
+            },
+            {
+                "name": "Region Värmland (pdf 175 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/region-varmland.pdf"
+            },
+            {
+                "name": "Region Östergötland (pdf 589 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/region-ostergotland.pdf"
+            },
+            {
+                "name": "RFSU (pdf 947 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/rfsu.pdf"
+            },
+            {
+                "name": "Riksantikvarieämbetet (pdf 145 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/riksantikvarieambetet.pdf"
+            },
+            {
+                "name": "Roks (pdf 132 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/roks.pdf"
+            },
+            {
+                "name": "Rymdstyrelsen (pdf 177 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/rymdstyrelsen.pdf"
+            },
+            {
+                "name": "Sametinget (pdf 208 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sametinget.pdf"
+            },
+            {
+                "name": "Skogsstyrelsen (pdf 232 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/skogsstyrelsen.pdf"
+            },
+            {
+                "name": "Smedjebackens kommun (pdf 713 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/smedjebackens-kommun.pdf"
+            },
+            {
+                "name": "Socialstyrelsen (pdf 156 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/socialstyrelsen.pdf"
+            },
+            {
+                "name": "Specialpedagogiska skolmyndigheten (pdf 346 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/specialpedagogiska-skolmyndigheten.pdf"
+            },
+            {
+                "name": "SRAT (pdf 60 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/srat.pdf"
+            },
+            {
+                "name": "Statens kulturråd (pdf 137 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/statens-kulturrad.pdf"
+            },
+            {
+                "name": "Statens skolinspektion (pdf 361 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/statens-skolinspektion.pdf"
+            },
+            {
+                "name": "Statens skolverk (pdf 549 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/statens-skolverk.pdf"
+            },
+            {
+                "name": "Statistiska centralbyrån (pdf 101 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/statistiska-centralbyran.pdf"
+            },
+            {
+                "name": "Statskontoret (pdf 212 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/statskontoret.pdf"
+            },
+            {
+                "name": "Stiftelsen 1000 möjligheter (pdf 150 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/stiftelsen-1000-mojligheter.pdf"
+            },
+            {
+                "name": "Stiftelsen Ownershift (pdf 225 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/stiftelsen-ownershift.pdf"
+            },
+            {
+                "name": "Stockholms kommun (pdf 134 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/stockholms-kommun.pdf"
+            },
+            {
+                "name": "Stockholms universitet (pdf 264 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/stockholms-universitet.pdf"
+            },
+            {
+                "name": "Styrelsen för internationellt utvecklingssamarbete (Sida) (pdf 339 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/styrelsen-for-internationellt-utvecklingssamarbete-sida.pdf"
+            },
+            {
+                "name": "Sundsvalls kommun (pdf 548 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sundsvalls-kommun.pdf"
+            },
+            {
+                "name": "Svenska kyrkan (pdf 1 MB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/svenska-kyrkan.pdf"
+            },
+            {
+                "name": "Svenskt Näringsliv (pdf 15 MB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/svenskt-naringsliv.pdf"
+            },
+            {
+                "name": "Sveriges akademikers centralorganisation (Saco) (pdf 135 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-akademikers-centralorganisation-saco.pdf"
+            },
+            {
+                "name": "Sveriges Ingenjörer (pdf 191 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-ingenjorer.pdf"
+            },
+            {
+                "name": "Sveriges Kvinnoorganisationer (pdf 229 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-kvinnoorganisationer.pdf"
+            },
+            {
+                "name": "Sveriges läkarförbund (pdf 117 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-lakarforbund.pdf"
+            },
+            {
+                "name": "Sveriges universitets- och högskoleförbund (pdf 137 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-universitets--och-hogskoleforbund.pdf"
+            },
+            {
+                "name": "Sveriges universitetslärare och forskare (SULF) (pdf 200 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-universitetslarare-och-forskare-sulf.pdf"
+            },
+            {
+                "name": "TechSverige (pdf 69 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/techsverige.pdf"
+            },
+            {
+                "name": "Teknikföretagen (pdf 76 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/teknikforetagen.pdf"
+            },
+            {
+                "name": "Tillväxtverket (pdf 202 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/tillvaxtverket.pdf"
+            },
+            {
+                "name": "Tjänstemännens centralorganisation (TCO) (pdf 309 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/tjanstemannens-centralorganisation-tco.pdf"
+            },
+            {
+                "name": "Totalförsvarets Plikt- och prövningsverk (pdf 732 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/totalforsvarets-plikt--och-provningsverk.pdf"
+            },
+            {
+                "name": "Umeå kommun (pdf 59 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/umea-kommun.pdf"
+            },
+            {
+                "name": "Umeå universitet (pdf 260 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/umea-universitet.pdf"
+            },
+            {
+                "name": "Universitetskanslersämbetet (pdf 343 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/universitetskanslersambetet.pdf"
+            },
+            {
+                "name": "Uppsala universitet (pdf 342 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/uppsala-universitet.pdf"
+            },
+            {
+                "name": "Varbergs kommun (pdf 141 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/varbergs-kommun.pdf"
+            },
+            {
+                "name": "Vetenskapsrådet (pdf 207 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/vetenskapsradet.pdf"
+            },
+            {
+                "name": "Växjö kommun (pdf 175 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/vaxjo-kommun.pdf"
+            },
+            {
+                "name": "Women in Tech Sweden (pdf 109 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/women-in-tech-sweden.pdf"
+            },
+            {
+                "name": "Åklagarmyndigheten (pdf 242 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/aklagarmyndigheten.pdf"
+            },
+            {
+                "name": "Åsele kommun (pdf 86 kB)",
+                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/asele-kommun.pdf"
+            }
+        ],
+        "categories": [
+            "1239"
+        ],
+        "chains": [
+            "720e7035dd20f9c5"
+        ]
+    },
+    {
+        "title": "Remiss av SOU 2026:56 En lag om företagsansvar – Genomförande av EU-direktivet om tillbörlig aktsamhet för företag i fråga om hållbarhet",
+        "url": "/remisser/2026/10/remiss-av-sou-202656-en-lag-om-foretagsansvar--genomforande-av-eu-direktivet-om-tillborlig-aktsamhet-for-foretag-i-fraga-om-hallbarhet/",
+        "published": "2026-10-06",
+        "updated": "2026-12-16",
+        "types": [
+            "2099"
+        ],
+        "senders": [
+            "1291"
+        ],
+        "summary": "Här kan du ta del av svaren från dem som har ombetts att svara på remissen SOU 2026:56 En lag om företagsansvar – Genomförande av EU-direktivet om tillbörlig aktsamhet för företag i fråga om hållbarhet. Övriga yttranden finns tillgängliga i departementet.",
+        "id": "Diarienummer: KN2026/01886",
+        "shortcuts": [
+            {
+                "name": "SOU 2026:56 En lag om företagsansvar – Genomförande av EU-direktivet om tillbörlig aktsamhet för företag i fråga om hållbarhet",
+                "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/09/sou-202656/"
+            }
+        ],
+        "attachments": [
+            {
+                "name": "Remissinstanser för SOU 2026:56 En lag om företagsansvar – Genomförande av EU-direktivet om tillbörlig aktsamhet för företag i fråga om hållbarhet (pdf 137 kB)",
+                "url": "/contentassets/4a002efb63b84d528149daade014604d/remissinstanser-for-sou-202656-en-lag-om-foretagsansvar--genomforande-av-eu-direktivet-om-tillborlig-aktsamhet-for-foretag-i-fraga-om-hallbarhet.pdf"
+            },
+            {
+                "name": "Barnombudsmannen (pdf 88 kB)",
+                "url": "/contentassets/4a002efb63b84d528149daade014604d/barnombudsmannen.pdf"
+            },
+            {
+                "name": "Fondbolagens förening (pdf 99 kB)",
+                "url": "/contentassets/4a002efb63b84d528149daade014604d/fondbolagens-forening.pdf"
+            },
+            {
+                "name": "Föreningen Svensk Värdepappersmarknad (pdf 251 kB)",
+                "url": "/contentassets/4a002efb63b84d528149daade014604d/foreningen-svensk-vardepappersmarknad.pdf"
+            },
+            {
+                "name": "Innovations- och kemiindustrierna i Sverige (pdf 85 kB)",
+                "url": "/contentassets/4a002efb63b84d528149daade014604d/innovations--och-kemiindustrierna-i-sverige.pdf"
+            },
+            {
+                "name": "Integritetsskyddsmyndigheten (pdf 85 kB)",
+                "url": "/contentassets/4a002efb63b84d528149daade014604d/integritetsskyddsmyndigheten.pdf"
+            },
+            {
+                "name": "Justitieombudsmannen (pdf 57 kB)",
+                "url": "/contentassets/4a002efb63b84d528149daade014604d/justitieombudsmannen.pdf"
+            },
+            {
+                "name": "Konsumentverket (pdf 102 kB)",
+                "url": "/contentassets/4a002efb63b84d528149daade014604d/konsumentverket.pdf"
+            },
+            {
+                "name": "Länsstyrelsen Stockholm (pdf 61 kB)",
+                "url": "/contentassets/4a002efb63b84d528149daade014604d/lansstyrelsen-stockholm.pdf"
+            },
+            {
+                "name": "Svensk Försäkring (pdf 234 kB)",
+                "url": "/contentassets/4a002efb63b84d528149daade014604d/svensk-forsakring.pdf"
+            },
+            {
+                "name": "Svenska ILO-kommittén (pdf 323 kB)",
+                "url": "/contentassets/4a002efb63b84d528149daade014604d/svenska-ilo-kommitten.pdf"
+            }
+        ],
+        "categories": [
+            "1257"
+        ]
+    },
+    {
         "title": "Remiss Ds 2026:18 Slutredovisning av tilläggsuppdraget om stärkt samverkan mellan socialtjänst och barn- och ungdomspsykiatri i brottsförebyggande syfte",
         "url": "/remisser/2026/09/remiss-av-ds-202618-slutredovisning-av-tillaggsuppdraget-om-starkt-samverkan-mellan-socialtjanst-och-barn--och-ungdomspsykiatri-i-brottsforebyggande-syfte/",
         "published": "2026-09-04",
@@ -54,6 +627,10 @@
             {
                 "name": "Filipstads kommun (pdf 235 kB)",
                 "url": "/contentassets/39be7129fb0f4d1ebfbfe84abc5039b5/filipstads-kommun.pdf"
+            },
+            {
+                "name": "Föreningen Sveriges Socialchefer (FSS) (pdf 320 kB)",
+                "url": "/contentassets/39be7129fb0f4d1ebfbfe84abc5039b5/foreningen-sveriges-socialchefer-fss.pdf"
             },
             {
                 "name": "Göteborgs kommun (pdf 166 kB)",
@@ -208,6 +785,10 @@
                 "url": "/contentassets/39be7129fb0f4d1ebfbfe84abc5039b5/region-varmland.pdf"
             },
             {
+                "name": "Region Västerbotten (pdf 328 kB)",
+                "url": "/contentassets/39be7129fb0f4d1ebfbfe84abc5039b5/region-vasterbotten.pdf"
+            },
+            {
                 "name": "Region Västernorrland (pdf 352 kB)",
                 "url": "/contentassets/39be7129fb0f4d1ebfbfe84abc5039b5/region-vasternorrland.pdf"
             },
@@ -340,12 +921,20 @@
                 "url": "/contentassets/2e4589f1a7b54b6685e2ed770851c732/remiss-av-betankandet-en-reform-av-den-statliga-barn--och-ungdomsvarden-sou-2026-52.pdf"
             },
             {
+                "name": "Arbetsgivarverket (pdf 190 kB)",
+                "url": "/contentassets/2e4589f1a7b54b6685e2ed770851c732/arbetsgivarverket.pdf"
+            },
+            {
                 "name": "Arbetsmiljöverket (pdf 207 kB)",
                 "url": "/contentassets/2e4589f1a7b54b6685e2ed770851c732/arbetsmiljoverket.pdf"
             },
             {
                 "name": "Barnrättsbyrån (pdf 451 kB)",
                 "url": "/contentassets/2e4589f1a7b54b6685e2ed770851c732/barnrattsbyran.pdf"
+            },
+            {
+                "name": "Borås kommun (pdf 79 kB)",
+                "url": "/contentassets/2e4589f1a7b54b6685e2ed770851c732/boras-kommun.pdf"
             },
             {
                 "name": "Botkyrka kommun (pdf 187 kB)",
@@ -374,6 +963,10 @@
             {
                 "name": "Gävle kommun (pdf 158 kB)",
                 "url": "/contentassets/2e4589f1a7b54b6685e2ed770851c732/gavle-kommun.pdf"
+            },
+            {
+                "name": "Göteborgs kommun (pdf 230 kB)",
+                "url": "/contentassets/2e4589f1a7b54b6685e2ed770851c732/goteborgs-kommun.pdf"
             },
             {
                 "name": "Halmstads kommun (pdf 152 kB)",
@@ -434,6 +1027,10 @@
             {
                 "name": "Myndigheten för vård och omsorgsanalys (pdf 179 kB)",
                 "url": "/contentassets/2e4589f1a7b54b6685e2ed770851c732/myndigheten-for-vard-och-omsorgsanalys.pdf"
+            },
+            {
+                "name": "Nationell Samverkan för Psykisk Hälsa (NSPH) (pdf 409 kB)",
+                "url": "/contentassets/2e4589f1a7b54b6685e2ed770851c732/nationell-samverkan-for-psykisk-halsa-nsph.pdf"
             },
             {
                 "name": "Norrköpings kommun (pdf 158 kB)",
@@ -525,6 +1122,233 @@
         ],
         "chains": [
             "6f07144549850642"
+        ]
+    },
+    {
+        "title": "Remiss av Ds 2026:21 Enklare regler om inbetalning av skatt för övningsföretag som säljer tjänster",
+        "url": "/remisser/2026/11/remiss-av-ds-202621-enklare-regler-om-inbetalning-av-skatt-for-ovningsforetag-som-saljer-tjanster/",
+        "published": "2026-11-19",
+        "updated": null,
+        "types": [
+            "2099"
+        ],
+        "senders": [
+            "1285"
+        ],
+        "summary": "Här kan du ta del av till vilka instanser som regeringen har remitterat Ds 2026:21 Enklare regler om inbetalning av skatt för övningsföretag som säljer tjänster.",
+        "id": "Diarienummer: Fi2026/02115",
+        "shortcuts": [
+            {
+                "name": "Ds 2026:21 Enklare regler om inbetalning av skatt för övningsföretag som säljer tjänster",
+                "url": "/rattsliga-dokument/departementsserien-och-promemorior/2026/11/ds-202621/"
+            }
+        ],
+        "attachments": [
+            {
+                "name": "Remissinstanser för Ds 2026:21 Enklare regler om inbetalning av skatt för övningsföretag som säljer tjänster (pdf 144 kB)",
+                "url": "/contentassets/fd1d69e33e9247f2bbce127bff078a72/remissinstanser-for-ds-202621-enklare-regler-om-inbetalning-av-skatt-for-ovningsforetag-som-saljer-tjanster/"
+            },
+            {
+                "name": "Skolverket (pdf 378 kB)",
+                "url": "/contentassets/fd1d69e33e9247f2bbce127bff078a72/skolverket.pdf"
+            },
+            {
+                "name": "Trosa kommun (pdf 447 kB)",
+                "url": "/contentassets/fd1d69e33e9247f2bbce127bff078a72/trosa-kommun.pdf"
+            },
+            {
+                "name": "Ung Företagsamhet (pdf 1 MB)",
+                "url": "/contentassets/fd1d69e33e9247f2bbce127bff078a72/ung-foretagsamhet.pdf"
+            }
+        ],
+        "categories": [
+            "1267",
+            "2704",
+            "2694"
+        ],
+        "chains": [
+            "a8498481e9fd5b5c"
+        ]
+    },
+    {
+        "title": "Remiss av Transportstyrelsens rapport Regelutveckling för cykeltrafik – omkörning av cykel och moped",
+        "url": "/remisser/2026/09/remiss-av-transportstyrelsens-rapport-regelutveckling-for-cykeltrafik--omkorning-av-cykel-och-moped/",
+        "published": "2026-09-16",
+        "updated": null,
+        "types": [
+            "2099"
+        ],
+        "senders": [
+            "2425"
+        ],
+        "summary": "Här kan du ta del av till vilka instanser som regeringen har remitterat Transportstyrelsens rapport Regelutveckling för cykeltrafik – omkörning av cykel och moped.",
+        "id": "Diarienummer: LI2026/01564",
+        "shortcuts": [
+            {
+                "name": "Transportstyrelsens rapport: Regelutveckling för cykeltrafik - omkörning av cykel och moped.PDF",
+                "url": "/contentassets/c2a217ec1f37414db38ccceafec21b2d/regelutveckling-for-cykeltrafik---omkorning-av-cykel-och-moped.pdf"
+            }
+        ],
+        "attachments": [
+            {
+                "name": "Remissinstanser för Transportstyrelsens rapport Regelutveckling för cykeltrafik – omkörning av cykel och moped (pdf 146 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/remissinstanser-for-transportstyrelsens-rapport-regelutveckling-for-cykeltrafik--omkorning-av-cykel-och-moped.pdf"
+            },
+            {
+                "name": "Borås kommun (pdf 3 MB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/boras-kommun.pdf"
+            },
+            {
+                "name": "Boverket (pdf 119 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/boverket.pdf"
+            },
+            {
+                "name": "Burlövs kommun (pdf 297 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/burlovs-kommun.pdf"
+            },
+            {
+                "name": "Cykelfrämjandet (pdf 140 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/cykelframjandet.pdf"
+            },
+            {
+                "name": "Cykelförbundet (pdf 182 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/cykelforbundet.pdf"
+            },
+            {
+                "name": "Enköpings kommun (pdf 360 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/enkopings-kommun.pdf"
+            },
+            {
+                "name": "Gävle kommun (pdf 80 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/gavle-kommun.pdf"
+            },
+            {
+                "name": "Göteborgs kommun (pdf 157 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/goteborgs-kommun.pdf"
+            },
+            {
+                "name": "Halmstads kommun (pdf 103 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/halmstads-kommun.pdf"
+            },
+            {
+                "name": "Helsingborg kommun (pdf 188 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/helsingborg-kommun.pdf"
+            },
+            {
+                "name": "Jönköpings kommun (pdf 160 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/jonkopings-kommun.pdf"
+            },
+            {
+                "name": "Kils kommun (pdf 89 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/kils-kommun.pdf"
+            },
+            {
+                "name": "Linköpings kommun (pdf 148 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/linkopings-kommun.pdf"
+            },
+            {
+                "name": "Malmö kommun (pdf 130 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/malmo-kommun.pdf"
+            },
+            {
+                "name": "Mölndals kommun (pdf 142 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/molndals-kommun.pdf"
+            },
+            {
+                "name": "Nationella trafiksäkerhetsförbundet (NTF) (pdf 112 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/nationella-trafiksakerhetsforbundet-ntf.pdf"
+            },
+            {
+                "name": "Norrköping kommun (pdf 195 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/norrkoping-kommun.pdf"
+            },
+            {
+                "name": "Polismyndigheten (pdf 115 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/polismyndigheten.pdf"
+            },
+            {
+                "name": "Regelrådet (pdf 100 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/regelradet.pdf"
+            },
+            {
+                "name": "Region Jönköpings län (pdf 136 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/region-jonkopings-lan.pdf"
+            },
+            {
+                "name": "Region Stockholm (pdf 129 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/region-stockholm.pdf"
+            },
+            {
+                "name": "Region Sörmland (pdf 121 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/region-sormland.pdf"
+            },
+            {
+                "name": "Skara kommun (pdf 141 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/skara-kommun.pdf"
+            },
+            {
+                "name": "Solna kommun (pdf 158 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/solna-kommun.pdf"
+            },
+            {
+                "name": "Statens väg- och transportforskningsinstitut (VTI) (pdf 113 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/statens-vag--och-transportforskningsinstitut-vti.pdf"
+            },
+            {
+                "name": "Stockholms kommun (pdf 180 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/stockholms-kommun.pdf"
+            },
+            {
+                "name": "Svenska Cykelstäder (pdf 140 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/svenska-cykelstader.pdf"
+            },
+            {
+                "name": "Svenska Transportarbetareförbundet (pdf 123 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/svenska-transportarbetareforbundet.pdf"
+            },
+            {
+                "name": "Sveriges kommuner och regioner (SKR) (pdf 146 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/sveriges-kommuner-och-regioner-skr.pdf"
+            },
+            {
+                "name": "Sveriges Åkeriföretag  (pdf 112 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/sveriges-akeriforetag-.pdf"
+            },
+            {
+                "name": "Trafikanalys (pdf 100 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/trafikanalys.pdf"
+            },
+            {
+                "name": "Trafikverket (pdf 275 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/trafikverket.pdf"
+            },
+            {
+                "name": "Transportföretagen (pdf 181 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/transportforetagen.pdf"
+            },
+            {
+                "name": "Transportstyrelsen (pdf 65 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/transportstyrelsen.pdf"
+            },
+            {
+                "name": "Växjö kommun (pdf 79 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/vaxjo-kommun.pdf"
+            },
+            {
+                "name": "Åklagarmyndigheten (pdf 116 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/aklagarmyndigheten.pdf"
+            },
+            {
+                "name": "Ängelholms kommun (pdf 167 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/angelholms-kommun.pdf"
+            },
+            {
+                "name": "Örebro kommun (pdf 247 kB)",
+                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/orebro-kommun.pdf"
+            }
+        ],
+        "categories": [
+            "1274"
         ]
     },
     {
@@ -963,71 +1787,6 @@
         ]
     },
     {
-        "title": "Remiss av SOU 2026:56 En lag om företagsansvar – Genomförande av EU-direktivet om tillbörlig aktsamhet för företag i fråga om hållbarhet",
-        "url": "/remisser/2026/10/remiss-av-sou-202656-en-lag-om-foretagsansvar--genomforande-av-eu-direktivet-om-tillborlig-aktsamhet-for-foretag-i-fraga-om-hallbarhet/",
-        "published": "2026-10-06",
-        "updated": "2026-12-15",
-        "types": [
-            "2099"
-        ],
-        "senders": [
-            "1291"
-        ],
-        "summary": "Här kan du ta del av svaren från dem som har ombetts att svara på remissen SOU 2026:56 En lag om företagsansvar – Genomförande av EU-direktivet om tillbörlig aktsamhet för företag i fråga om hållbarhet. Övriga yttranden finns tillgängliga i departementet.",
-        "id": "Diarienummer: KN2026/01886",
-        "shortcuts": [
-            {
-                "name": "SOU 2026:56 En lag om företagsansvar – Genomförande av EU-direktivet om tillbörlig aktsamhet för företag i fråga om hållbarhet",
-                "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/09/sou-202656/"
-            }
-        ],
-        "attachments": [
-            {
-                "name": "Remissinstanser för SOU 2026:56 En lag om företagsansvar – Genomförande av EU-direktivet om tillbörlig aktsamhet för företag i fråga om hållbarhet (pdf 137 kB)",
-                "url": "/contentassets/4a002efb63b84d528149daade014604d/remissinstanser-for-sou-202656-en-lag-om-foretagsansvar--genomforande-av-eu-direktivet-om-tillborlig-aktsamhet-for-foretag-i-fraga-om-hallbarhet.pdf"
-            },
-            {
-                "name": "Barnombudsmannen (pdf 88 kB)",
-                "url": "/contentassets/4a002efb63b84d528149daade014604d/barnombudsmannen.pdf"
-            },
-            {
-                "name": "Fondbolagens förening (pdf 99 kB)",
-                "url": "/contentassets/4a002efb63b84d528149daade014604d/fondbolagens-forening.pdf"
-            },
-            {
-                "name": "Föreningen Svensk Värdepappersmarknad (pdf 251 kB)",
-                "url": "/contentassets/4a002efb63b84d528149daade014604d/foreningen-svensk-vardepappersmarknad.pdf"
-            },
-            {
-                "name": "Innovations- och kemiindustrierna i Sverige (pdf 85 kB)",
-                "url": "/contentassets/4a002efb63b84d528149daade014604d/innovations--och-kemiindustrierna-i-sverige.pdf"
-            },
-            {
-                "name": "Integritetsskyddsmyndigheten (pdf 85 kB)",
-                "url": "/contentassets/4a002efb63b84d528149daade014604d/integritetsskyddsmyndigheten.pdf"
-            },
-            {
-                "name": "Justitieombudsmannen (pdf 57 kB)",
-                "url": "/contentassets/4a002efb63b84d528149daade014604d/justitieombudsmannen.pdf"
-            },
-            {
-                "name": "Konsumentverket (pdf 102 kB)",
-                "url": "/contentassets/4a002efb63b84d528149daade014604d/konsumentverket.pdf"
-            },
-            {
-                "name": "Länsstyrelsen Stockholm (pdf 61 kB)",
-                "url": "/contentassets/4a002efb63b84d528149daade014604d/lansstyrelsen-stockholm.pdf"
-            },
-            {
-                "name": "Svensk Försäkring (pdf 234 kB)",
-                "url": "/contentassets/4a002efb63b84d528149daade014604d/svensk-forsakring.pdf"
-            }
-        ],
-        "categories": [
-            "1257"
-        ]
-    },
-    {
         "title": "Remiss Ds 2026:19 Utökad tillsyn över barn vars föräldrar omfattas av aktivitetskrav enligt socialtjänstlagen",
         "url": "/remisser/2026/09/remiss-av-promemorian-utokad-tillsyn-over-barn-vars-foraldrar-omfattas-av-aktivitetskrav/",
         "published": "2026-09-04",
@@ -1372,506 +2131,6 @@
         ],
         "chains": [
             "1d2525f909e2f1af"
-        ]
-    },
-    {
-        "title": "Remiss av SOU 2026:41 Jämställdhet i en föränderlig tid – nuläge och vägar framåt",
-        "url": "/remisser/2026/09/remiss-av-sou-202641-jamstalldhet-i-en-foranderlig-tid--nulage-och-vagar-framat/",
-        "published": "2026-09-03",
-        "updated": "2026-12-14",
-        "types": [
-            "2099"
-        ],
-        "senders": [
-            "1284"
-        ],
-        "summary": "Här kan du ta del av svaren från dem som har ombetts att svara på remissen SOU 2026:41 Jämställdhet i en föränderlig tid – nuläge och vägar framåt. Övriga yttranden finns tillgängliga i departementet.",
-        "id": "Diarienummer: A2026/00661",
-        "shortcuts": [
-            {
-                "name": "Pressmeddelande: Regeringen remitterar förslag för att stärka jämställdhetspolitiken (arkiverad)",
-                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/09/regeringen-remitterar-forslag-for-att-starka-jamstalldhetspolitiken/"
-            },
-            {
-                "name": "SOU 2026:41 Jämställdhet i en föränderlig tid – nuläge och vägar framåt",
-                "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/06/sou-202641/"
-            }
-        ],
-        "attachments": [
-            {
-                "name": "Remissinstanser för Jämställdhet i en föränderlig tid – nuläge och vägar framåt, SOU 2026:41  (pdf 147 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/remissinstanser-for-jamstalldhet-i-en-foranderlig-tid--nulage-och-vagar-framat-sou-202641-.pdf"
-            },
-            {
-                "name": "Akademikerförbundet SSR (pdf 169 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/akademikerforbundet-ssr.pdf"
-            },
-            {
-                "name": "Akavia (pdf 94 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/akavia.pdf"
-            },
-            {
-                "name": "Arbetsförmedlingen (pdf 130 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/arbetsformedlingen.pdf"
-            },
-            {
-                "name": "Arbetsgivarverket (pdf 193 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/arbetsgivarverket.pdf"
-            },
-            {
-                "name": "Barnombudsmannen (pdf 187 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/barnombudsmannen.pdf"
-            },
-            {
-                "name": "Brottsförebyggande rådet (pdf 70 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/brottsforebyggande-radet.pdf"
-            },
-            {
-                "name": "Brottsoffermyndigheten (pdf 68 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/brottsoffermyndigheten.pdf"
-            },
-            {
-                "name": "Diskrimineringsombudsmannen (pdf 275 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/diskrimineringsombudsmannen.pdf"
-            },
-            {
-                "name": "Domstolsverket (pdf 110 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/domstolsverket.pdf"
-            },
-            {
-                "name": "Finansinspektionen (pdf 306 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/finansinspektionen.pdf"
-            },
-            {
-                "name": "Folkbildningsrådet (pdf 91 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/folkbildningsradet.pdf"
-            },
-            {
-                "name": "Folke Bernadotteakademin (pdf 122 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/folke-bernadotteakademin.pdf"
-            },
-            {
-                "name": "Folkhälsomyndigheten (pdf 322 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/folkhalsomyndigheten.pdf"
-            },
-            {
-                "name": "Funktionsrätt Sverige (pdf 255 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/funktionsratt-sverige.pdf"
-            },
-            {
-                "name": "Förhandlings- och samverkansrådet PTK (pdf 89 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/forhandlings--och-samverkansradet-ptk2.pdf"
-            },
-            {
-                "name": "Försvarets materielverk (pdf 3 MB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/forsvarets-materielverk.pdf"
-            },
-            {
-                "name": "Försvarshögskolan (pdf 544 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/forsvarshogskolan.pdf"
-            },
-            {
-                "name": "Försvarsmakten (pdf 71 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/forsvarsmakten.pdf"
-            },
-            {
-                "name": "Försäkringskassan (pdf 112 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/forsakringskassan.pdf"
-            },
-            {
-                "name": "GAPF (pdf 203 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/gapf.pdf"
-            },
-            {
-                "name": "Göteborgs kommun (pdf 184 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/goteborgs-kommun.pdf"
-            },
-            {
-                "name": "Göteborgs universitet (pdf 243 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/goteborgs-universitet.pdf"
-            },
-            {
-                "name": "Industriarbetsgivarna (pdf 160 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/industriarbetsgivarna.pdf"
-            },
-            {
-                "name": "Inspektionen för socialförsäkringen (pdf 480 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/inspektionen-for-socialforsakringen.pdf"
-            },
-            {
-                "name": "Institutet för arbetsmarknads- och utbildningspolitisk utvärdering (pdf 129 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/institutet-for-arbetsmarknads--och-utbildningspolitisk-utvardering.pdf"
-            },
-            {
-                "name": "Institutet för mänskliga rättigheter (pdf 141 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/institutet-for-manskliga-rattigheter.pdf"
-            },
-            {
-                "name": "Jämställdhetsmyndigheten (pdf 390 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/jamstalldhetsmyndigheten.pdf"
-            },
-            {
-                "name": "Jönköpings kommun (pdf 241 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/jonkopings-kommun.pdf"
-            },
-            {
-                "name": "Karlstads kommun (pdf 3 MB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/karlstads-kommun.pdf"
-            },
-            {
-                "name": "Konstnärsnämnden (pdf 119 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/konstnarsnamnden.pdf"
-            },
-            {
-                "name": "Kriminalvården (pdf 133 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/kriminalvarden.pdf"
-            },
-            {
-                "name": "Landsorganisationen i Sverige (LO) (pdf 223 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/landsorganisationen-i-sverige-lo.pdf"
-            },
-            {
-                "name": "Lidköpings kommun (pdf 148 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lidkopings-kommun.pdf"
-            },
-            {
-                "name": "Linköpings kommun (pdf 100 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/linkopings-kommun.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Blekinge län (pdf 173 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-blekinge-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Dalarnas län (pdf 171 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-dalarnas-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Gotlands län (pdf 73 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-gotlands-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Gävleborgs län (pdf 93 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-gavleborgs-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Hallands län (pdf 111 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-hallands-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Jämtlands län (pdf 190 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-jamtlands-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Jönköpings län (pdf 142 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-jonkopings-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Kalmar län (pdf 94 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-kalmar-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Kronobergs län (pdf 87 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-kronobergs-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Norrbottens län (pdf 90 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-norrbottens-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Skåne län (pdf 142 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-skane-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Stockholms län (pdf 121 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-stockholms-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Södermanlands län (pdf 75 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-sodermanlands-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Uppsala län (pdf 90 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-uppsala-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Värmlands län (pdf 139 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-varmlands-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Västerbottens län (pdf 145 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-vasterbottens-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Västernorrlands län (pdf 98 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-vasternorrlands-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Västmanland län (pdf 237 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-vastmanland-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Västra Götalands län (pdf 165 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-vastra-gotalands-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Örebro län (pdf 119 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-orebro-lan.pdf"
-            },
-            {
-                "name": "Länsstyrelsen i Östergötlands län (pdf 112 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/lansstyrelsen-i-ostergotlands-lan.pdf"
-            },
-            {
-                "name": "Malmö kommun (pdf 129 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/malmo-kommun.pdf"
-            },
-            {
-                "name": "Medlingsinstitutet (pdf 150 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/medlingsinstitutet.pdf"
-            },
-            {
-                "name": "Munkfors kommun (pdf 2 MB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/munkfors-kommun.pdf"
-            },
-            {
-                "name": "Myndigheten för civilt försvar (pdf 131 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/myndigheten-for-civilt-forsvar.pdf"
-            },
-            {
-                "name": "Myndigheten för delaktighet (pdf 503 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/myndigheten-for-delaktighet.pdf"
-            },
-            {
-                "name": "Myndigheten för kulturanalys (pdf 200 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/myndigheten-for-kulturanalys.pdf"
-            },
-            {
-                "name": "Myndigheten för ungdoms- och civilsamhällesfrågor (pdf 246 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/myndigheten-for-ungdoms--och-civilsamhallesfragor.pdf"
-            },
-            {
-                "name": "Myndigheten för yrkeshögskolan (pdf 384 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/myndigheten-for-yrkeshogskolan.pdf"
-            },
-            {
-                "name": "Nacka kommun (pdf 184 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/nacka-kommun.pdf"
-            },
-            {
-                "name": "Norrköpings kommun (pdf 196 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/norrkopings-kommun.pdf"
-            },
-            {
-                "name": "Nyköpings kommun (pdf 208 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/nykopings-kommun.pdf"
-            },
-            {
-                "name": "Pensionsmyndigheten (pdf 107 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/pensionsmyndigheten.pdf"
-            },
-            {
-                "name": "Polarforskningssekretariatet (pdf 153 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/polarforskningssekretariatet.pdf"
-            },
-            {
-                "name": "Polismyndigheten (pdf 460 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/polismyndigheten.pdf"
-            },
-            {
-                "name": "Region Jämtland Härjedalen (pdf 164 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/region-jamtland-harjedalen.pdf"
-            },
-            {
-                "name": "Region Värmland (pdf 175 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/region-varmland.pdf"
-            },
-            {
-                "name": "Region Östergötland (pdf 589 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/region-ostergotland.pdf"
-            },
-            {
-                "name": "RFSU (pdf 947 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/rfsu.pdf"
-            },
-            {
-                "name": "Riksantikvarieämbetet (pdf 145 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/riksantikvarieambetet.pdf"
-            },
-            {
-                "name": "Roks (pdf 132 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/roks.pdf"
-            },
-            {
-                "name": "Rymdstyrelsen (pdf 177 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/rymdstyrelsen.pdf"
-            },
-            {
-                "name": "Sametinget (pdf 208 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sametinget.pdf"
-            },
-            {
-                "name": "Skogsstyrelsen (pdf 232 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/skogsstyrelsen.pdf"
-            },
-            {
-                "name": "Smedjebackens kommun (pdf 713 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/smedjebackens-kommun.pdf"
-            },
-            {
-                "name": "Socialstyrelsen (pdf 156 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/socialstyrelsen.pdf"
-            },
-            {
-                "name": "Specialpedagogiska skolmyndigheten (pdf 346 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/specialpedagogiska-skolmyndigheten.pdf"
-            },
-            {
-                "name": "SRAT (pdf 60 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/srat.pdf"
-            },
-            {
-                "name": "Statens kulturråd (pdf 137 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/statens-kulturrad.pdf"
-            },
-            {
-                "name": "Statens skolinspektion (pdf 361 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/statens-skolinspektion.pdf"
-            },
-            {
-                "name": "Statens skolverk (pdf 549 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/statens-skolverk.pdf"
-            },
-            {
-                "name": "Statistiska centralbyrån (pdf 101 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/statistiska-centralbyran.pdf"
-            },
-            {
-                "name": "Statskontoret (pdf 212 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/statskontoret.pdf"
-            },
-            {
-                "name": "Stiftelsen 1000 möjligheter (pdf 150 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/stiftelsen-1000-mojligheter.pdf"
-            },
-            {
-                "name": "Stiftelsen Ownershift (pdf 225 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/stiftelsen-ownershift.pdf"
-            },
-            {
-                "name": "Stockholms kommun (pdf 134 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/stockholms-kommun.pdf"
-            },
-            {
-                "name": "Stockholms universitet (pdf 264 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/stockholms-universitet.pdf"
-            },
-            {
-                "name": "Styrelsen för internationellt utvecklingssamarbete (Sida) (pdf 339 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/styrelsen-for-internationellt-utvecklingssamarbete-sida.pdf"
-            },
-            {
-                "name": "Sundsvalls kommun (pdf 548 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sundsvalls-kommun.pdf"
-            },
-            {
-                "name": "Svenska kyrkan (pdf 1 MB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/svenska-kyrkan.pdf"
-            },
-            {
-                "name": "Svenskt Näringsliv (pdf 15 MB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/svenskt-naringsliv.pdf"
-            },
-            {
-                "name": "Sveriges akademikers centralorganisation (Saco) (pdf 135 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-akademikers-centralorganisation-saco.pdf"
-            },
-            {
-                "name": "Sveriges Ingenjörer (pdf 191 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-ingenjorer.pdf"
-            },
-            {
-                "name": "Sveriges Kvinnoorganisationer (pdf 229 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-kvinnoorganisationer.pdf"
-            },
-            {
-                "name": "Sveriges läkarförbund (pdf 117 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-lakarforbund.pdf"
-            },
-            {
-                "name": "Sveriges universitets- och högskoleförbund (pdf 137 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-universitets--och-hogskoleforbund.pdf"
-            },
-            {
-                "name": "Sveriges universitetslärare och forskare (SULF) (pdf 200 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/sveriges-universitetslarare-och-forskare-sulf.pdf"
-            },
-            {
-                "name": "TechSverige (pdf 69 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/techsverige.pdf"
-            },
-            {
-                "name": "Teknikföretagen (pdf 76 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/teknikforetagen.pdf"
-            },
-            {
-                "name": "Tillväxtverket (pdf 202 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/tillvaxtverket.pdf"
-            },
-            {
-                "name": "Tjänstemännens centralorganisation (TCO) (pdf 309 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/tjanstemannens-centralorganisation-tco.pdf"
-            },
-            {
-                "name": "Totalförsvarets Plikt- och prövningsverk (pdf 732 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/totalforsvarets-plikt--och-provningsverk.pdf"
-            },
-            {
-                "name": "Umeå kommun (pdf 59 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/umea-kommun.pdf"
-            },
-            {
-                "name": "Umeå universitet (pdf 260 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/umea-universitet.pdf"
-            },
-            {
-                "name": "Universitetskanslersämbetet (pdf 343 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/universitetskanslersambetet.pdf"
-            },
-            {
-                "name": "Uppsala universitet (pdf 342 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/uppsala-universitet.pdf"
-            },
-            {
-                "name": "Varbergs kommun (pdf 141 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/varbergs-kommun.pdf"
-            },
-            {
-                "name": "Vetenskapsrådet (pdf 207 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/vetenskapsradet.pdf"
-            },
-            {
-                "name": "Växjö kommun (pdf 175 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/vaxjo-kommun.pdf"
-            },
-            {
-                "name": "Women in Tech Sweden (pdf 109 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/women-in-tech-sweden.pdf"
-            },
-            {
-                "name": "Åklagarmyndigheten (pdf 242 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/aklagarmyndigheten.pdf"
-            },
-            {
-                "name": "Åsele kommun (pdf 86 kB)",
-                "url": "/contentassets/8ce5d6e51a184496ba2772730fc376da/asele-kommun.pdf"
-            }
-        ],
-        "categories": [
-            "1239"
-        ],
-        "chains": [
-            "720e7035dd20f9c5"
         ]
     },
     {
@@ -2920,163 +3179,6 @@
         ],
         "chains": [
             "fe5568accb6bd881"
-        ]
-    },
-    {
-        "title": "Remiss av Transportstyrelsens rapport Regelutveckling för cykeltrafik – omkörning av cykel och moped",
-        "url": "/remisser/2026/09/remiss-av-transportstyrelsens-rapport-regelutveckling-for-cykeltrafik--omkorning-av-cykel-och-moped/",
-        "published": "2026-09-16",
-        "updated": null,
-        "types": [
-            "2099"
-        ],
-        "senders": [
-            "2425"
-        ],
-        "summary": "Här kan du ta del av till vilka instanser som regeringen har remitterat Transportstyrelsens rapport Regelutveckling för cykeltrafik – omkörning av cykel och moped.",
-        "id": "Diarienummer: LI2026/01564",
-        "shortcuts": [
-            {
-                "name": "Transportstyrelsens rapport: Regelutveckling för cykeltrafik - omkörning av cykel och moped.PDF",
-                "url": "/contentassets/c2a217ec1f37414db38ccceafec21b2d/regelutveckling-for-cykeltrafik---omkorning-av-cykel-och-moped.pdf"
-            }
-        ],
-        "attachments": [
-            {
-                "name": "Remissinstanser för Transportstyrelsens rapport Regelutveckling för cykeltrafik – omkörning av cykel och moped (pdf 146 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/remissinstanser-for-transportstyrelsens-rapport-regelutveckling-for-cykeltrafik--omkorning-av-cykel-och-moped.pdf"
-            },
-            {
-                "name": "Borås kommun (pdf 3 MB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/boras-kommun.pdf"
-            },
-            {
-                "name": "Boverket (pdf 119 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/boverket.pdf"
-            },
-            {
-                "name": "Burlövs kommun (pdf 297 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/burlovs-kommun.pdf"
-            },
-            {
-                "name": "Cykelförbundet (pdf 182 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/cykelforbundet.pdf"
-            },
-            {
-                "name": "Enköpings kommun (pdf 360 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/enkopings-kommun.pdf"
-            },
-            {
-                "name": "Gävle kommun (pdf 80 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/gavle-kommun.pdf"
-            },
-            {
-                "name": "Göteborgs kommun (pdf 157 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/goteborgs-kommun.pdf"
-            },
-            {
-                "name": "Halmstads kommun (pdf 103 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/halmstads-kommun.pdf"
-            },
-            {
-                "name": "Helsingborg kommun (pdf 188 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/helsingborg-kommun.pdf"
-            },
-            {
-                "name": "Kils kommun (pdf 89 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/kils-kommun.pdf"
-            },
-            {
-                "name": "Malmö kommun (pdf 130 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/malmo-kommun.pdf"
-            },
-            {
-                "name": "Mölndals kommun (pdf 142 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/molndals-kommun.pdf"
-            },
-            {
-                "name": "Nationella trafiksäkerhetsförbundet (NTF) (pdf 112 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/nationella-trafiksakerhetsforbundet-ntf.pdf"
-            },
-            {
-                "name": "Norrköping kommun (pdf 195 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/norrkoping-kommun.pdf"
-            },
-            {
-                "name": "Polismyndigheten (pdf 115 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/polismyndigheten.pdf"
-            },
-            {
-                "name": "Regelrådet (pdf 100 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/regelradet.pdf"
-            },
-            {
-                "name": "Region Jönköpings län (pdf 136 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/region-jonkopings-lan.pdf"
-            },
-            {
-                "name": "Region Sörmland (pdf 121 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/region-sormland.pdf"
-            },
-            {
-                "name": "Skara kommun (pdf 141 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/skara-kommun.pdf"
-            },
-            {
-                "name": "Solna kommun (pdf 158 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/solna-kommun.pdf"
-            },
-            {
-                "name": "Statens väg- och transportforskningsinstitut (VTI) (pdf 113 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/statens-vag--och-transportforskningsinstitut-vti.pdf"
-            },
-            {
-                "name": "Stockholms kommun (pdf 180 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/stockholms-kommun.pdf"
-            },
-            {
-                "name": "Sveriges kommuner och regioner (SKR) (pdf 146 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/sveriges-kommuner-och-regioner-skr.pdf"
-            },
-            {
-                "name": "Sveriges Åkeriföretag  (pdf 112 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/sveriges-akeriforetag-.pdf"
-            },
-            {
-                "name": "Trafikanalys (pdf 100 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/trafikanalys.pdf"
-            },
-            {
-                "name": "Trafikverket (pdf 275 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/trafikverket.pdf"
-            },
-            {
-                "name": "Transportföretagen (pdf 181 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/transportforetagen.pdf"
-            },
-            {
-                "name": "Transportstyrelsen (pdf 65 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/transportstyrelsen.pdf"
-            },
-            {
-                "name": "Växjö kommun (pdf 79 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/vaxjo-kommun.pdf"
-            },
-            {
-                "name": "Åklagarmyndigheten (pdf 116 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/aklagarmyndigheten.pdf"
-            },
-            {
-                "name": "Ängelholms kommun (pdf 167 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/angelholms-kommun.pdf"
-            },
-            {
-                "name": "Örebro kommun (pdf 247 kB)",
-                "url": "/contentassets/e0e87d0736ed409798eaf21010e1743a/orebro-kommun.pdf"
-            }
-        ],
-        "categories": [
-            "1274"
         ]
     },
     {
@@ -4865,48 +4967,6 @@
         ],
         "categories": [
             "1233"
-        ]
-    },
-    {
-        "title": "Remiss av Ds 2026:21 Enklare regler om inbetalning av skatt för övningsföretag som säljer tjänster",
-        "url": "/remisser/2026/11/remiss-av-ds-202621-enklare-regler-om-inbetalning-av-skatt-for-ovningsforetag-som-saljer-tjanster/",
-        "published": "2026-11-19",
-        "updated": null,
-        "types": [
-            "2099"
-        ],
-        "senders": [
-            "1285"
-        ],
-        "summary": "Här kan du ta del av till vilka instanser som regeringen har remitterat Ds 2026:21 Enklare regler om inbetalning av skatt för övningsföretag som säljer tjänster.",
-        "id": "Diarienummer: Fi2026/02115",
-        "shortcuts": [
-            {
-                "name": "Ds 2026:21 Enklare regler om inbetalning av skatt för övningsföretag som säljer tjänster",
-                "url": "/rattsliga-dokument/departementsserien-och-promemorior/2026/11/ds-202621/"
-            }
-        ],
-        "attachments": [
-            {
-                "name": "Remissinstanser för Ds 2026:21 Enklare regler om inbetalning av skatt för övningsföretag som säljer tjänster (pdf 144 kB)",
-                "url": "/contentassets/fd1d69e33e9247f2bbce127bff078a72/remissinstanser-for-ds-202621-enklare-regler-om-inbetalning-av-skatt-for-ovningsforetag-som-saljer-tjanster/"
-            },
-            {
-                "name": "Skolverket (pdf 378 kB)",
-                "url": "/contentassets/fd1d69e33e9247f2bbce127bff078a72/skolverket.pdf"
-            },
-            {
-                "name": "Ung Företagsamhet (pdf 1 MB)",
-                "url": "/contentassets/fd1d69e33e9247f2bbce127bff078a72/ung-foretagsamhet.pdf"
-            }
-        ],
-        "categories": [
-            "1267",
-            "2704",
-            "2694"
-        ],
-        "chains": [
-            "a8498481e9fd5b5c"
         ]
     },
     {
@@ -154110,7 +154170,8 @@
             "1242"
         ],
         "chains": [
-            "1a3edcee4706df5c"
+            "1a3edcee4706df5c",
+            "1c07114525a2967d"
         ]
     },
     {
