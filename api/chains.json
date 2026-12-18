@@ -28838,20 +28838,27 @@
                                             "url": "/remisser/2025/10/remiss-av-promemorian-ny-myndighet-for-miljoprovning/"
                                         },
                                         {
-                                            "url": "/remisser/2026/02/remiss-av-sou-2025122-en-kortare-instanskedja-for-mark--och-miljoarenden-sou-2025122/"
+                                            "url": "/remisser/2026/02/remiss-av-sou-2025122-en-kortare-instanskedja-for-mark--och-miljoarenden-sou-2025122/",
+                                            "date": "2026-02-19"
                                         },
                                         {
-                                            "url": "/remisser/2025/02/remiss-av-sou-202498---en-ny-samordnad-miljobedomnings-och-tillstandsprovningsprocess/"
+                                            "url": "/remisser/2025/09/remiss-av-sou-202588-tidigt-besked-om-lamplig-anvandning-av-mark-och-vatten/"
                                         },
                                         {
-                                            "url": "/remisser/2025/09/remiss-av-sou-202588-tidigt-besked-om-lamplig-anvandning-av-mark-och-vatten/",
-                                            "inferred": true
+                                            "url": "/remisser/2025/02/remiss-av-sou-202498---en-ny-samordnad-miljobedomnings-och-tillstandsprovningsprocess/",
+                                            "date": "2025-02-04"
                                         }
                                     ],
                                     "type": "2099"
                                 },
                                 {
                                     "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202672/"
+                                        },
+                                        {
+                                            "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202670/"
+                                        },
                                         {
                                             "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/01/sou-2025122/"
                                         },
@@ -52940,6 +52947,29 @@
                             ]
                         }
                     ]
+                }
+            ]
+        },
+        "45c5f20ba2ac8780": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/proposition/2026/12/proposition-20262731/"
+                                        }
+                                    ],
+                                    "type": "1329"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
                 }
             ]
         },
@@ -82289,6 +82319,28 @@
                 }
             ]
         },
+        "6fb3119f14eefa21": {
+            "phases": [
+                {
+                    "name": "Förslag till ny rättsakt inom EU",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/faktapromemoria/2026/12/202627fpm25/"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": false
+                }
+            ]
+        },
         "6fc3f0bf86d19af7": {
             "phases": [
                 {
@@ -106936,6 +106988,33 @@
                         }
                     ],
                     "ongoing": false
+                },
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/departementsserien-och-promemorior/2026/12/kompletterande-bestammelser-till-eu-forordningen-om-forsvarsberedskapsprojekt/"
+                                        }
+                                    ],
+                                    "type": "1325"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2026/12/remiss-av-promemoria-kompletterande-bestammelser-till-eu-forordningen-om-forsvarsberedskapsprojekt/"
+                                        }
+                                    ],
+                                    "type": "2099"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
                 }
             ]
         },
@@ -115607,6 +115686,47 @@
                             ]
                         }
                     ]
+                }
+            ]
+        },
+        "9aede68e88066577": {
+            "phases": [
+                {
+                    "name": "Förslag till ny rättsakt inom EU",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/faktapromemoria/2026/12/202627fpm29/"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": false
+                },
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2026/12/remiss-av-forslag-till-eu-forordning-om-konsumentskyddssamarbete-cpc-forordningen-och-bilaga-till-forslag-till-eu-forordning-om-konsumentskyddssamarbete-cpc-forordningen/"
+                                        }
+                                    ],
+                                    "type": "2099"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": false
                 }
             ]
         },
@@ -151395,6 +151515,37 @@
                 }
             ]
         },
+        "cadb107b9afa696d": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/departementsserien-och-promemorior/2026/12/andringar-i-reglerna-om-statligt-stod-for-investeringar-i-ny-karnkraft/"
+                                        }
+                                    ],
+                                    "type": "1325"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2026/12/remiss-av-promemorian-andringar-i-reglerna-om-statligt-stod-for-investeringar-i-ny-karnkraft/"
+                                        }
+                                    ],
+                                    "type": "2099"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
+                }
+            ]
+        },
         "caf73b4699d3dd0b": {
             "phases": [
                 {
@@ -175984,6 +176135,47 @@
                 }
             ]
         },
+        "eab1b3ab718dac2f": {
+            "phases": [
+                {
+                    "name": "Förslag till ny rättsakt inom EU",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/faktapromemoria/2026/12/202627fpm28/"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": false
+                },
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2026/12/remiss-av-forslag-till-forordning-om-framjande-av-god-affarssed-gentemot-konsumenter-pa-bade-den-fysiska-och-den-digitala-inre-marknaden-och-om-upphavande-med-bilagor-och-forslag-till-direktiv-om-andring-av-europaparlamentets-och-radets-direktiv-201183/"
+                                        }
+                                    ],
+                                    "type": "2099"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": false
+                }
+            ]
+        },
         "eac5d23462418112": {
             "phases": [
                 {
@@ -177659,6 +177851,37 @@
                                         }
                                     ],
                                     "type": "1327"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
+                }
+            ]
+        },
+        "eccc44f47a963d6d": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/kommittedirektiv/2026/04/dir.-202624"
+                                        }
+                                    ],
+                                    "type": "1327"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202674/"
+                                        }
+                                    ],
+                                    "type": "1331"
                                 }
                             ]
                         }

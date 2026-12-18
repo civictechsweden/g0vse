@@ -1,5 +1,75 @@
 [
     {
+        "title": "Kommunerna och företagen",
+        "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202674/",
+        "published": "2026-12-17",
+        "updated": null,
+        "types": [
+            "1324",
+            "1331"
+        ],
+        "senders": [
+            "1291"
+        ],
+        "summary": "Nästa steg",
+        "id": "SOU 2026:74",
+        "shortcuts": [
+            {
+                "name": "Pressmeddelande: Utredning föreslår åtgärder för att förenkla företagens kontakter med kommunerna",
+                "url": "/pressmeddelanden/2026/12/utredning-foreslar-atgarder-for-att-forenkla-foretagens-kontakter-med-kommunerna/"
+            }
+        ],
+        "attachments": [
+            {
+                "name": "Kommunerna och företagen – Nästa steg, SOU 2026:74 (pdf 3 MB)",
+                "url": "/contentassets/8c365d3aedc246daabe023d91fa36c84/kommunerna-och-foretagen--nasta-steg-sou-202674.pdf"
+            },
+            {
+                "name": "Kommunerna och företagen – Nästa steg, SOU 2026:74, kortversion (pdf 729 kB)",
+                "url": "/contentassets/8c365d3aedc246daabe023d91fa36c84/kortversion-sou-2026_74.pdf"
+            }
+        ],
+        "categories": [
+            "1257"
+        ],
+        "chains": [
+            "eccc44f47a963d6d"
+        ]
+    },
+    {
+        "title": "Enkel omprövning av industriutsläppsverksamheter i den nya miljöprövningsprocessen",
+        "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202672/",
+        "published": "2026-12-17",
+        "updated": null,
+        "types": [
+            "1324",
+            "1331"
+        ],
+        "senders": [
+            "1291"
+        ],
+        "summary": "Delbetänkande av Miljötillståndsutredningen.",
+        "id": "SOU 2026:72",
+        "shortcuts": [
+            {
+                "name": "Pressmeddelande: Miljötillståndsutredningen överlämnar delbetänkanden",
+                "url": "/pressmeddelanden/2026/12/miljotillstandsutredningen-overlamnar-delbetankande/"
+            }
+        ],
+        "attachments": [
+            {
+                "name": "Enkel omprövning av industriutsläppsverksamheter i den nya miljöprövningsprocessen SOU 2026:72 (pdf 2 MB)",
+                "url": "/contentassets/a821eac54d974284bd7ee5dd4089649b/enkel-omprovning-av-industriutslappsverksamheter-i-den-nya-miljoprovningsprocessen-sou-202672.pdf"
+            }
+        ],
+        "categories": [
+            "1252"
+        ],
+        "chains": [
+            "2525a13916c5f7e4"
+        ]
+    },
+    {
         "title": "Ett förbättrat genomförande av vattendirektivet – vägen till enklare prövning",
         "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202670/",
         "published": "2026-12-16",
@@ -28,7 +98,8 @@
             "1252"
         ],
         "chains": [
-            "1c07114525a2967d"
+            "1c07114525a2967d",
+            "2525a13916c5f7e4"
         ]
     },
     {

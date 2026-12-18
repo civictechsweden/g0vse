@@ -1,5 +1,23 @@
 [
     {
+        "title": "Benin - avrådan",
+        "url": "/ud-avrader/benin/",
+        "published": "2026-12-17",
+        "updated": null,
+        "types": [],
+        "senders": [
+            "1295"
+        ],
+        "summary": "Utrikesdepartementet avråder från alla resor inom ett avstånd av 80 kilometer från gränserna mot Burkina Faso, Niger och Nigeria i distrikten Alibori och Atacora, inklusive till nationalparkerna Pendjari och Park W i sin helhet. Utrikesdepartementet avråder även från alla resor inom 80 km från gränsen mot Nigeria norr om staden Nikki i distriktet Borgou. Vidare avråder Utrikesdepartementet från icke nödvändiga resor till övriga delar av distrikten Alibori, Atacora och Borgou.\n\nBeslut om skärpt avrådan togs den 17 december 2026 och gäller tills vidare.",
+        "id": null,
+        "shortcuts": [],
+        "attachments": [],
+        "categories": [
+            "2204",
+            "1032"
+        ]
+    },
+    {
         "title": "Libanon – avrådan",
         "url": "/ud-avrader/libanon--andrad-avradan/",
         "published": "2026-11-26",
@@ -838,24 +856,6 @@
         "categories": [
             "2204",
             "1053"
-        ]
-    },
-    {
-        "title": "Benin - avrådan",
-        "url": "/ud-avrader/benin/",
-        "published": "2022-10-31",
-        "updated": null,
-        "types": [],
-        "senders": [
-            "1295"
-        ],
-        "summary": "Med anledning av säkerhetsläget avråder UD från alla resor inom 20 kilometer till Benins gränser mot Burkina Faso och Niger samt till nationalparkerna Pendjari och Park W i sin helhet.\n \nVidare avråder UD från icke-nödvändiga resor till distrikten Alibori och Borgou i nordöstra Benin. \n\nBeslut om avrådan togs 31 oktober 2022. Avrådan gäller tills vidare.",
-        "id": null,
-        "shortcuts": [],
-        "attachments": [],
-        "categories": [
-            "2204",
-            "1032"
         ]
     },
     {
