@@ -73061,6 +73061,46 @@
                 }
             ]
         },
+        "6379bb002e899136": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/kommittedirektiv/2025/05/dir.-202543"
+                                        }
+                                    ],
+                                    "type": "1327"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202673/"
+                                        }
+                                    ],
+                                    "type": "1331"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2026/08/remiss-av-sou-202626-digitala-verktyg-inom-bolagsratten---genomforande-av-eus-direktiv-om-ytterligare-digitalisering-inom-bolagsratten/",
+                                            "date": "2026-05-15"
+                                        }
+                                    ],
+                                    "type": "2099"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
+                }
+            ]
+        },
         "637e139523a2bb58": {
             "phases": [
                 {
