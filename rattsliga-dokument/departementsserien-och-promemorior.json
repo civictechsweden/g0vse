@@ -138,6 +138,9 @@
         "categories": [
             "1274",
             "1012"
+        ],
+        "chains": [
+            "c311b275523fc4b9"
         ]
     },
     {
@@ -190,6 +193,9 @@
             "1219",
             "1224",
             "1012"
+        ],
+        "chains": [
+            "a7c09cf90f9c7935"
         ]
     },
     {
@@ -305,8 +311,8 @@
         "id": "Ds 2026:21",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Förslag om enklare regler för UF-företag och andra övningsföretag på remiss",
-                "url": "/pressmeddelanden/2026/11/forslag-om-enklare-regler-for-uf-foretag-och-andra-ovningsforetag-pa-remiss/"
+                "name": "Pressmeddelande: Förslag om enklare regler för UF-företag och andra övningsföretag på remiss (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/11/forslag-om-enklare-regler-for-uf-foretag-och-andra-ovningsforetag-pa-remiss/"
             }
         ],
         "attachments": [
@@ -316,9 +322,7 @@
             }
         ],
         "categories": [
-            "1267",
-            "2704",
-            "2694"
+            "1267"
         ],
         "chains": [
             "a8498481e9fd5b5c"
@@ -432,8 +436,8 @@
         "id": "Ds 2026:22",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen tar emot utredning om stärkt skydd för tamdjur och jakthundar",
-                "url": "/pressmeddelanden/2026/11/regeringen-tar-emot-utredning-om-starkt-skydd-for-tamdjur-och-jakthundar/"
+                "name": "Pressmeddelande: Regeringen tar emot utredning om stärkt skydd för tamdjur och jakthundar (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/11/regeringen-tar-emot-utredning-om-starkt-skydd-for-tamdjur-och-jakthundar/"
             }
         ],
         "attachments": [
@@ -728,8 +732,8 @@
         "id": "Ds 2026:16",
         "shortcuts": [
             {
-                "name": "Artikel: Sverige förbereder sig för EU:s nya maskinregler",
-                "url": "/artiklar/2025/12/sverige-forbereder-sig-for-eus-nya-maskinregler/"
+                "name": "Artikel: Sverige förbereder sig för EU:s nya maskinregler (arkiverad)",
+                "url": "https://arkiv.regeringen.se/artiklar/2025/12/sverige-forbereder-sig-for-eus-nya-maskinregler/"
             }
         ],
         "attachments": [
@@ -824,8 +828,8 @@
         "id": "Ds 2026:19",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår mer förskola till barn vars föräldrar omfattas av aktivitetskravet",
-                "url": "/pressmeddelanden/2026/09/utredning-foreslar-mer-forskola-till-barn-vars-foraldrar-omfattas-av-aktivitetskravet2/"
+                "name": "Pressmeddelande: Utredning föreslår mer förskola till barn vars föräldrar omfattas av aktivitetskravet (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/09/utredning-foreslar-mer-forskola-till-barn-vars-foraldrar-omfattas-av-aktivitetskravet2/"
             }
         ],
         "attachments": [
@@ -854,8 +858,8 @@
         "id": "Ds 2026:18",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Stärkt samverkan mellan socialtjänst och BUP ska förebygga kriminalitet",
-                "url": "/pressmeddelanden/2026/08/starkt-samverkan-mellan-socialtjanst-och-bup-ska-forebygga-kriminalitet/"
+                "name": "Pressmeddelande: Stärkt samverkan mellan socialtjänst och BUP ska förebygga kriminalitet (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/08/starkt-samverkan-mellan-socialtjanst-och-bup-ska-forebygga-kriminalitet/"
             }
         ],
         "attachments": [
@@ -887,8 +891,8 @@
         "id": "Ds 2026:17",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Barn ska få rätt stöd i svenska språket tidigare",
-                "url": "/pressmeddelanden/2026/09/barn-ska-fa-ratt-stod-i-svenska-spraket-tidigare/"
+                "name": "Pressmeddelande: Barn ska få rätt stöd i svenska språket tidigare (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/09/barn-ska-fa-ratt-stod-i-svenska-spraket-tidigare/"
             }
         ],
         "attachments": [
@@ -977,8 +981,8 @@
         "id": "S2026/01524",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Tydligare regler för sjukpenning och föräldrapenning för egenföretagare",
-                "url": "/pressmeddelanden/2026/07/tydligare-regler-for-sjukpenning-och-foraldrapenning-for-egenforetagare/"
+                "name": "Pressmeddelande: Tydligare regler för sjukpenning och föräldrapenning för egenföretagare (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/07/tydligare-regler-for-sjukpenning-och-foraldrapenning-for-egenforetagare/"
             },
             {
                 "name": "Remiss av promemorian Sjukpenninggrundande inkomst för personer med inkomst av näringsverksamhet",
@@ -1154,8 +1158,8 @@
         "id": "Ju2026/01691",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Skärpt straffansvar för allvarliga kränkningar av gravfriden",
-                "url": "/pressmeddelanden/2026/07/skarpt-straffansvar-for-allvarliga-krankningar-av-gravfriden/"
+                "name": "Pressmeddelande: Skärpt straffansvar för allvarliga kränkningar av gravfriden (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/07/skarpt-straffansvar-for-allvarliga-krankningar-av-gravfriden/"
             }
         ],
         "attachments": [
@@ -1249,8 +1253,7 @@
             }
         ],
         "categories": [
-            "1226",
-            "2777"
+            "1226"
         ],
         "chains": [
             "8a4ec5f9cd4f70c9"
@@ -1272,8 +1275,8 @@
         "id": "Ds 2026:14",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Skärpta straff för att involvera underåriga i kriminalitet",
-                "url": "/pressmeddelanden/2026/07/skarpta-straff-for-att-involvera-underariga-i-kriminalitet/"
+                "name": "Pressmeddelande: Skärpta straff för att involvera underåriga i kriminalitet (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/07/skarpta-straff-for-att-involvera-underariga-i-kriminalitet/"
             }
         ],
         "attachments": [
@@ -1284,8 +1287,6 @@
         ],
         "categories": [
             "1263",
-            "2690",
-            "2688",
             "2710"
         ],
         "chains": [
@@ -1314,8 +1315,7 @@
             }
         ],
         "categories": [
-            "1226",
-            "2777"
+            "1226"
         ],
         "chains": [
             "99eba8298bf6bf5d"
@@ -1481,8 +1481,6 @@
         ],
         "categories": [
             "1263",
-            "2690",
-            "2688",
             "2710"
         ],
         "chains": [
@@ -1619,8 +1617,8 @@
         "id": "Fi2026/01570",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Fler idéburna organisationer ska kunna registrera sig i statligt register",
-                "url": "/pressmeddelanden/2026/06/fler-ideburna-organisationer-ska-kunna-registrera-sig-i-statligt-register/"
+                "name": "Pressmeddelande: Fler idéburna organisationer ska kunna registrera sig i statligt register (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/fler-ideburna-organisationer-ska-kunna-registrera-sig-i-statligt-register/"
             }
         ],
         "attachments": [
@@ -1841,8 +1839,8 @@
         "id": "S2026/01304",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Fler människor i arbete genom bättre uppföljning av rehabiliteringsinsatser",
-                "url": "/pressmeddelanden/2026/06/fler-manniskor-i-arbete-genom-battre-uppfoljning-av-rehabiliteringsinsatser/"
+                "name": "Pressmeddelande: Fler människor i arbete genom bättre uppföljning av rehabiliteringsinsatser (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/fler-manniskor-i-arbete-genom-battre-uppfoljning-av-rehabiliteringsinsatser/"
             }
         ],
         "attachments": [
@@ -1931,8 +1929,8 @@
         "id": "Ds 2026:12",
         "shortcuts": [
             {
-                "name": "Artikel: Försvarsberedningen överlämnar delrapporten Skärpt läge – aktuell lägesbild i totalförsvaret och omvärldenWebb-TV",
-                "url": "/artiklar/2026/06/forsvarsberedningen-overlamnar-delrapporten-skarpt-lage--aktuell-lagesbild-i-totalforsvaret-och-omvarlden/"
+                "name": "Artikel: Försvarsberedningen överlämnar delrapporten Skärpt läge – aktuell lägesbild i totalförsvaret och omvärlden (arkiverad)Webb-TV",
+                "url": "https://arkiv.regeringen.se/artiklar/2026/06/forsvarsberedningen-overlamnar-delrapporten-skarpt-lage--aktuell-lagesbild-i-totalforsvaret-och-omvarlden/"
             }
         ],
         "attachments": [
@@ -1947,11 +1945,7 @@
         ],
         "categories": [
             "2248",
-            "2247",
-            "2353",
-            "2688",
-            "2695",
-            "2703"
+            "2247"
         ],
         "chains": [
             "47fb4534ca7e960d"
@@ -1972,8 +1966,8 @@
         "id": "Fi2026/01426",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Kommuner och regioner föreslås bli skyldiga att anmäla anställda som är misstänkta för brott",
-                "url": "/pressmeddelanden/2026/06/kommuner-och-regioner-foreslas-bli-skyldiga-att-anmala-anstallda-som-ar-misstankta-for-brott/"
+                "name": "Pressmeddelande: Kommuner och regioner föreslås bli skyldiga att anmäla anställda som är misstänkta för brott (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/kommuner-och-regioner-foreslas-bli-skyldiga-att-anmala-anstallda-som-ar-misstankta-for-brott/"
             }
         ],
         "attachments": [
@@ -1983,8 +1977,7 @@
             }
         ],
         "categories": [
-            "2092",
-            "2690"
+            "2092"
         ],
         "chains": [
             "400bcba5a1c5a911"
@@ -2145,8 +2138,8 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Remittering av promemorian Dataskyddsmyndigheten – nytt namn för Integritetsskyddsmyndigheten",
-                "url": "/pressmeddelanden/2026/06/remittering-av-promemorian-dataskyddsmyndigheten--nytt-namn-for-integritetsskyddsmyndigheten/"
+                "name": "Pressmeddelande: Remittering av promemorian Dataskyddsmyndigheten – nytt namn för Integritetsskyddsmyndigheten (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/remittering-av-promemorian-dataskyddsmyndigheten--nytt-namn-for-integritetsskyddsmyndigheten/"
             }
         ],
         "attachments": [
@@ -2207,8 +2200,8 @@
         "id": "Ds 2026:8",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Överlämning av utredning om extern tjänsteleverantör i migrationsverksamheten",
-                "url": "/pressmeddelanden/2026/04/overlamning-av-utredning-om-extern-tjansteleverantor-i-migrationsverksamheten/"
+                "name": "Pressmeddelande: Överlämning av utredning om extern tjänsteleverantör i migrationsverksamheten (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/overlamning-av-utredning-om-extern-tjansteleverantor-i-migrationsverksamheten/"
             }
         ],
         "attachments": [
@@ -2240,8 +2233,8 @@
         "id": "KN2026/01172",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ersättningen för upplåtelse av mark i samband med elnätsutbyggnad ses över",
-                "url": "/pressmeddelanden/2023/08/ersattningen-for-upplatelse-av-mark-i-samband-med-elnatsutbyggnad-ses-over/"
+                "name": "Pressmeddelande: Ersättningen för upplåtelse av mark i samband med elnätsutbyggnad ses över (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2023/08/ersattningen-for-upplatelse-av-mark-i-samband-med-elnatsutbyggnad-ses-over/"
             }
         ],
         "attachments": [
@@ -2273,8 +2266,8 @@
         "id": "Fi2026/01208",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Förslag om förlängd skattenedsättning på jordbruksdiesel",
-                "url": "/pressmeddelanden/2026/05/forslag-om-forlangd-skattenedsattning-pa-jordbruksdiesel/"
+                "name": "Pressmeddelande: Förslag om förlängd skattenedsättning på jordbruksdiesel (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/forslag-om-forlangd-skattenedsattning-pa-jordbruksdiesel/"
             }
         ],
         "attachments": [
@@ -2309,8 +2302,8 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "Pressmeddelande: En egnahemsrörelse för 2020-taletWebb-TV",
-                "url": "/pressmeddelanden/2026/05/en-egnahemsrorelse-for-2020-talet/"
+                "name": "Pressmeddelande: En egnahemsrörelse för 2020-talet (arkiverad)Webb-TV",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/en-egnahemsrorelse-for-2020-talet/"
             },
             {
                 "name": "Regeringsuppdrag: Uppdrag att verka för ökat småhusbyggande genom en ny egnahemsrörelse",
@@ -2464,8 +2457,6 @@
             "1324"
         ],
         "senders": [
-            "2624",
-            "2791",
             "1288",
             "1294"
         ],
@@ -2473,8 +2464,8 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen presenterar en lässtrategi för SverigeWebb-TV",
-                "url": "/pressmeddelanden/2026/04/regeringen-presenterar-en-lasstrategi-for-sverige2/"
+                "name": "Pressmeddelande: Regeringen presenterar en lässtrategi för Sverige (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-presenterar-en-lasstrategi-for-sverige2/"
             },
             {
                 "name": "Uppdrag till Mediemyndigheten att genomföra en informationsinsats om betydelsen av, och sambandet mellan, läsförmåga och medie- och informationskunnighet för att stärka samhällets motståndskraft",
@@ -2511,8 +2502,8 @@
         "id": "Fi2026/01150",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ytterligare åtgärder mot hushållens överskuldsättning",
-                "url": "/pressmeddelanden/2026/05/ytterligare-atgarder-mot-hushallens-overskuldsattning/"
+                "name": "Pressmeddelande: Ytterligare åtgärder mot hushållens överskuldsättning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/ytterligare-atgarder-mot-hushallens-overskuldsattning/"
             }
         ],
         "attachments": [
@@ -2544,8 +2535,8 @@
         "id": "Fi2026/01147",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Flera skatteförslag remitteras inför höstbudgeten",
-                "url": "/pressmeddelanden/2026/05/flera-skatteforslag-remitteras-infor-hostbudgeten/"
+                "name": "Pressmeddelande: Flera skatteförslag remitteras inför höstbudgeten (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/flera-skatteforslag-remitteras-infor-hostbudgeten/"
             }
         ],
         "attachments": [
@@ -2579,8 +2570,8 @@
         "id": "Fi2026/01146",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Flera skatteförslag remitteras inför höstbudgeten",
-                "url": "/pressmeddelanden/2026/05/flera-skatteforslag-remitteras-infor-hostbudgeten/"
+                "name": "Pressmeddelande: Flera skatteförslag remitteras inför höstbudgeten (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/flera-skatteforslag-remitteras-infor-hostbudgeten/"
             }
         ],
         "attachments": [
@@ -2614,8 +2605,12 @@
         "id": "Fi2026/01145",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Flera skatteförslag remitteras inför höstbudgeten",
-                "url": "/pressmeddelanden/2026/05/flera-skatteforslag-remitteras-infor-hostbudgeten/"
+                "name": "Prop. 2026/27:1 Budgetpropositionen för 2027",
+                "url": "/rattsliga-dokument/proposition/2026/11/prop.-2026271"
+            },
+            {
+                "name": "Pressmeddelande: Flera skatteförslag remitteras inför höstbudgeten (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/flera-skatteforslag-remitteras-infor-hostbudgeten/"
             }
         ],
         "attachments": [
@@ -2648,8 +2643,8 @@
         "id": "Fi2026/01133",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: EU-kommissionen har godkänt regeringens förslag på förändrad tonnagebeskattning",
-                "url": "/pressmeddelanden/2026/05/eu-kommissionen-har-godkant-regeringens-forslag-pa-forandrad-tonnagebeskattning/"
+                "name": "Pressmeddelande: EU-kommissionen har godkänt regeringens förslag på förändrad tonnagebeskattning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/eu-kommissionen-har-godkant-regeringens-forslag-pa-forandrad-tonnagebeskattning/"
             }
         ],
         "attachments": [
@@ -2683,8 +2678,8 @@
         "id": "Fi2026/01131",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ytterligare skattesänkningar på drivmedelWebb-TV",
-                "url": "/pressmeddelanden/2026/05/ytterligare-skattesankningar-pa-drivmedel/"
+                "name": "Pressmeddelande: Ytterligare skattesänkningar på drivmedel (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/ytterligare-skattesankningar-pa-drivmedel/"
             }
         ],
         "attachments": [
@@ -2719,8 +2714,8 @@
         "id": "Ds 2026:11",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår handlingsplan för hållbara drivmedel för luftfart och sjöfartWebb-TV",
-                "url": "/pressmeddelanden/2026/05/utredning-foreslar-handlingsplan-for-hallbara-drivmedel-for-luftfart-och-sjofart/"
+                "name": "Pressmeddelande: Utredning föreslår handlingsplan för hållbara drivmedel för luftfart och sjöfart (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/utredning-foreslar-handlingsplan-for-hallbara-drivmedel-for-luftfart-och-sjofart/"
             }
         ],
         "attachments": [
@@ -2731,8 +2726,7 @@
         ],
         "categories": [
             "1252",
-            "1274",
-            "2691"
+            "1274"
         ],
         "chains": [
             "b1a44402a97af6ed"
@@ -2754,8 +2748,8 @@
         "id": "Ds 2026:9",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning lämnar förslag för stärkt sjö- och flygräddning",
-                "url": "/pressmeddelanden/2026/05/utredning-lamnar-forslag-for-starkt-sjo--och-flygraddning/"
+                "name": "Pressmeddelande: Utredning lämnar förslag för stärkt sjö- och flygräddning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/utredning-lamnar-forslag-for-starkt-sjo--och-flygraddning/"
             }
         ],
         "attachments": [
@@ -2787,8 +2781,8 @@
         "id": "Fi2026/01008",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Revisorsinspektionen och Bokföringsnämnden ska förbereda inför samgående",
-                "url": "/pressmeddelanden/2025/10/revisorsinspektionen-och-bokforingsnamnden-ska-forbereda-infor-samgaende/"
+                "name": "Pressmeddelande: Revisorsinspektionen och Bokföringsnämnden ska förbereda inför samgående (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2025/10/revisorsinspektionen-och-bokforingsnamnden-ska-forbereda-infor-samgaende/"
             }
         ],
         "attachments": [
@@ -2850,8 +2844,8 @@
         "id": "KN2026/00946",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Bidraget för energieffektivisering i småhus ska breddas och förenklas",
-                "url": "/pressmeddelanden/2026/04/bidraget-for-energieffektivisering-i-smahus-ska-breddas-och-forenklas/"
+                "name": "Pressmeddelande: Bidraget för energieffektivisering i småhus ska breddas och förenklas (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/bidraget-for-energieffektivisering-i-smahus-ska-breddas-och-forenklas/"
             }
         ],
         "attachments": [
@@ -3083,8 +3077,8 @@
         "id": "Ds 2026:6",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utrikesministern har tagit emot utredning om det konsulära regelverket",
-                "url": "/pressmeddelanden/2026/03/utrikesministern-har-tagit-emot-utredning-om-det-konsulara-regelverket/"
+                "name": "Pressmeddelande: Utrikesministern har tagit emot utredning om det konsulära regelverket (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/utrikesministern-har-tagit-emot-utredning-om-det-konsulara-regelverket/"
             }
         ],
         "attachments": [
@@ -3156,8 +3150,8 @@
         "id": "Fi2026/00776",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Förslag om slopad indexering av elskatt på remiss",
-                "url": "/pressmeddelanden/2026/03/forslag-om-slopad-indexering-av-elskatt-pa-remiss/"
+                "name": "Pressmeddelande: Förslag om slopad indexering av elskatt på remiss (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/forslag-om-slopad-indexering-av-elskatt-pa-remiss/"
             }
         ],
         "attachments": [
@@ -3191,8 +3185,8 @@
         "id": "Fi2026/00763",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Stöd till hushåll till följd av ökade energipriserWebb-TV",
-                "url": "/pressmeddelanden/2026/03/stod-till-hushall-till-foljd-av-okade-energipriser/"
+                "name": "Pressmeddelande: Stöd till hushåll till följd av ökade energipriser (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/stod-till-hushall-till-foljd-av-okade-energipriser/"
             }
         ],
         "attachments": [
@@ -3314,8 +3308,8 @@
         "id": "Ds 2026:5",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nationell samordnare föreslår stärkt vård för placerade barn och unga",
-                "url": "/pressmeddelanden/2026/01/nationell-samordnare-foreslar-starkt-vard-for-placerade-barn-och-unga/"
+                "name": "Pressmeddelande: Nationell samordnare föreslår stärkt vård för placerade barn och unga (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/nationell-samordnare-foreslar-starkt-vard-for-placerade-barn-och-unga/"
             }
         ],
         "attachments": [],
@@ -3368,8 +3362,8 @@
         "id": "Ds 2026:4",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår att Försäkringskassan ska få brottsbekämpande befogenheter",
-                "url": "/pressmeddelanden/2026/03/utredning-foreslar-att-forsakringskassan-ska-fa-brottsbekampande-befogenheter/"
+                "name": "Pressmeddelande: Utredning föreslår att Försäkringskassan ska få brottsbekämpande befogenheter (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/utredning-foreslar-att-forsakringskassan-ska-fa-brottsbekampande-befogenheter/"
             }
         ],
         "attachments": [
@@ -3462,8 +3456,8 @@
         "id": "Fi2026/00345",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nytt förslag för att skärpa kontrollen över företags kundtjänster",
-                "url": "/pressmeddelanden/2026/02/nytt-forslag-for-att-skarpa-kontrollen-over-foretags-kundtjanster/"
+                "name": "Pressmeddelande: Nytt förslag för att skärpa kontrollen över företags kundtjänster (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/nytt-forslag-for-att-skarpa-kontrollen-over-foretags-kundtjanster/"
             }
         ],
         "attachments": [
@@ -3495,8 +3489,8 @@
         "id": "Ds 2026:2",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen tog emot utredning som granskat Lantmäteriets arbete med informationssäkerhet",
-                "url": "/pressmeddelanden/2026/02/regeringen-tog-emot-utredning-som-granskat-lantmateriets-arbete-med-informationssakerhet/"
+                "name": "Pressmeddelande: Regeringen tog emot utredning som granskat Lantmäteriets arbete med informationssäkerhet (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/regeringen-tog-emot-utredning-som-granskat-lantmateriets-arbete-med-informationssakerhet/"
             }
         ],
         "attachments": [
@@ -3617,8 +3611,8 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ny egnahemsrörelse ska öka byggandet av småhus",
-                "url": "/pressmeddelanden/2024/05/ny-egnahemsrorelse-ska-oka-byggandet-av-smahus/"
+                "name": "Pressmeddelande: Ny egnahemsrörelse ska öka byggandet av småhus (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2024/05/ny-egnahemsrorelse-ska-oka-byggandet-av-smahus/"
             },
             {
                 "name": "Regeringsuppdrag: Uppdrag att verka för ökat småhusbyggande genom en ny egnahemsrörelse",
@@ -3725,8 +3719,8 @@
                 "url": "/contentassets/404de7e3a6b84f8ea908661b2fef2bf1/faktablad-om-kontaktpunkter-for-tillstandsprocesser.pdf"
             },
             {
-                "name": "Pressmeddelande: Kompletterande regler ska underlätta tillståndsprocesser för strategiskt viktiga industrier",
-                "url": "/pressmeddelanden/2026/01/kompletterande-regler-ska-underlatta-tillstandsprocesser-for-strategiskt-viktiga-industrier/"
+                "name": "Pressmeddelande: Kompletterande regler ska underlätta tillståndsprocesser för strategiskt viktiga industrier (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/kompletterande-regler-ska-underlatta-tillstandsprocesser-for-strategiskt-viktiga-industrier/"
             }
         ],
         "attachments": [
@@ -3759,8 +3753,8 @@
         "id": "Ds 2026:1",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nya verktyg för att bekämpa rekryteringen av barn till organiserad brottslighet",
-                "url": "/pressmeddelanden/2026/01/nya-verktyg-for-att-bekampa-rekryteringen-av-barn-till-organiserad-brottslighet/"
+                "name": "Pressmeddelande: Nya verktyg för att bekämpa rekryteringen av barn till organiserad brottslighet (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/nya-verktyg-for-att-bekampa-rekryteringen-av-barn-till-organiserad-brottslighet/"
             }
         ],
         "attachments": [
@@ -3771,8 +3765,6 @@
         ],
         "categories": [
             "1263",
-            "2690",
-            "2688",
             "2710"
         ],
         "chains": [
@@ -3795,8 +3787,8 @@
         "id": "Ds 2025:31",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Förslag för att utöka Kriminalvårdens möjlighet att använda biometri i verksamheten",
-                "url": "/pressmeddelanden/2026/01/forslag-for-att-utoka-kriminalvardens-mojlighet-att-anvanda-biometri-i-verksamheten/"
+                "name": "Pressmeddelande: Förslag för att utöka Kriminalvårdens möjlighet att använda biometri i verksamheten (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/forslag-for-att-utoka-kriminalvardens-mojlighet-att-anvanda-biometri-i-verksamheten/"
             }
         ],
         "attachments": [
@@ -3828,8 +3820,8 @@
         "id": "KN2026/00002",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Förslag om ersättning när artskydd begränsar markanvändning",
-                "url": "/pressmeddelanden/2026/01/forslag-om-ersattning-nar-artskydd-begransar-markanvandning/"
+                "name": "Pressmeddelande: Förslag om ersättning när artskydd begränsar markanvändning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/forslag-om-ersattning-nar-artskydd-begransar-markanvandning/"
             }
         ],
         "attachments": [
@@ -3871,7 +3863,8 @@
             "1012"
         ],
         "chains": [
-            "5b8742cde2ccf145"
+            "5b8742cde2ccf145",
+            "cac2d29defddbc18"
         ]
     },
     {
@@ -6939,7 +6932,8 @@
             "1012"
         ],
         "chains": [
-            "7ed8a872b77e48e9"
+            "7ed8a872b77e48e9",
+            "f6e1984c789d7ce2"
         ]
     },
     {
@@ -7379,6 +7373,7 @@
             "1012"
         ],
         "chains": [
+            "2f41313c890d5c26",
             "8f48b122d7a2389c"
         ]
     },
@@ -9288,7 +9283,8 @@
             "1012"
         ],
         "chains": [
-            "ba551e74d8c92385"
+            "ba551e74d8c92385",
+            "cac2d29defddbc18"
         ]
     },
     {

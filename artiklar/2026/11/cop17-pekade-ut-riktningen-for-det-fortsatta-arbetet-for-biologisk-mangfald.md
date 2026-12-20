@@ -12,9 +12,10 @@ Konventionens parter har bidragit till uppföljningen genom att skicka in nation
 
 ## Bred resursmobilisering från alla källor
 
-En annan central fråga under COP17 var de verktyg som krävs för att genomföra ramverket. Dit hör kapacitetsbyggande, teknikutveckling och behovet av en bred resursmobilisering från alla källor, det vill säga att medel från såväl nationella medel, biståndsmedel och privat finansiering behövs. Parterna enades om att fortsätta arbeta för att givarbasen behöver breddas, så att fler länder och aktörer bidrar i arbetet. Detta lyfter samtidigt fram att frågor som nationellt ägarskap, delaktighet, effektivitet och ansvarstagande är centrala för biståndet till biologisk mångfald. [Statssekreterare Daniel Westlén fick uppdraget att tillsammans med Senegals Miljöminister Aliou Gori Diouf vägleda ministersamtalen om resursmobilisering.]
+En annan central fråga under COP17 var de verktyg som krävs för att genomföra ramverket. Dit hör kapacitetsbyggande, teknikutveckling och behovet av en bred resursmobilisering från alla källor, det vill säga att medel från såväl nationella medel, biståndsmedel och privat finansiering behövs. Parterna enades om att fortsätta arbeta för att givarbasen behöver breddas, så att fler länder och aktörer bidrar i arbetet. Detta lyfter samtidigt fram att frågor som nationellt ägarskap, delaktighet, effektivitet och ansvarstagande är centrala för biståndet till biologisk mångfald. Statssekreterare Daniel Westlén fick uppdraget att tillsammans med Senegals Miljöminister Aliou Gori Diouf vägleda ministersamtalen om resursmobilisering.
 
-Arbetsformer för urfolks och lokalsamhällens deltagande  
+## Arbetsformer för urfolks och lokalsamhällens deltagande
+
 Mötet förhandlade också om arbetsformerna för den särskilda arbetsgruppen om frågor av relevans för urfolk och lokala samhällen. COP17 beslutade om en arbetsordning, men vissa frågor, bland annat om representation, skjuts upp till kommande möten.
 
 ## Starkare koppling mellan biologisk mångfald och klimat

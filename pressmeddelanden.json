@@ -37,7 +37,12 @@
         ],
         "summary": "Söndag den 20 december klockan 10.00 sänds statsminister Ulf Kristerssons jultal.",
         "id": null,
-        "shortcuts": [],
+        "shortcuts": [
+            {
+                "name": "Statsministerns Jultal 2026 (Sfile)- extern webbplats,",
+                "url": "https://sfile.gov.se/d/5ec7e6bb262e4370acde/"
+            }
+        ],
         "attachments": [],
         "categories": []
     },
@@ -398,6 +403,7 @@
         "shortcuts": [],
         "attachments": [],
         "categories": [
+            "2584",
             "1013",
             "1198"
         ]
@@ -425,6 +431,7 @@
         "attachments": [],
         "categories": [
             "1279",
+            "2584",
             "1013",
             "1157",
             "1198"
@@ -653,6 +660,7 @@
             "2247",
             "1279",
             "2593",
+            "2584",
             "1152"
         ]
     },
@@ -705,6 +713,10 @@
             {
                 "name": "SOU 2026:70 Ett förbättrat genomförande av vattendirektivet – vägen till enklare prövning",
                 "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202670/"
+            },
+            {
+                "name": "SOU2026:72 Enkel omprövning av industriutsläppsverksamheter i den nya miljöprövningsprocessen",
+                "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202672/"
             }
         ],
         "attachments": [],
@@ -1173,7 +1185,6 @@
         "categories": [
             "2247",
             "1279",
-            "2751",
             "1013"
         ]
     },
@@ -1195,7 +1206,6 @@
         "attachments": [],
         "categories": [
             "2247",
-            "2670",
             "2593",
             "1013"
         ]
@@ -1389,7 +1399,6 @@
         "attachments": [],
         "categories": [
             "2655",
-            "2731",
             "1013",
             "1141"
         ]
@@ -1458,7 +1467,6 @@
         "shortcuts": [],
         "attachments": [],
         "categories": [
-            "2731",
             "1013"
         ]
     },
@@ -1504,7 +1512,6 @@
             "1285",
             "1286",
             "1287",
-            "1291",
             "2425",
             "1292",
             "1293",
@@ -1535,7 +1542,6 @@
         "attachments": [],
         "categories": [
             "2247",
-            "2719",
             "1013",
             "1063"
         ]
@@ -4813,8 +4819,8 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "En ny produktansvarslag, Prop. 26/27:12",
-                "url": "/rattsliga-dokument/proposition/2026/10/prop.-262712"
+                "name": "En ny produktansvarslag, Prop. 2026/27:12",
+                "url": "/rattsliga-dokument/proposition/2026/10/prop.-20262712"
             }
         ],
         "attachments": [],
@@ -6005,7 +6011,7 @@
         "senders": [
             "1295"
         ],
-        "summary": "Följande ambassadörer överlämnade onsdagen den 22 september 2026 sina kreditivbrev till H.M. Konungen: Tamar Rahamimoff Honig från Israel, Doros Venezis från Cypern, Ahmed Amjad Ali från Pakistan och Asil Bint Sultan Al-Shehail från Saudiarabien.",
+        "summary": "Följande ambassadörer överlämnade onsdagen den 22 september 2026 sina kreditivbrev till H.M. Konungen: Tamar Rahamimoff Honig från Israel, Doros Venezis från Cypern, Ahmed Amjad Ali från Pakistan och Aseil Alshehail från Saudiarabien.",
         "id": null,
         "shortcuts": [],
         "attachments": [],
@@ -6084,7 +6090,7 @@
         "senders": [
             "1295"
         ],
-        "summary": "Den 19–21 oktober 2026 avlägger Singapores president Tharman Shanmugaratnam statsbesök i Sverige på inbjudan av H.M. Konungen. Presidenten kommer till Sverige tillsammans med sin maka Jane Ittogi och företrädare för Singapores regering och näringsliv.",
+        "summary": "Den 19–21 oktober 2026 avlägger Singapores president Tharman Shanmugaratnam statsbesök i Sverige på inbjudan av H.M. Konungen. Presidenten kommer till Sverige tillsammans med sin maka Jane Ittogi Shanmugaratnam och företrädare för Singapores regering och näringsliv.",
         "id": null,
         "shortcuts": [],
         "attachments": [],
@@ -10062,39 +10068,34 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ännu en ansökan om etablering av ny kärnkraft",
-                "url": "/pressmeddelanden/2026/08/annu-en-ansokan-om-etablering-av-ny-karnkraft/"
+                "name": "Pressmeddelande: Ännu en ansökan om etablering av ny kärnkraft (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/08/annu-en-ansokan-om-etablering-av-ny-karnkraft/"
             },
             {
-                "name": "Pressmeddelande: Uppdrag om anläggningsplan för ny kärnkraft vid Studsvik",
-                "url": "/pressmeddelanden/2026/06/uppdrag-om-anlaggningsplan-for-ny-karnkraft-vid-studsvik/"
+                "name": "Pressmeddelande: Uppdrag om anläggningsplan för ny kärnkraft vid Studsvik (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/uppdrag-om-anlaggningsplan-for-ny-karnkraft-vid-studsvik/"
             },
             {
-                "name": "Pressmeddelande: Uppdrag om anläggningsplan för ny kärnkraft",
-                "url": "/pressmeddelanden/2026/05/uppdrag-om-anlaggningsplan-for-ny-karnkraft/"
+                "name": "Pressmeddelande: Uppdrag om anläggningsplan för ny kärnkraft (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/uppdrag-om-anlaggningsplan-for-ny-karnkraft/"
             },
             {
-                "name": "Pressmeddelande: Ytterligare ansökan om etablering av ny kärnkraft",
-                "url": "/pressmeddelanden/2026/05/ytterligare-ansokan-om-etablering-av-ny-karnkraft/"
+                "name": "Pressmeddelande: Ytterligare ansökan om etablering av ny kärnkraft (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/ytterligare-ansokan-om-etablering-av-ny-karnkraft/"
             },
             {
-                "name": "Pressmeddelande: Regeringen ger kärnkraftsuppdrag till länsstyrelser",
-                "url": "/pressmeddelanden/2026/05/regeringen-ger-karnkraftsuppdrag-till-lansstyrelser/"
+                "name": "Pressmeddelande: Regeringen ger kärnkraftsuppdrag till länsstyrelser (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/regeringen-ger-karnkraftsuppdrag-till-lansstyrelser/"
             },
             {
-                "name": "Artikel: Regeringen har tagit emot ansökan om etablering av ny kärnkraft",
-                "url": "/artiklar/2026/03/regeringen-har-tagit-emot-ansokan-om-etablering-av-ny-karnkraft/"
-            },
-            {
-                "name": "Samlingssida: Kärnkraft i Sverige",
-                "url": "/regeringens-politik/karnkraft-i-sverige/"
+                "name": "Artikel: Regeringen har tagit emot ansökan om etablering av ny kärnkraft (arkiverad)",
+                "url": "https://arkiv.regeringen.se/artiklar/2026/03/regeringen-har-tagit-emot-ansokan-om-etablering-av-ny-karnkraft/"
             }
         ],
         "attachments": [],
         "categories": [
             "1226",
-            "1252",
-            "2811"
+            "1252"
         ]
     },
     {
@@ -10527,16 +10528,12 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "Samlingssida: En reformerad miljöprövning",
-                "url": "/regeringens-politik/en-reformerad-miljoprovning/"
-            },
-            {
                 "name": "Tilläggsdirektiv till Miljötillståndsutredningen Dir. 2026:97",
                 "url": "/rattsliga-dokument/kommittedirektiv/2026/08/dir.-202697"
             },
             {
-                "name": "Pressmeddelande: Nytt uppdrag till Miljötillståndsutredningen",
-                "url": "/pressmeddelanden/2026/04/nytt-uppdrag-till-miljotillstandsutredningen/"
+                "name": "Pressmeddelande: Nytt uppdrag till Miljötillståndsutredningen (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/nytt-uppdrag-till-miljotillstandsutredningen/"
             },
             {
                 "name": "Lagrådsremiss: Ny myndighet för miljöprövning",
@@ -18054,9 +18051,7 @@
         "id": null,
         "shortcuts": [],
         "attachments": [],
-        "categories": [
-            "2751"
-        ]
+        "categories": []
     },
     {
         "title": "Bättre skydd för civilbefolkningen genom stärkt skyddsrumsberedskap",
@@ -40691,12 +40686,12 @@
                 "url": "/rattsliga-dokument/proposition/2026/04/prop.-20252699"
             },
             {
-                "name": "Pressmeddelande: En vårbudget för att stärka och skydda svensk ekonomiWebb-TV",
-                "url": "/pressmeddelanden/2026/04/en-varbudget-for-att-starka-och-skydda-svensk-ekonomi/"
+                "name": "Pressmeddelande: En vårbudget för att stärka och skydda svensk ekonomi (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/en-varbudget-for-att-starka-och-skydda-svensk-ekonomi/"
             },
             {
-                "name": "Artikel: Vårbudgeten 2026 på fem minuterWebb-TV",
-                "url": "/artiklar/2026/04/varbudgeten-2026-pa-fem-minuter/"
+                "name": "Artikel: Vårbudgeten 2026 på fem minuter (arkiverad)",
+                "url": "https://arkiv.regeringen.se/artiklar/2026/04/varbudgeten-2026-pa-fem-minuter/"
             }
         ],
         "attachments": [
@@ -46484,8 +46479,8 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "Uttalande av utrikesminister Maria Malmer Stenergard med anledning av avrättning av svensk medborgare i Iran",
-                "url": "/uttalanden/2026/03/uttalande-av-utrikesminister-maria-malmer-stenergard-med-anledning-av-avrattning-av-svensk-medborgare-i-iran/"
+                "name": "Uttalande av utrikesminister Maria Malmer Stenergard med anledning av avrättning av svensk medborgare i Iran (arkiverad)",
+                "url": "https://arkiv.regeringen.se/uttalanden/2026/03/uttalande-av-utrikesminister-maria-malmer-stenergard-med-anledning-av-avrattning-av-svensk-medborgare-i-iran/"
             }
         ],
         "attachments": [],

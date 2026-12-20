@@ -98,8 +98,8 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Beslut om riktlinjer för statsskuldens förvaltning 2027",
-                "url": "/pressmeddelanden/2026/11/beslut-om-riktlinjer-for-statsskuldens-forvaltning-2027/"
+                "name": "Pressmeddelande: Beslut om riktlinjer för statsskuldens förvaltning 2027 (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/11/beslut-om-riktlinjer-for-statsskuldens-forvaltning-2027/"
             },
             {
                 "name": "In English: Guidelines for central government debt management 2027- extern webbplats,",
@@ -166,8 +166,8 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ny maritim strategi för stärkt konkurrenskraft",
-                "url": "/pressmeddelanden/2026/08/ny-maritim-strategi-for-starkt-konkurrenskraft/"
+                "name": "Pressmeddelande: Ny maritim strategi för stärkt konkurrenskraft (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/08/ny-maritim-strategi-for-starkt-konkurrenskraft/"
             }
         ],
         "attachments": [
@@ -222,12 +222,12 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Strategi för att stärka luftfartens konkurrenskraft",
-                "url": "/pressmeddelanden/2026/06/strategi-for-att-starka-luftfartens-konkurrenskraft/"
+                "name": "Pressmeddelande: Strategi för att stärka luftfartens konkurrenskraft (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/strategi-for-att-starka-luftfartens-konkurrenskraft/"
             },
             {
-                "name": "Debattartikel: Det är slut på flygfientlig politik",
-                "url": "/debattartiklar/2026/06/det-ar-slut-pa-flygfientlig-politik/"
+                "name": "Debattartikel: Det är slut på flygfientlig politik (arkiverad)",
+                "url": "https://arkiv.regeringen.se/debattartiklar/2026/06/det-ar-slut-pa-flygfientlig-politik/"
             }
         ],
         "attachments": [
@@ -408,8 +408,8 @@
         "id": "Diarienummer: KN2026/00242",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Sveriges handlingsplan för biologisk mångfald",
-                "url": "/pressmeddelanden/2026/02/sveriges-handlingsplan-for-biologisk-mangfald/"
+                "name": "Pressmeddelande: Sveriges handlingsplan för biologisk mångfald (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/sveriges-handlingsplan-for-biologisk-mangfald/"
             },
             {
                 "name": "Konventionen om biologisk mångfald (CBD)",
@@ -418,6 +418,14 @@
             {
                 "name": "The Convention on Biological Diversity- extern webbplats,",
                 "url": "https://www.cbd.int/convention"
+            },
+            {
+                "name": "KN2026_00245 1 Etappmål om vilda pollinatörer",
+                "url": "/contentassets/0bb2d455cbb8406781c8487ad9d4c2d9/kn2026_00245-1-etappmal-om-vilda-pollinatorer/"
+            },
+            {
+                "name": "KN2026_00249 1 Etappmål om stadsgrönska",
+                "url": "/contentassets/0bb2d455cbb8406781c8487ad9d4c2d9/kn2026_00249-1-etappmal-om-stadsgronska/"
             }
         ],
         "attachments": [
@@ -428,7 +436,6 @@
         ],
         "categories": [
             "1252",
-            "2751",
             "1013"
         ]
     },

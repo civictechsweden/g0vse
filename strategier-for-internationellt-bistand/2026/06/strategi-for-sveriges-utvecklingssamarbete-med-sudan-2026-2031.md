@@ -1,4 +1,4 @@
-# Strategi för Sveriges utvecklingssamarbete med Sudan 2026-2031
+# Strategi för Sveriges utvecklingssamarbete med Sudan 2026–2031
 
 Målet för svenskt internationellt bistånd är att skapa förutsättningar för bättre levnadsvillkor för människor som lever i fattigdom och förtryck. Utvecklingssamarbetet utgör samtidigt ett viktigt verktyg för utrikespolitiken och kan bidra till att främja och värna svenska intressen och prioriteringar.
 

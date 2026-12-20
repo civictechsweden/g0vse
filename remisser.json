@@ -6218,6 +6218,9 @@
         ],
         "categories": [
             "1263"
+        ],
+        "chains": [
+            "0a57ff2d0c9e3e40"
         ]
     },
     {
@@ -10605,6 +10608,9 @@
             "1219",
             "1224",
             "1012"
+        ],
+        "chains": [
+            "a7c09cf90f9c7935"
         ]
     },
     {
@@ -12492,6 +12498,9 @@
         "categories": [
             "1274",
             "1012"
+        ],
+        "chains": [
+            "c311b275523fc4b9"
         ]
     },
     {
@@ -16741,8 +16750,7 @@
             }
         ],
         "categories": [
-            "1257",
-            "2749"
+            "1257"
         ]
     },
     {
@@ -22628,6 +22636,9 @@
         ],
         "categories": [
             "1230"
+        ],
+        "chains": [
+            "fe61cac31392a96e"
         ]
     },
     {
@@ -27834,9 +27845,7 @@
             }
         ],
         "categories": [
-            "1263",
-            "2690",
-            "2688"
+            "1263"
         ],
         "chains": [
             "ce950689e18cdbd6"
@@ -30736,6 +30745,10 @@
                 "url": "/contentassets/15c82e7c1e564be79e6399c1dc1c92fb/halso--och-sjukvardens-ansvarsnamnd-hsan.pdf"
             },
             {
+                "name": "Inspektionen för vård och omsorg (IVO) (pdf 279 kB)",
+                "url": "/contentassets/15c82e7c1e564be79e6399c1dc1c92fb/inspektionen-for-vard-och-omsorg-ivo.pdf"
+            },
+            {
                 "name": "Integritetsskyddsmyndigheten (pdf 147 kB)",
                 "url": "/contentassets/15c82e7c1e564be79e6399c1dc1c92fb/integritetsskyddsmyndigheten.pdf"
             },
@@ -32980,7 +32993,8 @@
         ],
         "chains": [
             "07d431fcf364fd55",
-            "6379bb002e899136"
+            "6379bb002e899136",
+            "f888860be45bf4bd"
         ]
     },
     {
@@ -35505,19 +35519,19 @@
         "shortcuts": [
             {
                 "name": "Promemoria A Ändring av Smittskyddsförordningen",
-                "url": "/globalassets/regeringen/block/fakta-och-genvagsblock/socialdepartementet/sjukvard/vaccin/promemoria-a-andring-av-smittskyddsforordningen.pdf"
+                "url": "/Recycle-Bin/vaccin/promemoria-a-andring-av-smittskyddsforordningen.pdf"
             },
             {
                 "name": "Promemoria B Ändring i lagen om register över nationella vaccinationsprogram m.m.",
-                "url": "/globalassets/regeringen/block/fakta-och-genvagsblock/socialdepartementet/sjukvard/vaccin/promemoria-b-andring-i-lagen-om-register-over-nationella-vaccinationsprogram-m.m..pdf"
+                "url": "/Recycle-Bin/vaccin/promemoria-b-andring-i-lagen-om-register-over-nationella-vaccinationsprogram-m.m..pdf"
             },
             {
                 "name": "Bilaga PM A konsekvensutredning vattkoppor",
-                "url": "/globalassets/regeringen/block/fakta-och-genvagsblock/socialdepartementet/sjukvard/vaccin/bilaga-pm-a-konsekvensutredning-vattkoppor.pdf"
+                "url": "/Recycle-Bin/vaccin/bilaga-pm-a-konsekvensutredning-vattkoppor.pdf"
             },
             {
                 "name": "Bilaga PM A konsekvensutredning RS",
-                "url": "/globalassets/regeringen/block/fakta-och-genvagsblock/socialdepartementet/sjukvard/vaccin/bilaga-pm-a-konsekvensutredning-rs.pdf"
+                "url": "/Recycle-Bin/vaccin/bilaga-pm-a-konsekvensutredning-rs.pdf"
             },
             {
                 "name": "Bilaga PM B sekretess.pdf",
@@ -43906,8 +43920,8 @@
                 "url": "/rattsliga-dokument/departementsserien-och-promemorior/2026/01/kontaktpunkter-tillstand-och-tidsfrister-enligt-eu-forordningen-om-kritiska-ramaterial-och-eu-forordningen-om-nettonollindustri/"
             },
             {
-                "name": "Pressmeddelande: Kompletterande regler ska underlätta tillståndsprocesser för strategiskt viktiga industrier",
-                "url": "/pressmeddelanden/2026/01/kompletterande-regler-ska-underlatta-tillstandsprocesser-for-strategiskt-viktiga-industrier/"
+                "name": "Pressmeddelande: Kompletterande regler ska underlätta tillståndsprocesser för strategiskt viktiga industrier (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/kompletterande-regler-ska-underlatta-tillstandsprocesser-for-strategiskt-viktiga-industrier/"
             }
         ],
         "attachments": [
@@ -49676,8 +49690,8 @@
                 "url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/ViewTemplate?tid=2de5d545ebd44a6d89e8759ba2b39c5d"
             },
             {
-                "name": "Pressmeddelande: Energimyndighetens rapport Förutsättningar för ett tidigare avslut av elcertifikatsystemet skickas på remiss",
-                "url": "/pressmeddelanden/2026/01/energimyndighetens-rapport-forutsattningar-for-ett-tidigare-avslut-av-elcertifikatsystemet-skickas-pa-remiss/"
+                "name": "Pressmeddelande: Energimyndighetens rapport Förutsättningar för ett tidigare avslut av elcertifikatsystemet skickas på remiss (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/energimyndighetens-rapport-forutsattningar-for-ett-tidigare-avslut-av-elcertifikatsystemet-skickas-pa-remiss/"
             }
         ],
         "attachments": [
@@ -52746,8 +52760,8 @@
                 "url": "/rattsliga-dokument/departementsserien-och-promemorior/2026/01/ersattning-vid-radighetsinskrankningar-till-foljd-av-artskyddet/"
             },
             {
-                "name": "Pressmeddelande: Förslag om ersättning när artskydd begränsar markanvändning",
-                "url": "/pressmeddelanden/2026/01/forslag-om-ersattning-nar-artskydd-begransar-markanvandning/"
+                "name": "Pressmeddelande: Förslag om ersättning när artskydd begränsar markanvändning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/forslag-om-ersattning-nar-artskydd-begransar-markanvandning/"
             }
         ],
         "attachments": [
@@ -53843,8 +53857,6 @@
         ],
         "categories": [
             "1263",
-            "2690",
-            "2688",
             "2675"
         ],
         "chains": [
@@ -57037,10 +57049,7 @@
             "1267",
             "1260",
             "1274",
-            "1278",
-            "2691",
-            "2690",
-            "2688"
+            "1278"
         ],
         "chains": [
             "93838f169da39a00"
@@ -58223,8 +58232,6 @@
         "categories": [
             "1224",
             "1263",
-            "2690",
-            "2688",
             "2710"
         ],
         "chains": [
@@ -60817,8 +60824,8 @@
                 "url": "/rattsliga-dokument/statens-offentliga-utredningar/2025/06/sou-202574/"
             },
             {
-                "name": "Pressmeddelande: Förslag för att motverka fusk och fel skickas på remiss",
-                "url": "/pressmeddelanden/2025/11/forslag-for-att-motverka-fusk-och-fel-skickas-pa-remiss/"
+                "name": "Pressmeddelande: Förslag för att motverka fusk och fel skickas på remiss (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2025/11/forslag-for-att-motverka-fusk-och-fel-skickas-pa-remiss/"
             }
         ],
         "attachments": [
@@ -61353,9 +61360,7 @@
         ],
         "categories": [
             "1224",
-            "1263",
-            "2690",
-            "2688"
+            "1263"
         ],
         "chains": [
             "4668dbaee0067c91"
@@ -67256,8 +67261,7 @@
             }
         ],
         "categories": [
-            "1243",
-            "2730"
+            "1243"
         ],
         "chains": [
             "7441b1ebaeaecec3"
@@ -67278,8 +67282,8 @@
         "id": "Diarienummer: Fi2025/02153",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen går vidare med ändrade upphandlingsregler för att skydda Sverige från antagonistiska stater",
-                "url": "/pressmeddelanden/2026/01/regeringen-gar-vidare-med-andrade-upphandlingsregler-for-att-skydda-sverige-fran-antagonistiska-stater/"
+                "name": "Pressmeddelande: Regeringen går vidare med ändrade upphandlingsregler för att skydda Sverige från antagonistiska stater (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/regeringen-gar-vidare-med-andrade-upphandlingsregler-for-att-skydda-sverige-fran-antagonistiska-stater/"
             }
         ],
         "attachments": [
@@ -68714,8 +68718,8 @@
                 "url": "/rattsliga-dokument/statens-offentliga-utredningar/2025/06/sou-202568/"
             },
             {
-                "name": "Pressmeddelande: Utredning föreslår nya åtgärder för att stärka näringslivets beredskap och motståndskraft",
-                "url": "/pressmeddelanden/2025/06/utredning-foreslar-nya-atgarder-for-att-starka-naringslivets-beredskap-och-motstandskraft/"
+                "name": "Pressmeddelande: Utredning föreslår nya åtgärder för att stärka näringslivets beredskap och motståndskraft (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2025/06/utredning-foreslar-nya-atgarder-for-att-starka-naringslivets-beredskap-och-motstandskraft/"
             }
         ],
         "attachments": [
@@ -71340,6 +71344,7 @@
             "1012"
         ],
         "chains": [
+            "59df0912e7c5f8aa",
             "97b36ad1e4f262f3"
         ]
     },
@@ -93156,7 +93161,8 @@
             "1012"
         ],
         "chains": [
-            "ba551e74d8c92385"
+            "ba551e74d8c92385",
+            "cac2d29defddbc18"
         ]
     },
     {
@@ -99897,6 +99903,7 @@
             "1012"
         ],
         "chains": [
+            "2f41313c890d5c26",
             "8f48b122d7a2389c"
         ]
     },
@@ -120280,7 +120287,8 @@
             "1012"
         ],
         "chains": [
-            "7ed8a872b77e48e9"
+            "7ed8a872b77e48e9",
+            "f6e1984c789d7ce2"
         ]
     },
     {

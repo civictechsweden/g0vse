@@ -177,7 +177,12 @@
         ],
         "summary": "Betänkande av Utredningen om vissa vattenmiljökrav i Natura 2000-områden.",
         "id": "SOU 2026:71",
-        "shortcuts": [],
+        "shortcuts": [
+            {
+                "name": "Pressmeddelande: Utredning föreslår förändrat genomförande av EU-krav på vattenmiljö i Natura 2000-områden",
+                "url": "/pressmeddelanden/2026/12/utredning-foreslar-forandrat-genomforande-av-eu-krav-pa-vattenmiljo-i-natura-2000-omraden/"
+            }
+        ],
         "attachments": [
             {
                 "name": "Ändamålsenliga vattenmiljökrav i Natura 2000-områden, SOU 2026:71 (pdf 1 MB)",
@@ -235,8 +240,8 @@
         "id": "SOU 2026:68",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen tog emot utredning om privat-offentlig samverkan i totalförsvaretWebb-TV",
-                "url": "/pressmeddelanden/2026/12/regeringen-tog-emot-utredning-om-privat-offentlig-samverkan-i-totalforsvaret/"
+                "name": "Pressmeddelande: Regeringen tog emot utredning om privat-offentlig samverkan i totalförsvaret (arkiverad)Webb-TV",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/12/regeringen-tog-emot-utredning-om-privat-offentlig-samverkan-i-totalforsvaret/"
             },
             {
                 "name": "Statens offentliga utredningar",
@@ -251,8 +256,7 @@
         ],
         "categories": [
             "2248",
-            "1241",
-            "2703"
+            "1241"
         ],
         "chains": [
             "eb75779e32ae43f2"
@@ -274,8 +278,8 @@
         "id": "SOU 2026:66",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Stärkt möjlighet för barn att komma till tals i mål om vårdnad, boende och umgänge",
-                "url": "/pressmeddelanden/2026/11/starkt-mojlighet-for-barn-att-komma-till-tals-i-mal-om-vardnad-boende-och-umgange/"
+                "name": "Pressmeddelande: Stärkt möjlighet för barn att komma till tals i mål om vårdnad, boende och umgänge (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/11/starkt-mojlighet-for-barn-att-komma-till-tals-i-mal-om-vardnad-boende-och-umgange/"
             }
         ],
         "attachments": [
@@ -286,6 +290,9 @@
         ],
         "categories": [
             "1230"
+        ],
+        "chains": [
+            "fe61cac31392a96e"
         ]
     },
     {
@@ -304,8 +311,8 @@
         "id": "SOU 2026:65",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredningen om en nationell skolpengsnorm har lämnat sitt slutbetänkande",
-                "url": "/pressmeddelanden/2026/10/utredningen-om-en-nationell-skolpengsnorm-har-lamnat-sitt-slutbetankande/"
+                "name": "Pressmeddelande: Utredningen om en nationell skolpengsnorm har lämnat sitt slutbetänkande (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/10/utredningen-om-en-nationell-skolpengsnorm-har-lamnat-sitt-slutbetankande/"
             }
         ],
         "attachments": [
@@ -337,11 +344,16 @@
         "id": "SOU 2026:63",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Förslag om fri rörlighet inom EU för ökad delaktighet för personer med funktionsnedsättning",
-                "url": "/pressmeddelanden/2026/10/forslag-om-fri-rorlighet-inom-eu-for-okad-delaktighet-for-personer-med-funktionsnedsattning/"
+                "name": "Pressmeddelande: Förslag om fri rörlighet inom EU för ökad delaktighet för personer med funktionsnedsättning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/10/forslag-om-fri-rorlighet-inom-eu-for-okad-delaktighet-for-personer-med-funktionsnedsattning/"
             }
         ],
-        "attachments": [],
+        "attachments": [
+            {
+                "name": "Fri rörlighet för ökad delaktighet, SOU 2026:63 (pdf 3 MB)",
+                "url": "/contentassets/76d9d8ceef3e489a91028afa1fc13891/sou-2026_63-webb-pdf_a-webb.pdf"
+            }
+        ],
         "categories": [
             "1223"
         ],
@@ -365,8 +377,8 @@
         "id": "SOU 2026:64",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Distributionsutredningen har överlämnat sitt slutbetänkande",
-                "url": "/pressmeddelanden/2026/10/distributionsutredningen-har-overlamnat-sitt-slutbetankande/"
+                "name": "Pressmeddelande: Distributionsutredningen har överlämnat sitt slutbetänkande (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/10/distributionsutredningen-har-overlamnat-sitt-slutbetankande/"
             },
             {
                 "name": "Delbetänkande: Distribution av radio och tv i det nya medielandskapet, SOU 2025:116",
@@ -402,8 +414,8 @@
         "id": "SOU 2026:61",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår stärkt kontroll, uppföljning och tillsyn av verksamheter inom hälso- och sjukvården",
-                "url": "/pressmeddelanden/2026/10/utredning-foreslar-hardare-krav-pa-privata-vardgivare/"
+                "name": "Pressmeddelande: Utredning föreslår stärkt kontroll, uppföljning och tillsyn av verksamheter inom hälso- och sjukvården (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/10/utredning-foreslar-hardare-krav-pa-privata-vardgivare/"
             }
         ],
         "attachments": [
@@ -433,7 +445,12 @@
         ],
         "summary": "Delbetänkande av Utredningen om nödvärn, tillträdesförbud och preventiva vistelseförbud",
         "id": "SOU 2026:62",
-        "shortcuts": [],
+        "shortcuts": [
+            {
+                "name": "Pressmeddelande: Regeringen tar emot delbetänkande om preventiva vistelseförbud (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/10/regeringen-tar-emot-delbetankande-om-preventiva-vistelseforbud/"
+            }
+        ],
         "attachments": [
             {
                 "name": "Preventiva vistelseförbud, SOU 2026:62 (pdf 918 kB)",
@@ -441,9 +458,10 @@
             }
         ],
         "categories": [
-            "1263",
-            "2690",
-            "2688"
+            "1263"
+        ],
+        "chains": [
+            "0a57ff2d0c9e3e40"
         ]
     },
     {
@@ -460,7 +478,12 @@
         ],
         "summary": "Slutbetänkande av Utredningen om vissa frågor om redovisning och granskning av hållbarhetsrapporter",
         "id": "SOU 2026:59",
-        "shortcuts": [],
+        "shortcuts": [
+            {
+                "name": "Pressmeddelande: Regeringen har tagit emot slutbetänkande om redovisningsfrågor (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/10/regeringen-har-tagit-emot-slutbetankande-om-redovisningsfragor/"
+            }
+        ],
         "attachments": [
             {
                 "name": "Några frågor om redovisning och om granskning av hållbarhetsrapporter, SOU 2026:59 (pdf 1 MB)",
@@ -469,7 +492,6 @@
         ],
         "categories": [
             "1257",
-            "2704",
             "1012"
         ],
         "chains": [
@@ -492,20 +514,16 @@
         "id": "SOU 2026:58",
         "shortcuts": [
             {
-                "name": "Tilläggsdirektiv till Sanningskommissionen för det samiska folket (Ku 2021:02)",
-                "url": "/rattsliga-dokument/kommittedirektiv/2025/09/dir.-202584"
+                "name": "Pressmeddelande: Sanningskommissionen för det samiska folket överlämnar sin slutrapport (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/09/sanningskommissionen-for-det-samiska-folket-overlamnar-sin-slutrapport/"
             },
             {
-                "name": "Kartläggning och granskning av den politik som förts gentemot samerna och dess konsekvenser för det samiska folket",
-                "url": "/rattsliga-dokument/kommittedirektiv/2021/11/dir.-2021103"
-            },
-            {
-                "name": "Marken, vattnet, tankarna",
+                "name": "SOU 2026:15 Marken, vattnet, tankarna. Konsekvenser för samer av svensk politik",
                 "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/03/sou-202615/"
             },
             {
-                "name": "Pressmeddelande: Sanningskommissionen för det samiska folket överlämnar sin slutrapport",
-                "url": "/pressmeddelanden/2026/09/sanningskommissionen-for-det-samiska-folket-overlamnar-sin-slutrapport/"
+                "name": "Sanningskommissionen för det samiska folket - vanliga frågor",
+                "url": "/regeringens-politik/nationella-minoriteter-och-minoritetssprak/sanningskommissionen-for-det-samiska-folket---vanliga-fragor/"
             }
         ],
         "attachments": [
@@ -515,7 +533,7 @@
             },
             {
                 "name": "Markerna berättar och minns, SOU 2026:58, volym 2 (pdf 3 MB)",
-                "url": "/contentassets/dc787ee8ec25446b8115675a94efe781/markerna-berattar-och-minns-sou-202658-volym-2.pdf"
+                "url": "/globalassets/regeringen/dokument/kulturdepartementet/sou-2026_58_vol-2_pdf-a_webb.pdf"
             },
             {
                 "name": "”Jag ber marken tyst om lov”, extra volym till slutrapport av Sanningskommissionen för det samiska folket (pdf 16 MB)",
@@ -640,8 +658,6 @@
         ],
         "categories": [
             "1224",
-            "2690",
-            "2688",
             "2710"
         ],
         "chains": [
@@ -664,8 +680,8 @@
         "id": "SOU 2026:49",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår enklare regler vid ansökan om premiepension",
-                "url": "/pressmeddelanden/2026/08/utredning-foreslar-enklare-regler-vid-ansokan-om-premiepension/"
+                "name": "Pressmeddelande: Utredning föreslår enklare regler vid ansökan om premiepension (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/08/utredning-foreslar-enklare-regler-vid-ansokan-om-premiepension/"
             }
         ],
         "attachments": [
@@ -697,8 +713,8 @@
         "id": "SOU 2026:53",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Parallella samhällsstrukturer påverkar integrationen och utanförskapet i samhället",
-                "url": "/pressmeddelanden/2026/08/parallella-samhallsstrukturer-paverkar-integrationen-och-utanforskapet-i-samhallet/"
+                "name": "Pressmeddelande: Parallella samhällsstrukturer påverkar integrationen och utanförskapet i samhället (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/08/parallella-samhallsstrukturer-paverkar-integrationen-och-utanforskapet-i-samhallet/"
             }
         ],
         "attachments": [
@@ -731,8 +747,8 @@
         "id": "SOU 2026:52",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen har tagit emot betänkandet om en reform av den statliga barn- och ungdomsvårdenWebb-TV",
-                "url": "/pressmeddelanden/2026/08/regeringen-har-tagit-emot-betankandet-om-en-reform-av-den-statliga-barn--och-ungdomsvarden/"
+                "name": "Pressmeddelande: Regeringen har tagit emot betänkandet om en reform av den statliga barn- och ungdomsvården (arkiverad)Webb-TV",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/08/regeringen-har-tagit-emot-betankandet-om-en-reform-av-den-statliga-barn--och-ungdomsvarden/"
             }
         ],
         "attachments": [
@@ -773,8 +789,8 @@
         "id": "SOU 2026:51",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredare föreslår insatser mot hedersrelaterat våld och förtryck i förskolan och skolanWebb-TV",
-                "url": "/pressmeddelanden/2026/08/utredare-foreslar-insatser-mot-hedersrelaterat-vald-och-fortryck-i-forskolan-och-skolan/"
+                "name": "Pressmeddelande: Utredare föreslår insatser mot hedersrelaterat våld och förtryck i förskolan och skolan (arkiverad)Webb-TV",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/08/utredare-foreslar-insatser-mot-hedersrelaterat-vald-och-fortryck-i-forskolan-och-skolan/"
             }
         ],
         "attachments": [
@@ -809,8 +825,8 @@
         "id": "SOU 2026:54",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Egendomsskyddskommittén överlämnar betänkandet Stärkt egendomsskydd i regeringsformen",
-                "url": "/pressmeddelanden/2026/08/egendomsskyddskommitten-overlamnar-betankandet-starkt-egendomsskydd-i-regeringsformen/"
+                "name": "Pressmeddelande: Egendomsskyddskommittén överlämnar betänkandet Stärkt egendomsskydd i regeringsformen (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/08/egendomsskyddskommitten-overlamnar-betankandet-starkt-egendomsskydd-i-regeringsformen/"
             }
         ],
         "attachments": [
@@ -844,8 +860,8 @@
         "id": "SOU 2026:50",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Lotta Edholm tog emot utredning om en ny speciallärarutbildning",
-                "url": "/pressmeddelanden/2026/08/lotta-edholm-tog-emot-utredning-om-en-ny-speciallararutbildning/"
+                "name": "Pressmeddelande: Lotta Edholm tog emot utredning om en ny speciallärarutbildning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/08/lotta-edholm-tog-emot-utredning-om-en-ny-speciallararutbildning/"
             }
         ],
         "attachments": [
@@ -878,8 +894,8 @@
         "id": "SOU 2026:43",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår ändrade regler för att svårt skuldsatta lättare ska bli skuldfria",
-                "url": "/pressmeddelanden/2026/07/utredning-foreslar-andrade-regler-for-att-svart-skuldsatta-lattare-ska-bli-skuldfria/"
+                "name": "Pressmeddelande: Utredning föreslår ändrade regler för att svårt skuldsatta lättare ska bli skuldfria (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/07/utredning-foreslar-andrade-regler-for-att-svart-skuldsatta-lattare-ska-bli-skuldfria/"
             }
         ],
         "attachments": [
@@ -911,8 +927,8 @@
         "id": "SOU 2026:48",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår utökade möjligheter till tillträdesförbud i offentliga lokaler",
-                "url": "/pressmeddelanden/2026/07/utredning-foreslar-utokade-mojligheter-till-tilltradesforbud-i-offentliga-lokaler/"
+                "name": "Pressmeddelande: Utredning föreslår utökade möjligheter till tillträdesförbud i offentliga lokaler (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/07/utredning-foreslar-utokade-mojligheter-till-tilltradesforbud-i-offentliga-lokaler/"
             }
         ],
         "attachments": [
@@ -922,9 +938,7 @@
             }
         ],
         "categories": [
-            "1263",
-            "2690",
-            "2688"
+            "1263"
         ],
         "chains": [
             "0a57ff2d0c9e3e40"
@@ -946,8 +960,8 @@
         "id": "SOU 2026:45",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår nya möjligheter att ingripa mot brott i cybermiljöWebb-TV",
-                "url": "/pressmeddelanden/2026/07/utredning-foreslar-nya-mojligheter-att-ingripa-mot-brott-i-cybermiljo/"
+                "name": "Pressmeddelande: Utredning föreslår nya möjligheter att ingripa mot brott i cybermiljö (arkiverad)Webb-TV",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/07/utredning-foreslar-nya-mojligheter-att-ingripa-mot-brott-i-cybermiljo/"
             }
         ],
         "attachments": [
@@ -957,9 +971,7 @@
             }
         ],
         "categories": [
-            "2708",
-            "2690",
-            "2688"
+            "2708"
         ],
         "chains": [
             "5af0c768bf009de9"
@@ -981,8 +993,8 @@
         "id": "SOU 2026:47",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår ny ersättning för kärnkraft som avvecklas till följd av politiska beslut",
-                "url": "/pressmeddelanden/2026/06/utredning-foreslar-ny-ersattning-for-karnkraft-som-avvecklas-till-foljd-av-politiska-beslut/"
+                "name": "Pressmeddelande: Utredning föreslår ny ersättning för kärnkraft som avvecklas till följd av politiska beslut (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/utredning-foreslar-ny-ersattning-for-karnkraft-som-avvecklas-till-foljd-av-politiska-beslut/"
             }
         ],
         "attachments": [
@@ -992,9 +1004,7 @@
             }
         ],
         "categories": [
-            "1226",
-            "2811",
-            "2777"
+            "1226"
         ],
         "chains": [
             "d1773dafac0e4c89"
@@ -1016,8 +1026,8 @@
         "id": "SOU 2026:46",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning om Sveriges sammanhållna utveckling överlämnad",
-                "url": "/pressmeddelanden/2026/06/utredning-om-sveriges-sammanhallna-utveckling-overlamnad/"
+                "name": "Pressmeddelande: Utredning om Sveriges sammanhållna utveckling överlämnad (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/utredning-om-sveriges-sammanhallna-utveckling-overlamnad/"
             }
         ],
         "attachments": [
@@ -1047,8 +1057,8 @@
         "id": "SOU 2026:44",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringens utredning föreslår en satsning för att modernisera datadelningen i offentlig förvaltning",
-                "url": "/pressmeddelanden/2026/06/regeringens-utredning-foreslar-en-satsning-for-att-modernisera-datadelningen-i-offentlig-forvaltning/"
+                "name": "Pressmeddelande: Regeringens utredning föreslår en satsning för att modernisera datadelningen i offentlig förvaltning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/regeringens-utredning-foreslar-en-satsning-for-att-modernisera-datadelningen-i-offentlig-forvaltning/"
             }
         ],
         "attachments": [
@@ -1058,9 +1068,7 @@
             }
         ],
         "categories": [
-            "1238",
-            "2790",
-            "2807"
+            "1238"
         ],
         "chains": [
             "f8ffc70ca4557795"
@@ -1082,8 +1090,8 @@
         "id": "SOU 2026:42",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår nytt regelverk för granskning av utländsk finansiering av trossamfund",
-                "url": "/pressmeddelanden/2026/06/utredning-foreslar-nytt-regelverk-for-granskning-av-utlandsk-finansiering-av-trossamfund/"
+                "name": "Pressmeddelande: Utredning föreslår nytt regelverk för granskning av utländsk finansiering av trossamfund (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/utredning-foreslar-nytt-regelverk-for-granskning-av-utlandsk-finansiering-av-trossamfund/"
             }
         ],
         "attachments": [
@@ -1121,16 +1129,16 @@
         "id": "SOU 2026:40",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen tillsätter utredning om ny kärnkraft – ett andra steg",
-                "url": "/pressmeddelanden/2023/11/regeringen-tillsatter-utredning-om-ny-karnkraft--ett-andra-steg/"
+                "name": "Pressmeddelande: Regeringen tillsätter utredning om ny kärnkraft – ett andra steg (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2023/11/regeringen-tillsatter-utredning-om-ny-karnkraft--ett-andra-steg/"
             },
             {
-                "name": "Pressmeddelande: Kärnkraftsprövningsutredningen föreslår system för effektivare tillståndsprövning och differentierat avgiftsuttag",
-                "url": "/pressmeddelanden/2025/01/karnkraftsprovningsutredningen-foreslar-system-for-effektivare-tillstandsprovning-och-differentierat-avgiftsuttag/"
+                "name": "Pressmeddelande: Kärnkraftsprövningsutredningen föreslår system för effektivare tillståndsprövning och differentierat avgiftsuttag (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2025/01/karnkraftsprovningsutredningen-foreslar-system-for-effektivare-tillstandsprovning-och-differentierat-avgiftsuttag/"
             },
             {
-                "name": "Pressmeddelande: Utredning föreslår system för kärnavfallshanteringWebb-TV",
-                "url": "/pressmeddelanden/2025/10/utredningen-foreslar-system-for-karnavfallshantering/"
+                "name": "Pressmeddelande: Utredning föreslår system för kärnavfallshantering (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2025/10/utredningen-foreslar-system-for-karnavfallshantering/"
             }
         ],
         "attachments": [
@@ -1141,8 +1149,7 @@
         ],
         "categories": [
             "1226",
-            "1252",
-            "2811"
+            "1252"
         ],
         "chains": [
             "e41be05f59e2bd56"
@@ -1164,8 +1171,8 @@
         "id": "SOU 2026:41",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning presenterar förslag för att stärka jämställdhetspolitiken",
-                "url": "/pressmeddelanden/2026/06/utredning-presenterar-forslag-for-att-starka-jamstalldhetspolitiken/"
+                "name": "Pressmeddelande: Utredning presenterar förslag för att stärka jämställdhetspolitiken (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/utredning-presenterar-forslag-for-att-starka-jamstalldhetspolitiken/"
             }
         ],
         "attachments": [
@@ -1201,8 +1208,8 @@
         "id": "SOU 2026:39",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Återkrav vid felaktiga utbetalningar",
-                "url": "/pressmeddelanden/2026/06/aterkrav-vid-felaktiga-utbetalningar/"
+                "name": "Pressmeddelande: Återkrav vid felaktiga utbetalningar (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/aterkrav-vid-felaktiga-utbetalningar/"
             }
         ],
         "attachments": [
@@ -1234,8 +1241,8 @@
         "id": "SOU 2026:38",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Sjukvårdsministern tar emot förslag på skärpt vårdgarantiWebb-TV",
-                "url": "/pressmeddelanden/2026/06/sjukvardsministern-tar-emot-forslag-pa-skarpt-vardgaranti/"
+                "name": "Pressmeddelande: Sjukvårdsministern tar emot förslag på skärpt vårdgaranti (arkiverad)Webb-TV",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/sjukvardsministern-tar-emot-forslag-pa-skarpt-vardgaranti/"
             }
         ],
         "attachments": [
@@ -1267,8 +1274,8 @@
         "id": "SOU 2026:37",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Simona Mohamsson tar emot utredning om förskolanWebb-TV",
-                "url": "/pressmeddelanden/2026/06/simona-mohamsson-tar-emot-utredning-om-forskolan/"
+                "name": "Pressmeddelande: Simona Mohamsson tar emot utredning om förskolan (arkiverad)Webb-TV",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/simona-mohamsson-tar-emot-utredning-om-forskolan/"
             }
         ],
         "attachments": [
@@ -1300,8 +1307,8 @@
         "id": "SOU 2026:36",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Fler patienter ska kunna delta i forskning – nya förslag om samtycke och akuta situationer",
-                "url": "/pressmeddelanden/2026/06/fler-patienter-ska-kunna-delta-i-forskning--nya-forslag-om-samtycke-och-akuta-situationer/"
+                "name": "Pressmeddelande: Fler patienter ska kunna delta i forskning – nya förslag om samtycke och akuta situationer (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/fler-patienter-ska-kunna-delta-i-forskning--nya-forslag-om-samtycke-och-akuta-situationer/"
             }
         ],
         "attachments": [
@@ -1330,8 +1337,8 @@
         "id": "SOU 2026:34",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår skärpta reaktioner mot kränkningar på nätet och allvarlig stalkning",
-                "url": "/pressmeddelanden/2026/06/utredning-foreslar-skarpta-reaktioner-mot-krankningar-pa-natet-och-allvarlig-stalkning/"
+                "name": "Pressmeddelande: Utredning föreslår skärpta reaktioner mot kränkningar på nätet och allvarlig stalkning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/utredning-foreslar-skarpta-reaktioner-mot-krankningar-pa-natet-och-allvarlig-stalkning/"
             }
         ],
         "attachments": [
@@ -1370,8 +1377,8 @@
         "id": "SOU 2026:35",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår åldersgräns för sociala medierWebb-TV",
-                "url": "/pressmeddelanden/2026/06/utredning-foreslar-aldersgrans-for-sociala-medier/"
+                "name": "Pressmeddelande: Utredning föreslår åldersgräns för sociala medier (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/utredning-foreslar-aldersgrans-for-sociala-medier/"
             }
         ],
         "attachments": [
@@ -1403,8 +1410,8 @@
         "id": "SOU 2026:32",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Accelerationskontoret föreslår åtgärder för att stärka kommuners förutsättningar att ta emot stora företagsetableringarWebb-TV",
-                "url": "/pressmeddelanden/2026/06/accelerationskontoret-foreslar-atgarder-for-att-starka-kommuners-forutsattningar-att-ta-emot-stora-foretagsetableringar/"
+                "name": "Pressmeddelande: Accelerationskontoret föreslår åtgärder för att stärka kommuners förutsättningar att ta emot stora företagsetableringar (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/accelerationskontoret-foreslar-atgarder-for-att-starka-kommuners-forutsattningar-att-ta-emot-stora-foretagsetableringar/"
             }
         ],
         "attachments": [
@@ -1415,8 +1422,7 @@
         ],
         "categories": [
             "1257",
-            "1262",
-            "2749"
+            "1262"
         ],
         "chains": [
             "c5ac505426375798"
@@ -1438,8 +1444,8 @@
         "id": "SOU 2026:33",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår styrmedel för att fasa ut fossila bränslen",
-                "url": "/pressmeddelanden/2026/05/utredning-foreslar-styrmedel-for-att-fasa-ut-fossila-branslen/"
+                "name": "Pressmeddelande: Utredning föreslår styrmedel för att fasa ut fossila bränslen (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/utredning-foreslar-styrmedel-for-att-fasa-ut-fossila-branslen/"
             }
         ],
         "attachments": [
@@ -1471,8 +1477,8 @@
         "id": "SOU 2026:30",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen har tagit emot delbetänkande om mer flexibla regler om verkställighet av häktning och fängelsestraffWebb-TV",
-                "url": "/pressmeddelanden/2026/05/regeringen-har-tagit-emot-delbetankande-om-mer-flexibla-regler-om-verkstallighet-av-haktning-och-fangelsestraff/"
+                "name": "Pressmeddelande: Regeringen har tagit emot delbetänkande om mer flexibla regler om verkställighet av häktning och fängelsestraff (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/regeringen-har-tagit-emot-delbetankande-om-mer-flexibla-regler-om-verkstallighet-av-haktning-och-fangelsestraff/"
             }
         ],
         "attachments": [
@@ -1481,10 +1487,7 @@
                 "url": "/contentassets/21296f20acf246adb9c8a2c685bcbaeb/mer-flexibla-regler-om-verkstallighet-av-haktning-och-fangelsestraff-sou-202630.pdf"
             }
         ],
-        "categories": [
-            "2690",
-            "2688"
-        ],
+        "categories": [],
         "chains": [
             "ce950689e18cdbd6"
         ]
@@ -1505,8 +1508,8 @@
         "id": "SOU 2026:31",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredningen om breddad kulturfinansiering har överlämnat betänkande till regeringenWebb-TV",
-                "url": "/pressmeddelanden/2026/05/utredningen-om-breddad-kulturfinansiering-har-overlamnat-betankande-till-regeringen/"
+                "name": "Pressmeddelande: Utredningen om breddad kulturfinansiering har överlämnat betänkande till regeringen (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/utredningen-om-breddad-kulturfinansiering-har-overlamnat-betankande-till-regeringen/"
             }
         ],
         "attachments": [
@@ -1538,8 +1541,8 @@
         "id": "SOU 2026:29",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Förslag om förbud mot uppfödning av djur för pälsproduktion",
-                "url": "/pressmeddelanden/2026/04/forslag-om-forbud-mot-uppfodning-av-djur-for-palsproduktion/"
+                "name": "Pressmeddelande: Förslag om förbud mot uppfödning av djur för pälsproduktion (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/forslag-om-forbud-mot-uppfodning-av-djur-for-palsproduktion/"
             }
         ],
         "attachments": [
@@ -1582,7 +1585,8 @@
             "1012"
         ],
         "chains": [
-            "07d431fcf364fd55"
+            "07d431fcf364fd55",
+            "f888860be45bf4bd"
         ]
     },
     {
@@ -1601,8 +1605,8 @@
         "id": "SOU 2026:28",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning om passageraruppgifter i brottsbekämpningen har överlämnat sitt betänkande",
-                "url": "/pressmeddelanden/2026/04/utredning-om-passageraruppgifter-i-brottsbekampningen-har-overlamnat-sitt-betankande/"
+                "name": "Pressmeddelande: Utredning om passageraruppgifter i brottsbekämpningen har överlämnat sitt betänkande (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/utredning-om-passageraruppgifter-i-brottsbekampningen-har-overlamnat-sitt-betankande/"
             }
         ],
         "attachments": [
@@ -1664,8 +1668,8 @@
         "id": "SOU 2026:25",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nya förslag för ett starkare smittskydd i SverigeWebb-TV",
-                "url": "/pressmeddelanden/2026/04/nya-forslag-for-ett-starkare-smittskydd-i-sverige/"
+                "name": "Pressmeddelande: Nya förslag för ett starkare smittskydd i Sverige (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/nya-forslag-for-ett-starkare-smittskydd-i-sverige/"
             }
         ],
         "attachments": [
@@ -1697,8 +1701,8 @@
         "id": "SOU 2026:22",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nya förslag för att stärka Sveriges beredskap vid läkemedelsbrist",
-                "url": "/pressmeddelanden/2026/03/nya-forslag-for-att-starka-sveriges-beredskap-vid-lakemedelsbrist/"
+                "name": "Pressmeddelande: Nya förslag för att stärka Sveriges beredskap vid läkemedelsbrist (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/nya-forslag-for-att-starka-sveriges-beredskap-vid-lakemedelsbrist/"
             }
         ],
         "attachments": [
@@ -1731,8 +1735,8 @@
         "id": "SOU 2026:23",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Förslag om införande av en tolkavgift och förbud mot barn som tolkar",
-                "url": "/pressmeddelanden/2026/03/forslag-om-inforande-av-en-tolkavgift-och-forbud-mot-barn-som-tolkar/"
+                "name": "Pressmeddelande: Förslag om införande av en tolkavgift och förbud mot barn som tolkar (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/forslag-om-inforande-av-en-tolkavgift-och-forbud-mot-barn-som-tolkar/"
             }
         ],
         "attachments": [
@@ -1744,9 +1748,7 @@
         "categories": [
             "2460",
             "1237",
-            "1249",
-            "2661",
-            "2688"
+            "1249"
         ],
         "chains": [
             "4b1054bbb0a43aa1"
@@ -1796,8 +1798,8 @@
         "id": "SOU 2026:21",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Migrationsministern tar emot förslag om återkallelse av svenskt medborgarskapWebb-TV",
-                "url": "/pressmeddelanden/2026/03/migrationsministern-tar-emot-forslag-om-aterkallelse-av-svenskt-medborgarskap/"
+                "name": "Pressmeddelande: Migrationsministern tar emot förslag om återkallelse av svenskt medborgarskap (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/migrationsministern-tar-emot-forslag-om-aterkallelse-av-svenskt-medborgarskap/"
             }
         ],
         "attachments": [
@@ -1829,8 +1831,8 @@
         "id": "SOU 2026:18",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen har tagit emot Odlingstorvutredningens betänkande",
-                "url": "/pressmeddelanden/2026/03/regeringen-har-tagit-emot-odlingstorvutredningens-betankande/"
+                "name": "Pressmeddelande: Regeringen har tagit emot Odlingstorvutredningens betänkande (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-har-tagit-emot-odlingstorvutredningens-betankande/"
             }
         ],
         "attachments": [
@@ -1893,8 +1895,8 @@
         "id": "SOU 2026:19.",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Socialministern tog emot utredning om att motverka felaktiga läkemedelsförskrivningarWebb-TV",
-                "url": "/pressmeddelanden/2026/03/260310-socialministern-tog-emot-utredning-om-att-motverka-felaktiga-lakemedelsforskrivningar/"
+                "name": "Pressmeddelande: Socialministern tog emot utredning om att motverka felaktiga läkemedelsförskrivningar (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/260310-socialministern-tog-emot-utredning-om-att-motverka-felaktiga-lakemedelsforskrivningar/"
             }
         ],
         "attachments": [
@@ -1926,8 +1928,8 @@
         "id": "SOU 2026:20",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning lämnar förslag för att främja skattesänkningar i kommuner och regioner",
-                "url": "/pressmeddelanden/2026/03/utredning-lamnar-forslag-for-att-framja-skattesankningar-i-kommuner-och-regioner/"
+                "name": "Pressmeddelande: Utredning lämnar förslag för att främja skattesänkningar i kommuner och regioner (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/utredning-lamnar-forslag-for-att-framja-skattesankningar-i-kommuner-och-regioner/"
             }
         ],
         "attachments": [
@@ -1960,8 +1962,8 @@
         "id": "SOU 2026:14",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning lämnar förslag för att stärka tillsynen i ädelmetallbranschen",
-                "url": "/pressmeddelanden/2026/03/utredning-lamnar-forslag-for-att-starka-tillsynen-i-adelmetallbranschen/"
+                "name": "Pressmeddelande: Utredning lämnar förslag för att stärka tillsynen i ädelmetallbranschen (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/utredning-lamnar-forslag-for-att-starka-tillsynen-i-adelmetallbranschen/"
             }
         ],
         "attachments": [
@@ -1993,16 +1995,12 @@
         "id": "SOU 2026:15",
         "shortcuts": [
             {
-                "name": "Tilläggsdirektiv till Sanningskommissionen för det samiska folket (Ku 2021:02)",
-                "url": "/rattsliga-dokument/kommittedirektiv/2025/09/dir.-202584"
+                "name": "Pressmeddelande: Parisa Liljestrand tar emot forskningsantologi från Sanningskommissionen för det samiska folket (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/parisa-liljestrand-tar-emot-forskningsantologi-fran-sanningskommissionen-for-det-samiska-folket/"
             },
             {
-                "name": "Kartläggning och granskning av den politik som förts gentemot samerna och dess konsekvenser för det samiska folket",
-                "url": "/rattsliga-dokument/kommittedirektiv/2021/11/dir.-2021103"
-            },
-            {
-                "name": "Pressmeddelande: Parisa Liljestrand tar emot forskningsantologi från Sanningskommissionen för det samiska folket",
-                "url": "/pressmeddelanden/2026/03/parisa-liljestrand-tar-emot-forskningsantologi-fran-sanningskommissionen-for-det-samiska-folket/"
+                "name": "Sanningskommissionen för det samiska folket - vanliga frågor",
+                "url": "/regeringens-politik/nationella-minoriteter-och-minoritetssprak/sanningskommissionen-for-det-samiska-folket---vanliga-fragor/"
             }
         ],
         "attachments": [
@@ -2040,8 +2038,8 @@
         "id": "SOU 2026:17",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Infrastruktur- och bostadsminister Andreas Carlson tar emot utredning om stärkta förutsättningar för transporter över Öresund",
-                "url": "/pressmeddelanden/2026/03/infrastruktur--och-bostadsminister-andreas-carlson-tar-emot-utredning-om-starkta-forutsattningar-for-transporter-over-oresund/"
+                "name": "Pressmeddelande: Infrastruktur- och bostadsminister Andreas Carlson tar emot utredning om stärkta förutsättningar för transporter över Öresund (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/infrastruktur--och-bostadsminister-andreas-carlson-tar-emot-utredning-om-starkta-forutsattningar-for-transporter-over-oresund/"
             }
         ],
         "attachments": [
@@ -2073,8 +2071,8 @@
         "id": "SOU 2026:10",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning lämnar förslag för att effektivisera arbetet med att återta brottsvinster",
-                "url": "/pressmeddelanden/2026/02/utredning-lamnar-forslag-for-att-effektivisera-arbetet-med-att-aterta-brottsvinster/"
+                "name": "Pressmeddelande: Utredning lämnar förslag för att effektivisera arbetet med att återta brottsvinster (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/utredning-lamnar-forslag-for-att-effektivisera-arbetet-med-att-aterta-brottsvinster/"
             }
         ],
         "attachments": [
@@ -2111,8 +2109,8 @@
         "id": "SOU 2026:13",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår kriminalisering av deltagande i kriminella gäng",
-                "url": "/pressmeddelanden/2026/02/utredning-foreslar-kriminalisering-av-deltagande-i-kriminella-gang/"
+                "name": "Pressmeddelande: Utredning föreslår kriminalisering av deltagande i kriminella gäng (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/utredning-foreslar-kriminalisering-av-deltagande-i-kriminella-gang/"
             }
         ],
         "attachments": [
@@ -2124,8 +2122,6 @@
         "categories": [
             "1224",
             "1263",
-            "2690",
-            "2688",
             "2710"
         ],
         "chains": [
@@ -2148,8 +2144,8 @@
         "id": "SOU 2026:8",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Förslag om stärkt barnrättsperspektiv och rättssäkerhet i LVU",
-                "url": "/pressmeddelanden/2026/02/forslag-om-starkt-barnrattsperspektiv-och-rattssakerhet-i-lvu/"
+                "name": "Pressmeddelande: Förslag om stärkt barnrättsperspektiv och rättssäkerhet i LVU (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/forslag-om-starkt-barnrattsperspektiv-och-rattssakerhet-i-lvu/"
             }
         ],
         "attachments": [
@@ -2182,8 +2178,8 @@
         "id": "SOU 2026:12",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredare lämnar slutbetänkande angående omorganisationen av AP-fonderna",
-                "url": "/pressmeddelanden/2026/02/utredare-lamnar-slutbetankande-angaende-omorganisationen-av-ap-fonderna/"
+                "name": "Pressmeddelande: Utredare lämnar slutbetänkande angående omorganisationen av AP-fonderna (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/utredare-lamnar-slutbetankande-angaende-omorganisationen-av-ap-fonderna/"
             },
             {
                 "name": "SOU 2026:11 Om överföring av Första AP-fondens verksamhet och tillgångar till Tredje och Fjärde AP-fonderna",
@@ -2219,8 +2215,8 @@
         "id": "SOU 2026:11",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredare lämnar slutbetänkande angående omorganisationen av AP-fonderna",
-                "url": "/pressmeddelanden/2026/02/utredare-lamnar-slutbetankande-angaende-omorganisationen-av-ap-fonderna/"
+                "name": "Pressmeddelande: Utredare lämnar slutbetänkande angående omorganisationen av AP-fonderna (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/utredare-lamnar-slutbetankande-angaende-omorganisationen-av-ap-fonderna/"
             },
             {
                 "name": "SOU 2026:12 Om överföring av Sjätte AP-fondens verksamhet och tillgångar till Andra AP-fonden",
@@ -2256,8 +2252,8 @@
         "id": "SOU 2026:7",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Förslag för stärkt uppföljning av folkhälsopolitiken",
-                "url": "/pressmeddelanden/2026/02/forslag-for-starkt-uppfoljning-av-folkhalsopolitiken/"
+                "name": "Pressmeddelande: Förslag för stärkt uppföljning av folkhälsopolitiken (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/forslag-for-starkt-uppfoljning-av-folkhalsopolitiken/"
             }
         ],
         "attachments": [
@@ -2293,8 +2289,8 @@
         "id": "SOU 2026:9",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår återinförd registreringsskyldighet för EES-medborgare",
-                "url": "/pressmeddelanden/2026/01/utredning-foreslar-aterinford-registreringsskyldighet-for-ees-medborgare/"
+                "name": "Pressmeddelande: Utredning föreslår återinförd registreringsskyldighet för EES-medborgare (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/utredning-foreslar-aterinford-registreringsskyldighet-for-ees-medborgare/"
             }
         ],
         "attachments": [
@@ -2443,8 +2439,8 @@
         "id": "SOU 2026:1",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår nytt skatteincitament för ökade investeringar i forskning och utveckling",
-                "url": "/pressmeddelanden/2026/01/utredning-foreslar-nytt-skatteincitament-for-okade-investeringar-i-forskning-och-utveckling/"
+                "name": "Pressmeddelande: Utredning föreslår nytt skatteincitament för ökade investeringar i forskning och utveckling (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/utredning-foreslar-nytt-skatteincitament-for-okade-investeringar-i-forskning-och-utveckling/"
             },
             {
                 "name": "Promemoria: Kompletteringar till slutbetänkandet Skatteincitament för forskning och utveckling – Ett nytt incitament baserat på utgifter för FoU-personal (SOU 2026:1) med anledning av nya internationella regler",
@@ -2481,8 +2477,8 @@
         "id": "SOU 2026:2",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Valsedelskommittén föreslår färre valsedlar och tydligare ansvar för säkrare val",
-                "url": "/pressmeddelanden/2026/01/valsedelskommitten-foreslar-farre-valsedlar-och-tydligare-ansvar-for-sakrare-val/"
+                "name": "Pressmeddelande: Valsedelskommittén föreslår färre valsedlar och tydligare ansvar för säkrare val (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/valsedelskommitten-foreslar-farre-valsedlar-och-tydligare-ansvar-for-sakrare-val/"
             }
         ],
         "attachments": [
@@ -2543,8 +2539,8 @@
         "id": "SOU 2025:121",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår effektivare bodelning och enklare skilsmässa",
-                "url": "/pressmeddelanden/2026/01/utredning-foreslar-effektivare-bodelning-och-enklare-skilsmassa/"
+                "name": "Pressmeddelande: Utredning föreslår effektivare bodelning och enklare skilsmässa (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/utredning-foreslar-effektivare-bodelning-och-enklare-skilsmassa/"
             }
         ],
         "attachments": [
@@ -2578,12 +2574,8 @@
         "id": "SOU 2025:122",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Utredning föreslår förkortade miljöprocesser",
-                "url": "/pressmeddelanden/2026/01/utredning-foreslar-forkortade-miljoprocesser/"
-            },
-            {
-                "name": "Informationssida: En reformerad miljöprövning",
-                "url": "/regeringens-politik/en-reformerad-miljoprovning/"
+                "name": "Pressmeddelande: Utredning föreslår förkortade miljöprocesser (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/utredning-foreslar-forkortade-miljoprocesser/"
             }
         ],
         "attachments": [
@@ -2617,8 +2609,8 @@
         "id": "SOU 2026:3",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen tar emot betänkandet från Utredningen om genomförande av plattformsdirektivet",
-                "url": "/pressmeddelanden/2026/01/regeringen-tar-emot-betankandet-fran-utredningen-om-genomforande-av-plattformsdirektivet/"
+                "name": "Pressmeddelande: Regeringen tar emot betänkandet från Utredningen om genomförande av plattformsdirektivet (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/regeringen-tar-emot-betankandet-fran-utredningen-om-genomforande-av-plattformsdirektivet/"
             }
         ],
         "attachments": [
@@ -2651,8 +2643,8 @@
         "id": "SOU 2025:123",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Simona Mohamsson tar emot utredning om vinst i skolan",
-                "url": "/pressmeddelanden/2026/01/simona-mohamsson-tar-emot-utredning-om-vinst-i-skolan/"
+                "name": "Pressmeddelande: Simona Mohamsson tar emot utredning om vinst i skolan (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/simona-mohamsson-tar-emot-utredning-om-vinst-i-skolan/"
             }
         ],
         "attachments": [
@@ -2723,6 +2715,7 @@
             "1012"
         ],
         "chains": [
+            "59df0912e7c5f8aa",
             "97b36ad1e4f262f3"
         ]
     },

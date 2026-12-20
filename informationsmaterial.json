@@ -1,5 +1,42 @@
 [
     {
+        "published": "2026-02-09",
+        "updated": null,
+        "url": "/informationsmaterial/2026/02/en-svensk-strategi-for-biologisk-mangfald-och-ekosystemtjanster/",
+        "summary": "En ny strategi och handlingsplan för biologisk mångfald och ekosystemtjänster har till syfte att hejda och vända förlusten av biologisk mångfald i Sverige.",
+        "types": [
+            "1339"
+        ],
+        "title": "En svensk strategi för biologisk mångfald och ekosystemtjänster",
+        "senders": [
+            "1291"
+        ],
+        "id": "Diarienummer: KN2026/00242",
+        "shortcuts": [
+            {
+                "name": "Konventionen om biologisk mångfald (CBD)",
+                "url": "/artiklar/2019/10/konventionen-om-biologisk-mangfald-cbd/"
+            },
+            {
+                "name": "The Convention on Biological Diversity- extern webbplats,",
+                "url": "https://www.cbd.int/convention"
+            },
+            {
+                "name": "KN2026_00249 Etappmål om stadsgrönska.pdf",
+                "url": "/contentassets/21793b7e020a4a8ca5d0d928fa5589fe/kn2026_00249-1-kn202600249-etappmal-om-stadsgronska.pdf"
+            },
+            {
+                "name": "KN2026_00245-1 Etappmål om vilda pollinatörer.pdf",
+                "url": "/contentassets/21793b7e020a4a8ca5d0d928fa5589fe/kn2026_00245-1-etappmal-om-vilda-pollinatorer.pdf"
+            }
+        ],
+        "attachments": [],
+        "categories": [
+            "1252",
+            "1013"
+        ]
+    },
+    {
         "title": "Klimatredovisning",
         "url": "/informationsmaterial/2026/11/klimatredovisning/",
         "published": "2026-11-12",
@@ -143,7 +180,12 @@
         ],
         "summary": "Folke Bernadotteakademins nya strategi för freds- och säkerhetsfrämjande syftar till att göra styrningen av myndigheten mer sammanhållen och flexibel. Detta stärker Sveriges aktörskap inom freds- och säkerhetsfrämjande mot bakgrund av ett försämrat omvärldsläge med ett historiskt högt antal väpnade konflikter och demokratisk tillbakagång.",
         "id": null,
-        "shortcuts": [],
+        "shortcuts": [
+            {
+                "name": "Strategi för Folke Bernadotteakademins verksamhet inom freds- och säkerhetsfrämjande 2026–2031 (på engelska, government.se)- extern webbplats,",
+                "url": "https://www.government.se/information-material/2026/10/the-folke-bernadotte-academys-new-strategy-for-peace-and-security-engagement/"
+            }
+        ],
         "attachments": [
             {
                 "name": "Strategi för Folke Bernadotteakademins verksamhet inom freds- och säkerhetsfrämjande 2026–2031 (pdf 159 kB)",
@@ -152,8 +194,7 @@
         ],
         "categories": [
             "1219",
-            "1279",
-            "2800"
+            "1279"
         ]
     },
     {
@@ -294,7 +335,6 @@
             "1339"
         ],
         "senders": [
-            "2628",
             "1291"
         ],
         "summary": "Regeringen har fattat beslut om en nationell handlingsplan för att minska spridningen av PFAS. Evighetskemikalierna PFAS kan vara giftiga, lätt rörliga i miljön och de bryts inte ned naturligt. Det är därför viktigt att stoppa tillförseln av mer PFAS till miljön. Som en del av planen vill regeringen införa ett nationellt förbud mot PFAS-ämnen i vissa konsumentprodukter, så som kläder, skor och kosmetiska produkter. Förslaget om förbud kommer nu att remitteras. Dessutom växlar regeringen upp myndigheternas arbete genom ett antal regeringsuppdrag. Planen kommer att utvecklas efterhand och en översyn av handlingsplanen ska ske senast den 1 oktober 2029.",
@@ -393,6 +433,10 @@
             {
                 "name": "Nationell underrättelsestrategi (pdf 4 MB)",
                 "url": "/contentassets/acb5584c95dd4de48928978e36f081c4/nationell-underrattelsestrategi.pdf"
+            },
+            {
+                "name": "Sweden’s national intelligence strategy-Summary version (eng) (pdf 594 kB)",
+                "url": "/contentassets/acb5584c95dd4de48928978e36f081c4/swedens-national-intelligence-strategy-summary-version-eng.pdf"
             }
         ],
         "categories": [
@@ -613,9 +657,7 @@
                 "url": "/contentassets/86e56e6d9125400d84e7ceb01591073e/regeringskansliet-arsbok-2025.pdf"
             }
         ],
-        "categories": [
-            "2398"
-        ]
+        "categories": []
     },
     {
         "title": "Viktigare lagar och förordningar inför halvårsskiftet 2026",
@@ -781,8 +823,8 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ny molnpolicy ska bidra till ökad digital suveränitet i offentlig förvaltning",
-                "url": "/pressmeddelanden/2026/05/ny-molnpolicy-ska-bidra-till-okad-digital-suveranitet-i-offentlig-forvaltning/"
+                "name": "Pressmeddelande: Ny molnpolicy ska bidra till ökad digital suveränitet i offentlig förvaltning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/ny-molnpolicy-ska-bidra-till-okad-digital-suveranitet-i-offentlig-forvaltning/"
             }
         ],
         "attachments": [
@@ -795,10 +837,7 @@
             "2248",
             "1238",
             "2781",
-            "2790",
-            "2688",
             "2675",
-            "2807",
             "1012"
         ]
     },
@@ -959,15 +998,14 @@
             "1339"
         ],
         "senders": [
-            "2608",
             "2425"
         ],
         "summary": "Sveriges utkast till handlingsprogram i enlighet med  Europaparlamentets och rådets förordning (eu) 2023/1804 av den 13 september 2023 om utbyggnad av infrastruktur för \nalternativa drivmedel och om upphävande av direktiv 2014/94/EU (AFIR)",
         "id": "Diarienummer: LI2025/01513",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Sverige ligger fortsatt i framkant i utbyggnaden av laddinfrastruktur",
-                "url": "/pressmeddelanden/2026/04/sverige-ligger-fortsatt-i-framkant-i-utbyggnaden-av-laddinfrastruktur/"
+                "name": "Pressmeddelande: Sverige ligger fortsatt i framkant i utbyggnaden av laddinfrastruktur (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/sverige-ligger-fortsatt-i-framkant-i-utbyggnaden-av-laddinfrastruktur/"
             }
         ],
         "attachments": [
@@ -1226,8 +1264,8 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ny nationell strategi för marknadskontroll",
-                "url": "/pressmeddelanden/2026/01/ny-nationell-strategi-for-marknadskontroll/"
+                "name": "Pressmeddelande: Ny nationell strategi för marknadskontroll (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/ny-nationell-strategi-for-marknadskontroll/"
             }
         ],
         "attachments": [
@@ -1256,8 +1294,8 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ny nationell cancerstrategi ska rädda liv och höja livskvaliteten",
-                "url": "/pressmeddelanden/2026/01/ny-nationell-cancerstrategi-ska-radda-liv-och-hoja-livskvaliteten/"
+                "name": "Pressmeddelande: Ny nationell cancerstrategi ska rädda liv och höja livskvaliteten (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/ny-nationell-cancerstrategi-ska-radda-liv-och-hoja-livskvaliteten/"
             }
         ],
         "attachments": [
@@ -1267,9 +1305,7 @@
             }
         ],
         "categories": [
-            "1233",
-            "2693",
-            "2688"
+            "1233"
         ]
     },
     {
@@ -1300,8 +1336,7 @@
         "categories": [
             "2248",
             "2247",
-            "2593",
-            "2703"
+            "2593"
         ]
     },
     {

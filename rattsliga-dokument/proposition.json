@@ -51,8 +51,8 @@
         "id": "Prop. 2026/27:29",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen tar nästa steg för att stärka skyddet av civila vapentransporter",
-                "url": "/pressmeddelanden/2026/08/regeringen-tar-nasta-steg-for-att-starka-skyddet-av-civila-vapentransporter/"
+                "name": "Pressmeddelande: Regeringen tar nästa steg för att stärka skyddet av civila vapentransporter (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/08/regeringen-tar-nasta-steg-for-att-starka-skyddet-av-civila-vapentransporter/"
             }
         ],
         "attachments": [
@@ -114,8 +114,8 @@
         "id": "Prop. 2026/27:21",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nya EU-regler ska underlätta hållbarhetsrapporteringen för företag",
-                "url": "/pressmeddelanden/2026/11/nya-eu-regler-ska-underlatta-hallbarhetsrapporteringen-for-foretag/"
+                "name": "Pressmeddelande: Nya EU-regler ska underlätta hållbarhetsrapporteringen för företag (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/11/nya-eu-regler-ska-underlatta-hallbarhetsrapporteringen-for-foretag/"
             }
         ],
         "attachments": [
@@ -126,7 +126,6 @@
         ],
         "categories": [
             "1257",
-            "2704",
             "1012"
         ],
         "chains": [
@@ -255,14 +254,14 @@
         "id": "Prop. 2026/27:17",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Revisorsinspektionen föreslås byta namn efter organisationsförändringar",
-                "url": "/pressmeddelanden/2026/08/revisorsinspektionen-foreslas-byta-namn-efter-organisationsforandringar/"
+                "name": "Pressmeddelande: Revisorsinspektionen föreslås byta namn efter organisationsförändringar (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/08/revisorsinspektionen-foreslas-byta-namn-efter-organisationsforandringar/"
             }
         ],
         "attachments": [
             {
-                "name": "En myndighet för redovisning och revision, prop 2026/27:17 (pdf 1 MB)",
-                "url": "/contentassets/c1821a2b9c9c4d6bb46fdea612c80dfe/en-myndighet-for-redovisning-och-revision-prop-20262717.pdf"
+                "name": "En myndighet för redovisning och revision, prop. 2026/27:17_ (pdf 1 MB)",
+                "url": "/contentassets/c1821a2b9c9c4d6bb46fdea612c80dfe/en-myndighet-for-redovisning-och-revision-prop.-20262717_.pdf"
             }
         ],
         "categories": [
@@ -288,15 +287,15 @@
             "1296"
         ],
         "summary": "Propositionen innehåller förslag till ändringar som avser statens utgifter för budgetåret 2026.",
-        "id": null,
+        "id": "Prop. 2026/27:2",
         "shortcuts": [
             {
-                "name": "Artikel: Budgetpropositionen för 2027 på fem minuterWebb-TV",
-                "url": "/artiklar/2026/11/budgetpropositionen-for-2027-pa-fem-minuter/"
+                "name": "Artikel: Budgetpropositionen för 2027 på fem minuter (arkiverad)Webb-TV",
+                "url": "https://arkiv.regeringen.se/artiklar/2026/11/budgetpropositionen-for-2027-pa-fem-minuter/"
             },
             {
-                "name": "Pressmeddelande: Övergångsregeringen har överlämnat budgetpropositionen för 2027Webb-TV",
-                "url": "/pressmeddelanden/2026/11/overgangsregeringen-har-overlamnat-budgetpropositionen-for-2027/"
+                "name": "Pressmeddelande: Övergångsregeringen har överlämnat budgetpropositionen för 2027 (arkiverad)Webb-TV",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/11/overgangsregeringen-har-overlamnat-budgetpropositionen-for-2027/"
             },
             {
                 "name": "Prop. 2026/27:1 Budgetpropositionen för 2027",
@@ -330,16 +329,20 @@
             "1285",
             "1296"
         ],
-        "summary": "Den 12 november lämnar regeringen budgetpropositionen för 2027 till riksdagen. Budgetpropositionen innehåller regeringens förslag till statens budget för 2027 samt de övriga förslag och bedömningar som följer av riksdagsordningen och budgetlagen (2011:203).",
+        "summary": "Den 12 november 2026 lämnade regeringen budgetpropositionen för 2027 till riksdagen. Budgetpropositionen innehåller regeringens förslag till statens budget för 2027 samt de övriga förslag och bedömningar som följer av riksdagsordningen och budgetlagen (2011:203).",
         "id": "Prop. 2026/27:1",
         "shortcuts": [
             {
-                "name": "Artikel: Budgetpropositionen för 2027 på fem minuterWebb-TV",
-                "url": "/artiklar/2026/11/budgetpropositionen-for-2027-pa-fem-minuter/"
+                "name": "Riksdagens rambeslut om statens budget 2027 (riksdagens webbplats)- extern webbplats,",
+                "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/statens-budget-2027-rambeslutet_he01fiu1/"
             },
             {
-                "name": "Pressmeddelande: Övergångsregeringen har överlämnat budgetpropositionen för 2027Webb-TV",
-                "url": "/pressmeddelanden/2026/11/overgangsregeringen-har-overlamnat-budgetpropositionen-for-2027/"
+                "name": "Artikel: Budgetpropositionen för 2027 på fem minuter (arkiverad)Webb-TV",
+                "url": "https://arkiv.regeringen.se/artiklar/2026/11/budgetpropositionen-for-2027-pa-fem-minuter/"
+            },
+            {
+                "name": "Pressmeddelande: Övergångsregeringen har överlämnat budgetpropositionen för 2027 (arkiverad)Webb-TV",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/11/overgangsregeringen-har-overlamnat-budgetpropositionen-for-2027/"
             },
             {
                 "name": "Prop. 2026/27:2 Höständringbudget för 2026",
@@ -358,7 +361,7 @@
                 "url": "/informationsmaterial/2026/11/ekonomisk-jamstalldhet/"
             },
             {
-                "name": "Rapport: Teknisk bilaga till Ekonomisk jämställdhet",
+                "name": "Rapport: Teknisk bilaga till Ekonomisk jämställdhet november 2026",
                 "url": "/rapporter/2026/11/teknisk-bilaga-till-ekonomisk-jamstalldhet-november-2026/"
             },
             {
@@ -372,8 +375,8 @@
         ],
         "attachments": [
             {
-                "name": "Budgetpropositionen för 2027, prop. 2026/27:1, hela dokumentet (pdf 24 MB)",
-                "url": "/contentassets/8fc046c8c0af47b487c3263425c3780a/budgetpropositionen-for-2027-prop.-2026271-hela-dokumentet.pdf"
+                "name": "Budgetpropositionen för 2027, prop. 2026/27:1_hela dokumentet_med rättelser (pdf 26 MB)",
+                "url": "/contentassets/8fc046c8c0af47b487c3263425c3780a/budgetpropositionen-for-2027-prop.-2026271_hela-dokumentet_med-rattelser.pdf"
             },
             {
                 "name": "Förslag till statens budget för 2027, finansplan, kapitel 1-12, bilagor 1-5 (pdf 3 MB)",
@@ -392,12 +395,20 @@
                 "url": "/contentassets/8fc046c8c0af47b487c3263425c3780a/utgiftsomrade-3-skatt-tull-och-exekution.pdf"
             },
             {
+                "name": "Rättelse: Utgiftsområde 3, sida 19 (pdf 334 kB)",
+                "url": "/contentassets/8fc046c8c0af47b487c3263425c3780a/rattelse-utgiftsomrade-3-sida-19.pdf"
+            },
+            {
                 "name": "Utgiftsområde 4 Rättsväsendet (pdf 725 kB)",
                 "url": "/contentassets/8fc046c8c0af47b487c3263425c3780a/utgiftsomrade-4-rattsvasendet.pdf"
             },
             {
                 "name": "Utgiftsområde 5 Internationell samverkan (pdf 472 kB)",
                 "url": "/contentassets/8fc046c8c0af47b487c3263425c3780a/utgiftsomrade-5-internationell-samverkan.pdf"
+            },
+            {
+                "name": "Rättelse: Utgiftsområde 5, sidorna 22, 26 och 31 (pdf 218 kB)",
+                "url": "/contentassets/8fc046c8c0af47b487c3263425c3780a/rattelse-utgiftsomrade-5-sidorna-22-26-och-31.pdf"
             },
             {
                 "name": "Utgiftsområde 6 Försvar och samhällets krisberedskap (pdf 1 MB)",
@@ -464,8 +475,16 @@
                 "url": "/contentassets/8fc046c8c0af47b487c3263425c3780a/utgiftsomrade-20-klimat-miljo-och-natur.pdf"
             },
             {
+                "name": "Rättelse: Utgiftsområde 20, sida 5 (pdf 237 kB)",
+                "url": "/contentassets/8fc046c8c0af47b487c3263425c3780a/rattelse-utgiftsomrade-20-sida-5.pdf"
+            },
+            {
                 "name": "Utgiftsområde 21 Energi (pdf 1 MB)",
                 "url": "/contentassets/8fc046c8c0af47b487c3263425c3780a/utgiftsomrade-21-energi.pdf"
+            },
+            {
+                "name": "Rättelse: Utgiftsområde 21, sidorna 6-7 (pdf 324 kB)",
+                "url": "/contentassets/8fc046c8c0af47b487c3263425c3780a/rattelse-utgiftsomrade-21-sidorna-6-7.pdf"
             },
             {
                 "name": "Utgiftsområde 22 Kommunikationer (pdf 2 MB)",
@@ -589,7 +608,7 @@
     },
     {
         "title": "En ny produktansvarslag",
-        "url": "/rattsliga-dokument/proposition/2026/10/prop.-262712",
+        "url": "/rattsliga-dokument/proposition/2026/10/prop.-20262712",
         "published": "2026-10-15",
         "updated": null,
         "types": [
@@ -601,21 +620,17 @@
             "1296"
         ],
         "summary": "Regeringen lämnar förslag som stärker skyddet för personer som drabbas av skador till följd av säkerhetsbrister i produkter och anpassar regelverket till den tekniska utvecklingen.",
-        "id": "Prop. 26/27:12",
+        "id": "Prop. 2026/27:12",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Stärkt skydd för den som drabbas av skador från bristfälliga produkter",
-                "url": "/pressmeddelanden/2026/10/starkt-skydd-for-den-som-drabbas-av-skador-fran-bristfalliga-produkter/"
+                "name": "Pressmeddelande: Stärkt skydd för den som drabbas av skador från bristfälliga produkter (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/10/starkt-skydd-for-den-som-drabbas-av-skador-fran-bristfalliga-produkter/"
             }
         ],
         "attachments": [
             {
-                "name": "En ny produktansvarslag, Prop. 26/27:12 (pdf 1 MB)",
-                "url": "/contentassets/971ec0eabafd48fd8d841f9d3a0a6eb9/2627001200-tillg-anpp.pdf"
-            },
-            {
-                "name": "Bil 1 EU direktiv (EU) 2024/2853 (pdf 1006 kB)",
-                "url": "/contentassets/971ec0eabafd48fd8d841f9d3a0a6eb9/bil-1-eu-direktiv-eu-20242853.pdf"
+                "name": "En ny produktansvarslag, Prop. 2026/27:12 (pdf 1 MB)",
+                "url": "/contentassets/971ec0eabafd48fd8d841f9d3a0a6eb9/2627001200webb.pdf"
             }
         ],
         "categories": [
@@ -643,8 +658,8 @@
         "id": "Prop. 2026/27:6",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Sveriges bidrag till Natos avskräckning och försvar under 2027",
-                "url": "/pressmeddelanden/2026/10/sveriges-bidrag-till-natos-avskrackning-och-forsvar-under-2027/"
+                "name": "Pressmeddelande: Sveriges bidrag till Natos avskräckning och försvar under 2027 (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/10/sveriges-bidrag-till-natos-avskrackning-och-forsvar-under-2027/"
             }
         ],
         "attachments": [
@@ -656,7 +671,6 @@
         "categories": [
             "2247",
             "1279",
-            "2719",
             "2593"
         ],
         "chains": [
@@ -681,8 +695,8 @@
         "shortcuts": [],
         "attachments": [
             {
-                "name": "Nya förenklingsregler och andra kompletteringar i lagen om tilläggsskatt, Prop. 2026/27:4 (pdf 5 MB)",
-                "url": "/contentassets/20fd86d2df2448a7926c6391a44de1da/nya-forenklingsregler-och-andra-kompletteringar-i-lagen-om-tillaggsskatt-prop-2026274/"
+                "name": "Nya förenklingsregler och andra kompletteringar i lagen om tilläggsskatt, prop. 2026/27:4 (pdf 5 MB)",
+                "url": "/contentassets/20fd86d2df2448a7926c6391a44de1da/nya-forenklingsregler-och-andra-kompletteringar-i-lagen-om-tillaggsskatt-prop.-2026274.pdf"
             }
         ],
         "categories": [
@@ -801,8 +815,8 @@
         "id": "Prop. 2025/26:313",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nya åtgärder mot människohandel",
-                "url": "/pressmeddelanden/2026/09/nya-atgarder-mot-manniskohandel/"
+                "name": "Pressmeddelande: Nya åtgärder mot människohandel (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/09/nya-atgarder-mot-manniskohandel/"
             }
         ],
         "attachments": [
@@ -817,6 +831,7 @@
             "1012"
         ],
         "chains": [
+            "59df0912e7c5f8aa",
             "97b36ad1e4f262f3"
         ]
     },
@@ -867,8 +882,8 @@
         "id": "Prop. 2025/26:310",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ny lag om hälsodataregister ska ge bättre förutsättningar för uppföljning och utveckling av vården",
-                "url": "/pressmeddelanden/2026/09/ny-lag-om-halsodataregister-ska-ge-battre-forutsattningar-for-uppfoljning-och-utveckling-av-varden/"
+                "name": "Pressmeddelande: Ny lag om hälsodataregister ska ge bättre förutsättningar för uppföljning och utveckling av vården (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/09/ny-lag-om-halsodataregister-ska-ge-battre-forutsattningar-for-uppfoljning-och-utveckling-av-varden/"
             }
         ],
         "attachments": [
@@ -901,8 +916,8 @@
         "id": "Prop. 2025/26:312",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Några förtydliganden och justeringar i de nya reglerna om bygglov",
-                "url": "/pressmeddelanden/2026/06/nagra-fortydliganden-och-justeringar-i-de-nya-reglerna-om-bygglov/"
+                "name": "Pressmeddelande: Några förtydliganden och justeringar i de nya reglerna om bygglov (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/nagra-fortydliganden-och-justeringar-i-de-nya-reglerna-om-bygglov/"
             }
         ],
         "attachments": [
@@ -962,8 +977,8 @@
         "id": "Prop. 2025/26:306",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Förslag om tydligare skatteregler för utomlands bosatta till riksdagen",
-                "url": "/pressmeddelanden/2026/09/forslag-om-tydligare-skatteregler-for-utomlands-bosatta-till-riksdagen/"
+                "name": "Pressmeddelande: Förslag om tydligare skatteregler för utomlands bosatta till riksdagen (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/09/forslag-om-tydligare-skatteregler-for-utomlands-bosatta-till-riksdagen/"
             }
         ],
         "attachments": [
@@ -1025,8 +1040,8 @@
         "id": "Prop. 2025/26:304",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Stärkt trygghet i och kring bostadsrätter",
-                "url": "/pressmeddelanden/2026/07/starkt-trygghet-i-och-kring-bostadsratter/"
+                "name": "Pressmeddelande: Stärkt trygghet i och kring bostadsrätter (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/07/starkt-trygghet-i-och-kring-bostadsratter/"
             }
         ],
         "attachments": [
@@ -1060,8 +1075,8 @@
         "id": "Prop. 2025/26:303",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ny lag stärker samhällsviktiga tjänsters motståndskraft",
-                "url": "/pressmeddelanden/2026/07/ny-lag-starker-samhallsviktiga-tjansters-motstandskraft/"
+                "name": "Pressmeddelande: Ny lag stärker samhällsviktiga tjänsters motståndskraft (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/07/ny-lag-starker-samhallsviktiga-tjansters-motstandskraft/"
             }
         ],
         "attachments": [
@@ -1073,10 +1088,7 @@
         "categories": [
             "2248",
             "1241",
-            "2781",
-            "2688",
-            "2695",
-            "2703"
+            "2781"
         ],
         "chains": [
             "c4aae0ec00068871"
@@ -1099,8 +1111,8 @@
         "id": "Prop. 2025/26:302",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nya regler för att trygga personalbehoven i det civila försvaret",
-                "url": "/pressmeddelanden/2026/07/nya-regler-for-att-trygga-personalbehoven-i-det-civila-forsvaret/"
+                "name": "Pressmeddelande: Nya regler för att trygga personalbehoven i det civila försvaret (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/07/nya-regler-for-att-trygga-personalbehoven-i-det-civila-forsvaret/"
             }
         ],
         "attachments": [
@@ -1110,8 +1122,7 @@
             }
         ],
         "categories": [
-            "2248",
-            "2703"
+            "2248"
         ],
         "chains": [
             "b96db7218356402a"
@@ -1145,6 +1156,7 @@
             "1012"
         ],
         "chains": [
+            "2f41313c890d5c26",
             "8f48b122d7a2389c"
         ]
     },
@@ -1165,8 +1177,8 @@
         "id": "Prop. 2025/26:297",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår ett nytt straffrättsligt påföljdssystemWebb-TV",
-                "url": "/pressmeddelanden/2026/07/regeringen-foreslar-ett-nytt-straffrattsligt-pafoljdssystem/"
+                "name": "Pressmeddelande: Regeringen föreslår ett nytt straffrättsligt påföljdssystem (arkiverad)Webb-TV",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/07/regeringen-foreslar-ett-nytt-straffrattsligt-pafoljdssystem/"
             }
         ],
         "attachments": [
@@ -1176,9 +1188,7 @@
             }
         ],
         "categories": [
-            "1263",
-            "2690",
-            "2688"
+            "1263"
         ],
         "chains": [
             "950c7d8db2838228"
@@ -1201,8 +1211,8 @@
         "id": "Prop. 2025/26:293",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår skärpta regler för unga lagöverträdare och att straffbarhetsåldern sänks till 14 år",
-                "url": "/pressmeddelanden/2026/07/regeringen-foreslar-skarpta-regler-for-unga-lagovertradare-och-att-straffbarhetsaldern-sanks-till-14-ar/"
+                "name": "Pressmeddelande: Regeringen föreslår skärpta regler för unga lagöverträdare och att straffbarhetsåldern sänks till 14 år (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/07/regeringen-foreslar-skarpta-regler-for-unga-lagovertradare-och-att-straffbarhetsaldern-sanks-till-14-ar/"
             }
         ],
         "attachments": [
@@ -1213,8 +1223,6 @@
         ],
         "categories": [
             "1263",
-            "2690",
-            "2688",
             "2710"
         ],
         "chains": [
@@ -1239,8 +1247,8 @@
         "id": "Prop.  2025/26:294",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Tydligare och tryggare lagstiftning till skydd för barn och unga",
-                "url": "/pressmeddelanden/2026/07/tydligare-och-tryggare-lagstiftning-till-skydd-for-barn-och-unga/"
+                "name": "Pressmeddelande: Tydligare och tryggare lagstiftning till skydd för barn och unga (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/07/tydligare-och-tryggare-lagstiftning-till-skydd-for-barn-och-unga/"
             }
         ],
         "attachments": [
@@ -1302,8 +1310,8 @@
         "id": "Prop. 2025/26:295",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ny lag ska göra det lättare att skydda barn och unga",
-                "url": "/pressmeddelanden/2026/06/ny-lag-ska-gora-det-lattare-att-skydda-barn-och-unga/"
+                "name": "Pressmeddelande: Ny lag ska göra det lättare att skydda barn och unga (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/ny-lag-ska-gora-det-lattare-att-skydda-barn-och-unga/"
             }
         ],
         "attachments": [
@@ -1336,8 +1344,8 @@
         "id": "Prop. 2025/26:301",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen går vidare med nya regler för anhöriginvandring",
-                "url": "/pressmeddelanden/2026/06/regeringen-gar-vidare-med-nya-regler-for-anhoriginvandring/"
+                "name": "Pressmeddelande: Regeringen går vidare med nya regler för anhöriginvandring (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/regeringen-gar-vidare-med-nya-regler-for-anhoriginvandring/"
             }
         ],
         "attachments": [
@@ -1347,9 +1355,7 @@
             }
         ],
         "categories": [
-            "1249",
-            "2661",
-            "2688"
+            "1249"
         ],
         "chains": [
             "0f9750b1afaf9c52"
@@ -1402,8 +1408,8 @@
         "id": "Prop. 2025/26:286",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nya åtgärder för oberoende domstolar",
-                "url": "/pressmeddelanden/2026/07/nya-atgarder-for-oberoende-domstolar/"
+                "name": "Pressmeddelande: Nya åtgärder för oberoende domstolar (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/07/nya-atgarder-for-oberoende-domstolar/"
             }
         ],
         "attachments": [
@@ -1436,8 +1442,8 @@
         "id": "Prop. 2025/26:300",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen överlämnar proposition om nya regler i tandvården",
-                "url": "/pressmeddelanden/2026/06/regeringen-overlamnar-proposition-om-nya-regler-i-tandvarden/"
+                "name": "Pressmeddelande: Regeringen överlämnar proposition om nya regler i tandvården (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/regeringen-overlamnar-proposition-om-nya-regler-i-tandvarden/"
             }
         ],
         "attachments": [
@@ -1467,8 +1473,8 @@
         "id": "Prop. 2025/26:287",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen beslutar om en ny filmpolitikWebb-TV",
-                "url": "/pressmeddelanden/2026/06/regeringen-beslutar-om-en-ny-filmpolitik/"
+                "name": "Pressmeddelande: Regeringen beslutar om en ny filmpolitik (arkiverad)Webb-TV",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/regeringen-beslutar-om-en-ny-filmpolitik/"
             },
             {
                 "name": "Kommittédirektiv: En finansieringsstruktur för att stärka filmbranschen, Dir. 2026:54",
@@ -1505,8 +1511,8 @@
         "id": "Prop. 2025/26:290",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår lagändringar för den nya underrättelsemyndigheten",
-                "url": "/pressmeddelanden/2026/06/regeringen-foreslar-lagandringar-for-den-nya-underrattelsemyndigheten/"
+                "name": "Pressmeddelande: Regeringen föreslår lagändringar för den nya underrättelsemyndigheten (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/regeringen-foreslar-lagandringar-for-den-nya-underrattelsemyndigheten/"
             }
         ],
         "attachments": [
@@ -1539,8 +1545,8 @@
         "id": "Prop. 2025/26:285",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår att handläggning av en arresteringsorder anpassas till EU-praxis",
-                "url": "/pressmeddelanden/2026/06/regeringen-foreslar-att-handlaggning-av-en-arresteringsorder-anpassas-till-eu-praxis/"
+                "name": "Pressmeddelande: Regeringen föreslår att handläggning av en arresteringsorder anpassas till EU-praxis (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/regeringen-foreslar-att-handlaggning-av-en-arresteringsorder-anpassas-till-eu-praxis/"
             }
         ],
         "attachments": [
@@ -1575,8 +1581,8 @@
         "id": "Prop. 2025/26:279",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Stärkt personalförsörjning för ökad militär uthållighet",
-                "url": "/pressmeddelanden/2026/06/starkt-personalforsorjning-for-okad-militar-uthallighet/"
+                "name": "Pressmeddelande: Stärkt personalförsörjning för ökad militär uthållighet (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/starkt-personalforsorjning-for-okad-militar-uthallighet/"
             }
         ],
         "attachments": [
@@ -1587,8 +1593,7 @@
         ],
         "categories": [
             "2247",
-            "2675",
-            "2703"
+            "2675"
         ],
         "chains": [
             "2cc8847b9e4a2cf5"
@@ -1611,8 +1616,8 @@
         "id": "Prop. 2025/26:282",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Skärpta regler mot fusk och svartarbete",
-                "url": "/pressmeddelanden/2026/06/skarpta-regler-mot-fusk-och-svartarbete/"
+                "name": "Pressmeddelande: Skärpta regler mot fusk och svartarbete (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/skarpta-regler-mot-fusk-och-svartarbete/"
             }
         ],
         "attachments": [
@@ -1622,8 +1627,7 @@
             }
         ],
         "categories": [
-            "1267",
-            "2690"
+            "1267"
         ],
         "chains": [
             "ffe22e499588bd3f"
@@ -1676,8 +1680,8 @@
         "id": "Prop. 2025/26:276",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nya möjligheter att bekämpa onlinerekryteringen av barn och unga till grov brottslighet",
-                "url": "/pressmeddelanden/2026/05/nya-mojligheter-att-bekampa-onlinerekryteringen-av-barn-och-unga-till-grov-brottslighet/"
+                "name": "Pressmeddelande: Nya möjligheter att bekämpa onlinerekryteringen av barn och unga till grov brottslighet (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/nya-mojligheter-att-bekampa-onlinerekryteringen-av-barn-och-unga-till-grov-brottslighet/"
             }
         ],
         "attachments": [
@@ -1688,8 +1692,6 @@
         ],
         "categories": [
             "1263",
-            "2690",
-            "2688",
             "2710"
         ],
         "chains": [
@@ -1713,8 +1715,8 @@
         "id": "Prop. 2025/26:277",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen går vidare med förslag för att renodla Utbetalningsmyndighetens verksamhet",
-                "url": "/pressmeddelanden/2026/05/regeringen-gar-vidare-med-forslag-for-att-renodla-utbetalningsmyndighetens-verksamhet/"
+                "name": "Pressmeddelande: Regeringen går vidare med förslag för att renodla Utbetalningsmyndighetens verksamhet (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/regeringen-gar-vidare-med-forslag-for-att-renodla-utbetalningsmyndighetens-verksamhet/"
             }
         ],
         "attachments": [
@@ -1748,24 +1750,24 @@
         "id": "Prop. 2025/26:275",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Åtgärder för att stötta hushåll och företag i en prövande tidWebb-TV",
-                "url": "/pressmeddelanden/2026/05/atgarder-for-att-stotta-hushall-och-foretag-i-en-provande-tid/"
+                "name": "Pressmeddelande: Åtgärder för att stötta hushåll och företag i en prövande tid (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/atgarder-for-att-stotta-hushall-och-foretag-i-en-provande-tid/"
             },
             {
-                "name": "Pressmeddelande: Regeringen halverar priset på månadskort i kollektivtrafikenWebb-TV",
-                "url": "/pressmeddelanden/2026/05/regeringen-halverar-priset-pa-manadskort-i-kollektivtrafiken/"
+                "name": "Pressmeddelande: Regeringen halverar priset på månadskort i kollektivtrafiken (arkiverad)Webb-TV",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/regeringen-halverar-priset-pa-manadskort-i-kollektivtrafiken/"
             },
             {
-                "name": "Pressmeddelande: Regeringen föreslår stöd till primärproduktionen i extraändringsbudgeten",
-                "url": "/pressmeddelanden/2026/05/regeringen-foreslar-stod-till-primarproduktionen-i-extraandringsbudgeten/"
+                "name": "Pressmeddelande: Regeringen föreslår stöd till primärproduktionen i extraändringsbudgeten (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/regeringen-foreslar-stod-till-primarproduktionen-i-extraandringsbudgeten/"
             },
             {
-                "name": "Pressmeddelande: Regeringen föreslår viktiga insatser för luftfarten i extra ändringsbudgetWebb-TV",
-                "url": "/pressmeddelanden/2026/05/regeringen-foreslar-viktiga-insatser-for-luftfarten-i-extra-andringsbudget/"
+                "name": "Pressmeddelande: Regeringen föreslår viktiga insatser för luftfarten i extra ändringsbudget (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/regeringen-foreslar-viktiga-insatser-for-luftfarten-i-extra-andringsbudget/"
             },
             {
-                "name": "Pressmeddelande: Ytterligare skattesänkningar på drivmedelWebb-TV",
-                "url": "/pressmeddelanden/2026/05/ytterligare-skattesankningar-pa-drivmedel/"
+                "name": "Pressmeddelande: Ytterligare skattesänkningar på drivmedel (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/ytterligare-skattesankningar-pa-drivmedel/"
             }
         ],
         "attachments": [
@@ -1841,12 +1843,12 @@
         "id": "Prop. 2025/26:271",
         "shortcuts": [
             {
-                "name": "Debattartikel: \"Snart kan en abort utföras hemma\"",
-                "url": "/debattartiklar/2026/04/snart-kan-en-abort-utforas-hemma/"
+                "name": "Debattartikel: \"Snart kan en abort utföras hemma\" (arkiverad)",
+                "url": "https://arkiv.regeringen.se/debattartiklar/2026/04/snart-kan-en-abort-utforas-hemma/"
             },
             {
-                "name": "Pressmeddelande: Regeringen föreslår en förändrad abortlag för att möjliggöra medicinsk abort i hemmet",
-                "url": "/pressmeddelanden/2026/04/regeringen-foreslar-en-forandrad-abortlag-for-att-mojliggora-medicinsk-abort-i-hemmet/"
+                "name": "Pressmeddelande: Regeringen föreslår en förändrad abortlag för att möjliggöra medicinsk abort i hemmet (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-foreslar-en-forandrad-abortlag-for-att-mojliggora-medicinsk-abort-i-hemmet/"
             }
         ],
         "attachments": [
@@ -1879,8 +1881,8 @@
         "id": "Prop. 2025/26:267",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Proposition om stärkt skydd mot utländska medborgare som utgör kvalificerade säkerhetshot",
-                "url": "/pressmeddelanden/2026/05/proposition-om-starkt-skydd-mot-utlandska-medborgare-som-utgor-kvalificerade-sakerhetshot/"
+                "name": "Pressmeddelande: Proposition om stärkt skydd mot utländska medborgare som utgör kvalificerade säkerhetshot (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/proposition-om-starkt-skydd-mot-utlandska-medborgare-som-utgor-kvalificerade-sakerhetshot/"
             }
         ],
         "attachments": [
@@ -1891,8 +1893,6 @@
         ],
         "categories": [
             "1263",
-            "2690",
-            "2688",
             "2675"
         ],
         "chains": [
@@ -1979,9 +1979,7 @@
             }
         ],
         "categories": [
-            "1263",
-            "2690",
-            "2688"
+            "1263"
         ],
         "chains": [
             "c4475af35826faab"
@@ -2004,8 +2002,8 @@
         "id": "Prop. 2025/26:250",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen inför en statlig e-legitimation",
-                "url": "/pressmeddelanden/2026/05/regeringen-infor-en-statlig-e-legitimation/"
+                "name": "Pressmeddelande: Regeringen inför en statlig e-legitimation (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/regeringen-infor-en-statlig-e-legitimation/"
             }
         ],
         "attachments": [
@@ -2038,8 +2036,8 @@
         "id": "Prop. 2025/26:261",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nytt lagförslag ska minska risken för identitetsmissbruk",
-                "url": "/pressmeddelanden/2026/05/nytt-lagforslag-ska-minska-risken-for-identitetsmissbruk/"
+                "name": "Pressmeddelande: Nytt lagförslag ska minska risken för identitetsmissbruk (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/nytt-lagforslag-ska-minska-risken-for-identitetsmissbruk/"
             }
         ],
         "attachments": [
@@ -2049,9 +2047,7 @@
             }
         ],
         "categories": [
-            "1267",
-            "2690",
-            "2688"
+            "1267"
         ],
         "chains": [
             "fd37ec9ae824375c"
@@ -2120,7 +2116,7 @@
         ]
     },
     {
-        "title": "Utmönstring av permanent uppehållstillstånd och anpassning av svensk rätt till EU:s migrations-och asylpakt",
+        "title": "Utmönstring av permanent uppehållstillstånd och anpassning av svensk rätt till EU:s migrations- och asylpakt",
         "url": "/rattsliga-dokument/proposition/2026/05/prop.-202526262",
         "published": "2026-05-06",
         "updated": null,
@@ -2168,10 +2164,6 @@
             {
                 "name": "Sverige i Nato",
                 "url": "/regeringens-politik/sverige-i-nato/"
-            },
-            {
-                "name": "Totalförsvar",
-                "url": "/regeringens-politik/totalforsvar/"
             }
         ],
         "attachments": [
@@ -2182,8 +2174,7 @@
         ],
         "categories": [
             "2247",
-            "2593",
-            "2703"
+            "2593"
         ],
         "chains": [
             "8020a4fd3805fb70"
@@ -2206,8 +2197,8 @@
         "id": "Prop. 2025/26:255",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: SCB ska samla in statistik om hushållens skulder",
-                "url": "/pressmeddelanden/2026/05/scb-ska-samla-in-statistik-om-hushallens-skulder/"
+                "name": "Pressmeddelande: SCB ska samla in statistik om hushållens skulder (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/scb-ska-samla-in-statistik-om-hushallens-skulder/"
             }
         ],
         "attachments": [
@@ -2241,8 +2232,8 @@
         "id": "Prop. 2025/26:251",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen stärker vården och stödet för personer med skadligt bruk eller beroende och psykiatriska tillstånd",
-                "url": "/pressmeddelanden/2026/05/regeringen-starker-varden-och-stodet-for-personer-med-skadligt-bruk-eller-beroende-och-psykiatriska-tillstand/"
+                "name": "Pressmeddelande: Regeringen stärker vården och stödet för personer med skadligt bruk eller beroende och psykiatriska tillstånd (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/regeringen-starker-varden-och-stodet-for-personer-med-skadligt-bruk-eller-beroende-och-psykiatriska-tillstand/"
             }
         ],
         "attachments": [
@@ -2275,8 +2266,8 @@
         "id": "Prop. 2025/26:264",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen går nu vidare med ett nytt vandelskrav",
-                "url": "/pressmeddelanden/2026/05/regeringen-gar-nu-vidare-med-ett-nytt-vandelskrav/"
+                "name": "Pressmeddelande: Regeringen går nu vidare med ett nytt vandelskrav (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/regeringen-gar-nu-vidare-med-ett-nytt-vandelskrav/"
             }
         ],
         "attachments": [
@@ -2342,8 +2333,8 @@
         "id": "Prop. 2025/26:265",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen har beslutat om propositionen Skärpta regler om uppsikt och förvar",
-                "url": "/pressmeddelanden/2026/04/regeringen-har-beslutat-om-propositionen-skarpta-regler-om-uppsikt-och-forvar/"
+                "name": "Pressmeddelande: Regeringen har beslutat om propositionen Skärpta regler om uppsikt och förvar (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-har-beslutat-om-propositionen-skarpta-regler-om-uppsikt-och-forvar/"
             }
         ],
         "attachments": [
@@ -2440,8 +2431,8 @@
         "id": "Prop. 2025/26:260",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen går vidare med ny etikprövningslag",
-                "url": "/pressmeddelanden/2026/04/regeringen-gar-vidare-med-ny-etikprovningslag/"
+                "name": "Pressmeddelande: Regeringen går vidare med ny etikprövningslag (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-gar-vidare-med-ny-etikprovningslag/"
             }
         ],
         "attachments": [
@@ -2474,8 +2465,8 @@
         "id": "Prop. 2025/26:258",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår stärkt öppenhet kring politiska beslut och partifinansiering",
-                "url": "/pressmeddelanden/2026/05/regeringen-foreslar-starkt-oppenhet-kring-politiska-beslut-och-partifinansiering/"
+                "name": "Pressmeddelande: Regeringen föreslår stärkt öppenhet kring politiska beslut och partifinansiering (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/regeringen-foreslar-starkt-oppenhet-kring-politiska-beslut-och-partifinansiering/"
             }
         ],
         "attachments": [
@@ -2508,8 +2499,8 @@
         "id": "Prop. 2025/26:247",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen har lämnat proposition om ny ordning för receptfria läkemedel",
-                "url": "/pressmeddelanden/2026/04/regeringen-har-lamnat-proposition-om-ny-ordning-for-receptfria-lakemedel/"
+                "name": "Pressmeddelande: Regeringen har lämnat proposition om ny ordning för receptfria läkemedel (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-har-lamnat-proposition-om-ny-ordning-for-receptfria-lakemedel/"
             }
         ],
         "attachments": [
@@ -2539,11 +2530,11 @@
             "1296"
         ],
         "summary": "I propositionen föreslås åtgärder som syftar till att stärka möjligheterna att upptäcka och ingripa vid manipulation eller allvarligt missbruk av ett vägfordons färdskrivare.",
-        "id": "prop. 2025/26:256",
+        "id": "Prop. 2025/26:256",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår hårdare tag mot fusk med färdskrivare",
-                "url": "/pressmeddelanden/2026/04/regeringen-foreslar-hardare-tag-mot-fusk-med-fardskrivare/"
+                "name": "Pressmeddelande: Regeringen föreslår hårdare tag mot fusk med färdskrivare (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-foreslar-hardare-tag-mot-fusk-med-fardskrivare/"
             }
         ],
         "attachments": [
@@ -2576,8 +2567,8 @@
         "id": "Prop. 2025/26:253",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nya lagförslag kring tillsyn av banker",
-                "url": "/pressmeddelanden/2026/04/nya-lagforslag-kring-tillsyn-av-banker/"
+                "name": "Pressmeddelande: Nya lagförslag kring tillsyn av banker (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/nya-lagforslag-kring-tillsyn-av-banker/"
             }
         ],
         "attachments": [
@@ -2671,8 +2662,8 @@
         "id": "Prop. 2025/26:244",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Bättre datakvalitet och förenklad datadelning i offentlig förvaltning",
-                "url": "/pressmeddelanden/2026/04/battre-datakvalitet-och-forenklad-datadelning-i-offentlig-forvaltning/"
+                "name": "Pressmeddelande: Bättre datakvalitet och förenklad datadelning i offentlig förvaltning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/battre-datakvalitet-och-forenklad-datadelning-i-offentlig-forvaltning/"
             }
         ],
         "attachments": [
@@ -2682,9 +2673,7 @@
             }
         ],
         "categories": [
-            "1238",
-            "2790",
-            "2807"
+            "1238"
         ],
         "chains": [
             "cdda5192298c69bc"
@@ -2707,8 +2696,8 @@
         "id": "Prop. 2025/26:246",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår sänkt straffbarhetsålder för allvarliga brott och skärpta regler för unga lagöverträdareWebb-TV",
-                "url": "/pressmeddelanden/2026/04/regeringen-foreslar-sankt-straffbarhetsalder-for-allvarliga-brott-och-skarpta-regler-for-unga-lagovertradare/"
+                "name": "Pressmeddelande: Regeringen föreslår sänkt straffbarhetsålder för allvarliga brott och skärpta regler för unga lagöverträdare (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-foreslar-sankt-straffbarhetsalder-for-allvarliga-brott-och-skarpta-regler-for-unga-lagovertradare/"
             },
             {
                 "name": "Skrivelse: Återkallelse av regeringens proposition 2025/26:246 Skärpta regler för unga lagöverträdare",
@@ -2747,16 +2736,16 @@
         "id": "Prop. 2025/26:242",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen tar nästa steg i att underlätta för skogsägare",
-                "url": "/pressmeddelanden/2026/08/regeringen-tar-nasta-steg-i-att-underlatta-for-skogsagare/"
+                "name": "Pressmeddelande: Regeringen tar nästa steg i att underlätta för skogsägare (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/08/regeringen-tar-nasta-steg-i-att-underlatta-for-skogsagare/"
             },
             {
                 "name": "Regeringsuppdrag: Uppdrag till Skogsstyrelsen att ta fram förslag till förordningsbestämmelser om samråd och besluta en vägledning",
                 "url": "/regeringsuppdrag/2026/08/uppdrag-till-skogsstyrelsen-att-ta-fram-forslag-till-forordningsbestammelser-om-samrad-och-besluta-en-vagledning/"
             },
             {
-                "name": "Pressmeddelande: Regeringen går vidare med ett tydligt regelverk för ett aktivt skogsbruk",
-                "url": "/pressmeddelanden/2026/04/regeringen-gar-vidare-med-ett-tydligt-regelverk-for-ett-aktivt-skogsbruk/"
+                "name": "Pressmeddelande: Regeringen går vidare med ett tydligt regelverk för ett aktivt skogsbruk (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-gar-vidare-med-ett-tydligt-regelverk-for-ett-aktivt-skogsbruk/"
             }
         ],
         "attachments": [
@@ -2796,8 +2785,7 @@
         ],
         "categories": [
             "2248",
-            "2781",
-            "2703"
+            "2781"
         ],
         "chains": [
             "1ac0d8a3d3206377"
@@ -2820,8 +2808,8 @@
         "id": "Prop. 2025/26:233",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår åtgärder för att stoppa telefonbedrägerier",
-                "url": "/pressmeddelanden/2026/04/regeringen-foreslar-atgarder-for-att-stoppa-telefonbedragerier/"
+                "name": "Pressmeddelande: Regeringen föreslår åtgärder för att stoppa telefonbedrägerier (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-foreslar-atgarder-for-att-stoppa-telefonbedragerier/"
             }
         ],
         "attachments": [
@@ -2832,8 +2820,7 @@
         ],
         "categories": [
             "1238",
-            "1240",
-            "2790"
+            "1240"
         ],
         "chains": [
             "3f61e7e374e41794"
@@ -2856,8 +2843,8 @@
         "id": "Prop. 2025/26:237",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Proposition om betald polisutbildning överlämnad till riksdagen",
-                "url": "/pressmeddelanden/2026/04/proposition-om-betald-polisutbildning-overlamnad-till-riksdagen/"
+                "name": "Pressmeddelande: Proposition om betald polisutbildning överlämnad till riksdagen (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/proposition-om-betald-polisutbildning-overlamnad-till-riksdagen/"
             }
         ],
         "attachments": [
@@ -2867,9 +2854,7 @@
             }
         ],
         "categories": [
-            "1263",
-            "2690",
-            "2688"
+            "1263"
         ],
         "chains": [
             "e94107ed7b08df6c"
@@ -2892,8 +2877,8 @@
         "id": "Prop. 2025/26:240",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen går vidare med nya lagar om elsystemet",
-                "url": "/pressmeddelanden/2026/04/regeringen-gar-vidare-med-nya-lagar-om-elsystemet/"
+                "name": "Pressmeddelande: Regeringen går vidare med nya lagar om elsystemet (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-gar-vidare-med-nya-lagar-om-elsystemet/"
             }
         ],
         "attachments": [
@@ -2911,8 +2896,7 @@
             }
         ],
         "categories": [
-            "1226",
-            "2777"
+            "1226"
         ],
         "chains": [
             "8b438b2956e5d749"
@@ -2994,12 +2978,12 @@
         "id": "Prop. 2025/26:243",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår förändrad tonnagebeskattning för stärkt konkurrens",
-                "url": "/pressmeddelanden/2026/04/regeringen-foreslar-forandrad-tonnagebeskattning-for-starkt-konkurrens/"
+                "name": "Pressmeddelande: Regeringen föreslår förändrad tonnagebeskattning för stärkt konkurrens (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-foreslar-forandrad-tonnagebeskattning-for-starkt-konkurrens/"
             },
             {
-                "name": "Pressmeddelande: EU-kommissionen har godkänt regeringens förslag på förändrad tonnagebeskattning",
-                "url": "/pressmeddelanden/2026/05/eu-kommissionen-har-godkant-regeringens-forslag-pa-forandrad-tonnagebeskattning/"
+                "name": "Pressmeddelande: EU-kommissionen har godkänt regeringens förslag på förändrad tonnagebeskattning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/05/eu-kommissionen-har-godkant-regeringens-forslag-pa-forandrad-tonnagebeskattning/"
             }
         ],
         "attachments": [
@@ -3063,8 +3047,8 @@
         "id": "Prop. 2025/26:217",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen går vidare med förslag om utökat straffrättsligt tjänstemannaansvar",
-                "url": "/pressmeddelanden/2026/04/regeringen-gar-vidare-med-forslag-om-utokat-straffrattsligt-tjanstemannaansvar/"
+                "name": "Pressmeddelande: Regeringen går vidare med förslag om utökat straffrättsligt tjänstemannaansvar (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-gar-vidare-med-forslag-om-utokat-straffrattsligt-tjanstemannaansvar/"
             }
         ],
         "attachments": [
@@ -3097,12 +3081,12 @@
         "id": "Prop. 2025/26:236",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: En vårbudget för att stärka och skydda svensk ekonomiWebb-TV",
-                "url": "/pressmeddelanden/2026/04/en-varbudget-for-att-starka-och-skydda-svensk-ekonomi/"
+                "name": "Pressmeddelande: En vårbudget för att stärka och skydda svensk ekonomi (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/en-varbudget-for-att-starka-och-skydda-svensk-ekonomi/"
             },
             {
-                "name": "Artikel: Vårbudgeten 2026 på fem minuterWebb-TV",
-                "url": "/artiklar/2026/04/varbudgeten-2026-pa-fem-minuter/"
+                "name": "Artikel: Vårbudgeten 2026 på fem minuter (arkiverad)",
+                "url": "https://arkiv.regeringen.se/artiklar/2026/04/varbudgeten-2026-pa-fem-minuter/"
             },
             {
                 "name": "Prop. 2025/26:100 2026 års ekonomiska vårproposition",
@@ -3122,8 +3106,7 @@
         "categories": [
             "1226",
             "1267",
-            "2212",
-            "2777"
+            "2212"
         ],
         "chains": [
             "85fce476930787a8"
@@ -3146,12 +3129,12 @@
         "id": "Prop. 2025/26:100",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: En vårbudget för att stärka och skydda svensk ekonomiWebb-TV",
-                "url": "/pressmeddelanden/2026/04/en-varbudget-for-att-starka-och-skydda-svensk-ekonomi/"
+                "name": "Pressmeddelande: En vårbudget för att stärka och skydda svensk ekonomi (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/en-varbudget-for-att-starka-och-skydda-svensk-ekonomi/"
             },
             {
-                "name": "Artikel: Vårbudgeten 2026 på fem minuterWebb-TV",
-                "url": "/artiklar/2026/04/varbudgeten-2026-pa-fem-minuter/"
+                "name": "Artikel: Vårbudgeten 2026 på fem minuter (arkiverad)",
+                "url": "https://arkiv.regeringen.se/artiklar/2026/04/varbudgeten-2026-pa-fem-minuter/"
             },
             {
                 "name": "Prop. 2025/26:99 Vårändringsbudget för 2026",
@@ -3213,12 +3196,12 @@
         "id": "Prop. 2025/26:99",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: En vårbudget för att stärka och skydda svensk ekonomiWebb-TV",
-                "url": "/pressmeddelanden/2026/04/en-varbudget-for-att-starka-och-skydda-svensk-ekonomi/"
+                "name": "Pressmeddelande: En vårbudget för att stärka och skydda svensk ekonomi (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/en-varbudget-for-att-starka-och-skydda-svensk-ekonomi/"
             },
             {
-                "name": "Artikel: Vårbudgeten 2026 på fem minuterWebb-TV",
-                "url": "/artiklar/2026/04/varbudgeten-2026-pa-fem-minuter/"
+                "name": "Artikel: Vårbudgeten 2026 på fem minuter (arkiverad)",
+                "url": "https://arkiv.regeringen.se/artiklar/2026/04/varbudgeten-2026-pa-fem-minuter/"
             },
             {
                 "name": "Prop. 2025/26:100 2026 års ekonomiska vårproposition",
@@ -3264,8 +3247,8 @@
         "id": "Prop. 2025/26:218",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Den största reformen av det svenska straffsystemet sedan brottsbalken infördesWebb-TV",
-                "url": "/pressmeddelanden/2026/04/den-storsta-reformen-av-det-svenska-straffsystemet-sedan-brottsbalken-infordes/"
+                "name": "Pressmeddelande: Den största reformen av det svenska straffsystemet sedan brottsbalken infördes (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/den-storsta-reformen-av-det-svenska-straffsystemet-sedan-brottsbalken-infordes/"
             }
         ],
         "attachments": [
@@ -3276,8 +3259,6 @@
         ],
         "categories": [
             "1263",
-            "2690",
-            "2688",
             "2710"
         ],
         "chains": [
@@ -3309,7 +3290,6 @@
         "categories": [
             "2247",
             "1279",
-            "2718",
             "2593",
             "1013",
             "1062"
@@ -3335,8 +3315,8 @@
         "id": "Prop. 2025/26:230",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nästa steg tas för rätt till ersättning vid skydd av arter",
-                "url": "/pressmeddelanden/2026/03/nasta-steg-tas-for-ratt-till-ersattning-vid-skydd-av-arter/"
+                "name": "Pressmeddelande: Nästa steg tas för rätt till ersättning vid skydd av arter (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/nasta-steg-tas-for-ratt-till-ersattning-vid-skydd-av-arter/"
             }
         ],
         "attachments": [
@@ -3369,8 +3349,8 @@
         "id": "Prop. 2025/26:222",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen vill ge brottsoffer snabbare upprättelse",
-                "url": "/pressmeddelanden/2026/04/regeringen-vill-ge-brottsoffer-snabbare-upprattelse/"
+                "name": "Pressmeddelande: Regeringen vill ge brottsoffer snabbare upprättelse (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-vill-ge-brottsoffer-snabbare-upprattelse/"
             }
         ],
         "attachments": [
@@ -3403,8 +3383,8 @@
         "id": "Prop. 2025/26:227",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nya förslag ska stärka utredningar av brott som begås av barn och unga",
-                "url": "/pressmeddelanden/2026/04/nya-forslag-ska-starka-utredningar-av-brott-som-begas-av-barn-och-unga/"
+                "name": "Pressmeddelande: Nya förslag ska stärka utredningar av brott som begås av barn och unga (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/nya-forslag-ska-starka-utredningar-av-brott-som-begas-av-barn-och-unga/"
             }
         ],
         "attachments": [
@@ -3415,8 +3395,6 @@
         ],
         "categories": [
             "1263",
-            "2690",
-            "2688",
             "2710"
         ],
         "chains": [
@@ -3492,8 +3470,8 @@
                 "url": "https://www.riksdagen.se/sv/webb-tv/video/debatt-om-forslag/en-ny-mottagandelag_hd01sfu35/"
             },
             {
-                "name": "Pressmeddelande: Regeringen föreslår en ny mottagandelag",
-                "url": "/pressmeddelanden/2026/04/regeringen-foreslar-en-ny-mottagandelag/"
+                "name": "Pressmeddelande: Regeringen föreslår en ny mottagandelag (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-foreslar-en-ny-mottagandelag/"
             }
         ],
         "attachments": [
@@ -3606,8 +3584,8 @@
                 "url": "https://svenskforfattningssamling.se/doc/2021792.html"
             },
             {
-                "name": "Pressmeddelande: Nya utmätningsregler ska slå mot den kriminella ekonomin Nya utmätningsregler ska slå mot den kriminella ekonomin",
-                "url": "/pressmeddelanden/2026/04/nya-utmatningsregler-ska-sla-mot-den-kriminella-ekonomin/"
+                "name": "Pressmeddelande: Nya utmätningsregler ska slå mot den kriminella ekonomin Nya utmätningsregler ska slå mot den kriminella ekonomin (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/nya-utmatningsregler-ska-sla-mot-den-kriminella-ekonomin/"
             }
         ],
         "attachments": [
@@ -3641,8 +3619,8 @@
         "id": "Prop. 2025/26:216",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår att kommuner ska få möjlighet att anställa läkare",
-                "url": "/pressmeddelanden/2026/04/regeringen-foreslar-att-kommuner-ska-fa-mojlighet-att-anstalla-lakare/"
+                "name": "Pressmeddelande: Regeringen föreslår att kommuner ska få möjlighet att anställa läkare (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-foreslar-att-kommuner-ska-fa-mojlighet-att-anstalla-lakare/"
             }
         ],
         "attachments": [
@@ -3672,8 +3650,8 @@
         "id": "Prop. 2025/26:221",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen har lämnat proposition om slopat matkrav",
-                "url": "/pressmeddelanden/2026/04/regeringen-har-lamnat-proposition-om-slopat-matkrav/"
+                "name": "Pressmeddelande: Regeringen har lämnat proposition om slopat matkrav (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-har-lamnat-proposition-om-slopat-matkrav/"
             }
         ],
         "attachments": [
@@ -3706,8 +3684,8 @@
         "id": "Prop. 2025/26:228",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår anpassningar av regelverket för krigsmaterielexport",
-                "url": "/pressmeddelanden/2026/04/regeringen-foreslar-anpassningar-av-regelverket-for-krigsmaterielexport/"
+                "name": "Pressmeddelande: Regeringen föreslår anpassningar av regelverket för krigsmaterielexport (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-foreslar-anpassningar-av-regelverket-for-krigsmaterielexport/"
             }
         ],
         "attachments": [
@@ -3741,8 +3719,8 @@
         "id": "Prop. 2025/26:235",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen går vidare med förslag om skärpta regler om utvisning på grund av brott",
-                "url": "/pressmeddelanden/2026/04/regeringen-gar-vidare-med-forslag-om-skarpta-regler-om-utvisning-pa-grund-av-brott/"
+                "name": "Pressmeddelande: Regeringen går vidare med förslag om skärpta regler om utvisning på grund av brott (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/regeringen-gar-vidare-med-forslag-om-skarpta-regler-om-utvisning-pa-grund-av-brott/"
             }
         ],
         "attachments": [
@@ -3754,8 +3732,6 @@
         "categories": [
             "1249",
             "1263",
-            "2690",
-            "2688",
             "2675"
         ],
         "chains": [
@@ -3779,8 +3755,8 @@
         "id": "Prop. 2025/26:215",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nytt förslag ska ge kommunerna större inflytande över mottagandet av nyanlända",
-                "url": "/pressmeddelanden/2026/03/nytt-forslag-ska-ge-kommunerna-storre-inflytande-over-mottagandet-av-nyanlanda/"
+                "name": "Pressmeddelande: Nytt förslag ska ge kommunerna större inflytande över mottagandet av nyanlända (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/nytt-forslag-ska-ge-kommunerna-storre-inflytande-over-mottagandet-av-nyanlanda/"
             }
         ],
         "attachments": [
@@ -3793,9 +3769,7 @@
             "2460",
             "1237",
             "2092",
-            "1249",
-            "2661",
-            "2688"
+            "1249"
         ],
         "chains": [
             "cf7166dfed59623c"
@@ -3815,11 +3789,11 @@
             "1296"
         ],
         "summary": "Regeringen föreslår åtgärder för att stärka konsumentskyddet när det gäller konsumentkrediter. Det ska ställas höga krav på skydd för konsumenter i förhållande till näringsidkare när det gäller krediter. Konsumenter ska ges goda förutsättningar att förstå kreditavtalet och sina rättigheter. Det är också viktigt att konsumentskyddande regler gäller brett och att det ställs höga krav på kreditprövning. På så sätt kan riskfylld kreditgivning och överskuldsättning motverkas.",
-        "id": null,
+        "id": "Prop. 2025/26:223",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår ny konsumentkreditlag för stärkt skydd för konsumenter",
-                "url": "/pressmeddelanden/2026/03/regeringen-foreslar-ny-konsumentkreditlag-for-starkt-skydd-for-konsumenter/"
+                "name": "Pressmeddelande: Regeringen föreslår ny konsumentkreditlag för stärkt skydd för konsumenter (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-foreslar-ny-konsumentkreditlag-for-starkt-skydd-for-konsumenter/"
             }
         ],
         "attachments": [
@@ -3917,8 +3891,6 @@
         ],
         "categories": [
             "1263",
-            "2690",
-            "2688",
             "2710"
         ],
         "chains": [
@@ -3942,8 +3914,8 @@
         "id": "Prop. 2025/26:185",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen har lämnat proposition om fängelsestraff utomlands",
-                "url": "/pressmeddelanden/2026/03/regeringen-har-lamnat-proposition-om-fangelsestraff-utomlands/"
+                "name": "Pressmeddelande: Regeringen har lämnat proposition om fängelsestraff utomlands (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-har-lamnat-proposition-om-fangelsestraff-utomlands/"
             }
         ],
         "attachments": [
@@ -4005,8 +3977,8 @@
         "id": "Prop. 2025/26:212",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår möjlighet till obligatoriska kommunala hyresgarantier",
-                "url": "/pressmeddelanden/2026/03/regeringen-foreslar-mojlighet-till-obligatoriska-kommunala-hyresgarantier/"
+                "name": "Pressmeddelande: Regeringen föreslår möjlighet till obligatoriska kommunala hyresgarantier (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-foreslar-mojlighet-till-obligatoriska-kommunala-hyresgarantier/"
             }
         ],
         "attachments": [
@@ -4040,8 +4012,8 @@
         "id": "Prop. 2025/26:206",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: En mer effektiv och likvärdig kontroll i livsmedelskedjan",
-                "url": "/pressmeddelanden/2026/03/en-mer-effektiv-och-likvardig-kontroll-i-livsmedelskedjan/"
+                "name": "Pressmeddelande: En mer effektiv och likvärdig kontroll i livsmedelskedjan (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/en-mer-effektiv-och-likvardig-kontroll-i-livsmedelskedjan/"
             }
         ],
         "attachments": [
@@ -4105,8 +4077,8 @@
         "id": "Prop. 2025/26:213",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår stärkt lagstiftning mot hedersrelaterat våld och förtryckWebb-TV",
-                "url": "/pressmeddelanden/2026/03/regeringen-foreslar-starkt-lagstiftning-mot-hedersrelaterat-vald-och-fortryck/"
+                "name": "Pressmeddelande: Regeringen föreslår stärkt lagstiftning mot hedersrelaterat våld och förtryck (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-foreslar-starkt-lagstiftning-mot-hedersrelaterat-vald-och-fortryck/"
             }
         ],
         "attachments": [
@@ -4209,8 +4181,8 @@
                 "url": "/rattsliga-dokument/proposition/2024/10/prop.-20242520"
             },
             {
-                "name": "Pressmeddelande: En mer rättssäker och effektiv domstolsprocess",
-                "url": "/pressmeddelanden/2026/03/en-mer-rattssaker-och-effektiv-domstolsprocess/"
+                "name": "Pressmeddelande: En mer rättssäker och effektiv domstolsprocess (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/en-mer-rattssaker-och-effektiv-domstolsprocess/"
             }
         ],
         "attachments": [
@@ -4243,8 +4215,8 @@
         "id": "Prop. 2025/26:186",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nya lagförslag för en starkare svensk fondmarknad",
-                "url": "/pressmeddelanden/2026/03/nya-lagforslag-for-en-starkare-svensk-fondmarknad/"
+                "name": "Pressmeddelande: Nya lagförslag för en starkare svensk fondmarknad (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/nya-lagforslag-for-en-starkare-svensk-fondmarknad/"
             }
         ],
         "attachments": [
@@ -4278,8 +4250,8 @@
         "id": "Prop. 2025/26:187",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår modernare regler för att öka tillgången på hyresbostäder",
-                "url": "/pressmeddelanden/2026/03/regeringen-foreslar-modernare-regler-for-att-oka-tillgangen-pa-hyresbostader/"
+                "name": "Pressmeddelande: Regeringen föreslår modernare regler för att öka tillgången på hyresbostäder (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-foreslar-modernare-regler-for-att-oka-tillgangen-pa-hyresbostader/"
             }
         ],
         "attachments": [
@@ -4312,8 +4284,8 @@
         "id": "Prop. 2025/26:209",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen vill se en snabbare utbyggnad av kriminalvårdsanstalter och häkten",
-                "url": "/pressmeddelanden/2026/03/regeringen-vill-se-en-snabbare-utbyggnad-av-kriminalvardsanstalter-och-hakten/"
+                "name": "Pressmeddelande: Regeringen vill se en snabbare utbyggnad av kriminalvårdsanstalter och häkten (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-vill-se-en-snabbare-utbyggnad-av-kriminalvardsanstalter-och-hakten/"
             }
         ],
         "attachments": [
@@ -4347,8 +4319,8 @@
         "id": "Prop. 2025/26:202",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Undantag från EU-krav vid vattenkraftens omprövning",
-                "url": "/pressmeddelanden/2026/02/undantag-fran-eu-krav-vid-vattenkraftens-omprovning/"
+                "name": "Pressmeddelande: Undantag från EU-krav vid vattenkraftens omprövning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/undantag-fran-eu-krav-vid-vattenkraftens-omprovning/"
             }
         ],
         "attachments": [
@@ -4382,8 +4354,8 @@
         "id": "Prop. 2025/26:199",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen går vidare med förslag för att stärka kontanternas ställning",
-                "url": "/pressmeddelanden/2026/03/regeringen-gar-vidare-med-forslag-for-att-starka-kontanternas-stallning/"
+                "name": "Pressmeddelande: Regeringen går vidare med förslag för att stärka kontanternas ställning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-gar-vidare-med-forslag-for-att-starka-kontanternas-stallning/"
             }
         ],
         "attachments": [
@@ -4416,8 +4388,8 @@
         "id": "Prop. 2025/26:176",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Förslag om koncentration av viss länsstyrelseverksamhet för ökad effektivitet och bättre resursutnyttjande",
-                "url": "/pressmeddelanden/2026/03/forslag-om-koncentration-av-viss-lansstyrelseverksamhet-for-okad-effektivitet-och-battre-resursutnyttjande/"
+                "name": "Pressmeddelande: Förslag om koncentration av viss länsstyrelseverksamhet för ökad effektivitet och bättre resursutnyttjande (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/forslag-om-koncentration-av-viss-lansstyrelseverksamhet-for-okad-effektivitet-och-battre-resursutnyttjande/"
             }
         ],
         "attachments": [
@@ -4450,8 +4422,8 @@
         "id": "Prop. 2025/26:189",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Förändringar i etableringsersättningen ska stärka kvinnors etablering på arbetsmarknaden",
-                "url": "/pressmeddelanden/2026/03/forandringar-i-etableringsersattningen-ska-starka-kvinnors-etablering-pa-arbetsmarknaden/"
+                "name": "Pressmeddelande: Förändringar i etableringsersättningen ska stärka kvinnors etablering på arbetsmarknaden (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/forandringar-i-etableringsersattningen-ska-starka-kvinnors-etablering-pa-arbetsmarknaden/"
             }
         ],
         "attachments": [
@@ -4485,8 +4457,8 @@
         "id": "Prop. 2025/26:161",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen går vidare med förslag som stärker skyddet mot felaktiga utbetalningar i kommunerna",
-                "url": "/pressmeddelanden/2026/03/regeringen-gar-vidare-med-forslag-som-starker-skyddet-mot-felaktiga-utbetalningar-i-kommunerna/"
+                "name": "Pressmeddelande: Regeringen går vidare med förslag som stärker skyddet mot felaktiga utbetalningar i kommunerna (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-gar-vidare-med-forslag-som-starker-skyddet-mot-felaktiga-utbetalningar-i-kommunerna/"
             }
         ],
         "attachments": [
@@ -4496,9 +4468,7 @@
             }
         ],
         "categories": [
-            "2092",
-            "2690",
-            "2688"
+            "2092"
         ],
         "chains": [
             "0443b49a2c9c4241"
@@ -4521,8 +4491,8 @@
         "id": "Prop. 2025/26:207",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringens stora bidragsreform – förslag om bidragstak och aktivitetskrav",
-                "url": "/pressmeddelanden/2026/03/regeringens-stora-bidragsreform--forslag-om-bidragstak-och-aktivitetskrav/"
+                "name": "Pressmeddelande: Regeringens stora bidragsreform – förslag om bidragstak och aktivitetskrav (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringens-stora-bidragsreform--forslag-om-bidragstak-och-aktivitetskrav/"
             }
         ],
         "attachments": [
@@ -4557,8 +4527,8 @@
         "id": "Prop. 2025/26:201",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringens stora bidragsreform – förslag om bidragstak och aktivitetskrav",
-                "url": "/pressmeddelanden/2026/03/regeringens-stora-bidragsreform--forslag-om-bidragstak-och-aktivitetskrav/"
+                "name": "Pressmeddelande: Regeringens stora bidragsreform – förslag om bidragstak och aktivitetskrav (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringens-stora-bidragsreform--forslag-om-bidragstak-och-aktivitetskrav/"
             }
         ],
         "attachments": [
@@ -4593,8 +4563,8 @@
         "id": "Prop. 2025/26:188",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Hyrköp kan ge fler personer möjlighet att äga sitt boende",
-                "url": "/pressmeddelanden/2026/03/hyrkop-kan-ge-fler-personer-mojlighet-att-aga-sitt-boende/"
+                "name": "Pressmeddelande: Hyrköp kan ge fler personer möjlighet att äga sitt boende (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/hyrkop-kan-ge-fler-personer-mojlighet-att-aga-sitt-boende/"
             }
         ],
         "attachments": [
@@ -4627,8 +4597,8 @@
         "id": "Prop. 2025/26:182",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Stärkta möjligheter att agera när avtal och samarbeten hotar Sveriges säkerhet",
-                "url": "/pressmeddelanden/2026/03/starkta-mojligheter-att-agera-nar-avtal-och-samarbeten-hotar-sveriges-sakerhet/"
+                "name": "Pressmeddelande: Stärkta möjligheter att agera när avtal och samarbeten hotar Sveriges säkerhet (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/starkta-mojligheter-att-agera-nar-avtal-och-samarbeten-hotar-sveriges-sakerhet/"
             }
         ],
         "attachments": [
@@ -4689,8 +4659,8 @@
         "id": "Prop. 2025/26:158",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Proposition med politik för starkare landsbygder",
-                "url": "/pressmeddelanden/2026/03/proposition-med-politik-for-starkare-landsbygder/"
+                "name": "Pressmeddelande: Proposition med politik för starkare landsbygder (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/proposition-med-politik-for-starkare-landsbygder/"
             }
         ],
         "attachments": [
@@ -4916,8 +4886,8 @@
         "id": "Prop. 2025/26:198",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Förslag om yrkesprov i gymnasial utbildning överlämnas till riksdagen",
-                "url": "/pressmeddelanden/2026/03/forslag-om-yrkesprov-i-gymnasial-utbildning-overlamnas-till-riksdagen/"
+                "name": "Pressmeddelande: Förslag om yrkesprov i gymnasial utbildning överlämnas till riksdagen (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/forslag-om-yrkesprov-i-gymnasial-utbildning-overlamnas-till-riksdagen/"
             }
         ],
         "attachments": [
@@ -5009,8 +4979,8 @@
         "id": "Prop. 2025/26:164",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Modernare arbetssätt och bättre uppföljning i kommuner och regioner",
-                "url": "/pressmeddelanden/2026/03/modernare-arbetssatt-och-battre-uppfoljning-i-kommuner-och-regioner/"
+                "name": "Pressmeddelande: Modernare arbetssätt och bättre uppföljning i kommuner och regioner (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/modernare-arbetssatt-och-battre-uppfoljning-i-kommuner-och-regioner/"
             }
         ],
         "attachments": [
@@ -5144,8 +5114,8 @@
         "id": "Prop. 2025/26:190",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen stärker det förebyggande arbetet mot suicid genom utredningar",
-                "url": "/pressmeddelanden/2026/03/regeringen-starker-det-forebyggande-arbetet-mot-suicid-genom-utredningar/"
+                "name": "Pressmeddelande: Regeringen stärker det förebyggande arbetet mot suicid genom utredningar (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-starker-det-forebyggande-arbetet-mot-suicid-genom-utredningar/"
             }
         ],
         "attachments": [
@@ -5178,8 +5148,8 @@
         "id": "Prop. 2025/26:180",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår lättnader i byggkraven vid ändring av en byggnad",
-                "url": "/pressmeddelanden/2026/03/regeringen-foreslar-lattnader-i-byggkraven-vid-andring-av-en-byggnad/"
+                "name": "Pressmeddelande: Regeringen föreslår lättnader i byggkraven vid ändring av en byggnad (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-foreslar-lattnader-i-byggkraven-vid-andring-av-en-byggnad/"
             }
         ],
         "attachments": [
@@ -5240,8 +5210,8 @@
         "id": "Prop. 2025/26:177",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Modernare arbetssätt och bättre uppföljning i kommuner och regioner",
-                "url": "/pressmeddelanden/2026/03/modernare-arbetssatt-och-battre-uppfoljning-i-kommuner-och-regioner/"
+                "name": "Pressmeddelande: Modernare arbetssätt och bättre uppföljning i kommuner och regioner (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/modernare-arbetssatt-och-battre-uppfoljning-i-kommuner-och-regioner/"
             }
         ],
         "attachments": [
@@ -5276,8 +5246,8 @@
         "id": "Prop. 2025/26:183",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Förslag om sänkt skatt på alkoholdrycker från oberoende småproducenter till riksdagen",
-                "url": "/pressmeddelanden/2026/03/forslag-om-sankt-skatt-pa-alkoholdrycker-fran-oberoende-smaproducenter-till-riksdagen/"
+                "name": "Pressmeddelande: Förslag om sänkt skatt på alkoholdrycker från oberoende småproducenter till riksdagen (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/forslag-om-sankt-skatt-pa-alkoholdrycker-fran-oberoende-smaproducenter-till-riksdagen/"
             }
         ],
         "attachments": [
@@ -5288,9 +5258,7 @@
         ],
         "categories": [
             "1257",
-            "1267",
-            "2688",
-            "2689"
+            "1267"
         ],
         "chains": [
             "8e93d4dcbb1c03d3"
@@ -5402,8 +5370,8 @@
         "id": "Prop. 2025/26:175",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Skärpta krav för svenskt medborgarskap",
-                "url": "/pressmeddelanden/2026/03/skarpta-krav-for-svenskt-medborgarskap/"
+                "name": "Pressmeddelande: Skärpta krav för svenskt medborgarskap (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/skarpta-krav-for-svenskt-medborgarskap/"
             }
         ],
         "attachments": [
@@ -5414,9 +5382,7 @@
         ],
         "categories": [
             "1237",
-            "1249",
-            "2661",
-            "2688"
+            "1249"
         ],
         "chains": [
             "c9d65e25377bd7b0"
@@ -5439,8 +5405,8 @@
         "id": "Prop. 2025/26:154",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår förbud mot kusinäktenskap",
-                "url": "/pressmeddelanden/2026/03/regeringen-foreslar-forbud-mot-kusinaktenskap/"
+                "name": "Pressmeddelande: Regeringen föreslår förbud mot kusinäktenskap (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-foreslar-forbud-mot-kusinaktenskap/"
             }
         ],
         "attachments": [
@@ -5475,8 +5441,8 @@
         "id": "Prop. 2025/26:170",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ett mer träffsäkert och korrekt bostadsbidrag",
-                "url": "/pressmeddelanden/2026/03/regeringen-foreslar-moderniserat-bostadsbidrag/"
+                "name": "Pressmeddelande: Ett mer träffsäkert och korrekt bostadsbidrag (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-foreslar-moderniserat-bostadsbidrag/"
             }
         ],
         "attachments": [
@@ -5509,8 +5475,8 @@
         "id": "Prop 2025/26:169",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nu blir det möjligt att betala ut överskott till dagens och morgondagens pensionärer",
-                "url": "/pressmeddelanden/2026/03/nu-blir-det-mojligt-att-betala-ut-overskott-till-dagens-och-morgondagens-pensionarer/"
+                "name": "Pressmeddelande: Nu blir det möjligt att betala ut överskott till dagens och morgondagens pensionärer (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/nu-blir-det-mojligt-att-betala-ut-overskott-till-dagens-och-morgondagens-pensionarer/"
             }
         ],
         "attachments": [
@@ -5572,8 +5538,8 @@
         "id": "Prop. 2025/26:157",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen beslutar om proposition med förslag om ny lag om avgift för områdessamverkan",
-                "url": "/pressmeddelanden/2026/03/regeringen-beslutar-om-proposition-med-forslag-om-ny-lag-om-avgift-for-omradessamverkan/"
+                "name": "Pressmeddelande: Regeringen beslutar om proposition med förslag om ny lag om avgift för områdessamverkan (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-beslutar-om-proposition-med-forslag-om-ny-lag-om-avgift-for-omradessamverkan/"
             }
         ],
         "attachments": [
@@ -5636,8 +5602,8 @@
         "id": "Prop. 2025/26:171",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen gör det enklare att etablera ny kärnkraft",
-                "url": "/pressmeddelanden/2026/03/regeringen-gor-det-enklare-att-etablera-ny-karnkraft/"
+                "name": "Pressmeddelande: Regeringen gör det enklare att etablera ny kärnkraft (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-gor-det-enklare-att-etablera-ny-karnkraft/"
             }
         ],
         "attachments": [
@@ -5671,8 +5637,8 @@
         "id": "Prop. 2025/26:160",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen gör det enklare att etablera ny kärnkraft",
-                "url": "/pressmeddelanden/2026/03/regeringen-gor-det-enklare-att-etablera-ny-karnkraft/"
+                "name": "Pressmeddelande: Regeringen gör det enklare att etablera ny kärnkraft (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-gor-det-enklare-att-etablera-ny-karnkraft/"
             }
         ],
         "attachments": [
@@ -5683,8 +5649,7 @@
         ],
         "categories": [
             "1226",
-            "1252",
-            "2811"
+            "1252"
         ],
         "chains": [
             "1c82aac66fcf47eb"
@@ -5707,8 +5672,8 @@
         "id": "Prop. 2025/26:168",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen gör det enklare att etablera ny kärnkraft",
-                "url": "/pressmeddelanden/2026/03/regeringen-gor-det-enklare-att-etablera-ny-karnkraft/"
+                "name": "Pressmeddelande: Regeringen gör det enklare att etablera ny kärnkraft (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-gor-det-enklare-att-etablera-ny-karnkraft/"
             }
         ],
         "attachments": [
@@ -5771,8 +5736,8 @@
         "id": "Prop. 2025/26:173",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen gör det enklare att läsa på en högre nivå i yrkeshögskolan",
-                "url": "/pressmeddelanden/2026/03/regeringen-gor-det-enklare-att-lasa-pa-en-hogre-niva-i-yrkeshogskolan/"
+                "name": "Pressmeddelande: Regeringen gör det enklare att läsa på en högre nivå i yrkeshögskolan (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-gor-det-enklare-att-lasa-pa-en-hogre-niva-i-yrkeshogskolan/"
             }
         ],
         "attachments": [
@@ -5805,8 +5770,8 @@
         "id": "Prop. 2025/26:147",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nya regler ska effektivisera inhämtning av digitala bevis",
-                "url": "/pressmeddelanden/2026/03/nya-regler-ska-effektivisera-inhamtning-av-digitala-bevis/"
+                "name": "Pressmeddelande: Nya regler ska effektivisera inhämtning av digitala bevis (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/nya-regler-ska-effektivisera-inhamtning-av-digitala-bevis/"
             }
         ],
         "attachments": [
@@ -5817,8 +5782,6 @@
         ],
         "categories": [
             "1263",
-            "2690",
-            "2688",
             "1012"
         ],
         "chains": [
@@ -5842,8 +5805,8 @@
         "id": "Prop. 2025/26:144",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår en ny lag som ska effektivisera straffrättsligt samarbete i Norden",
-                "url": "/pressmeddelanden/2026/03/regeringen-foreslar-en-ny-lag-som-ska-effektivisera-straffrattsligt-samarbete-i-norden/"
+                "name": "Pressmeddelande: Regeringen föreslår en ny lag som ska effektivisera straffrättsligt samarbete i Norden (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-foreslar-en-ny-lag-som-ska-effektivisera-straffrattsligt-samarbete-i-norden/"
             }
         ],
         "attachments": [
@@ -5880,8 +5843,8 @@
                 "url": "/rattsliga-dokument/departementsserien-och-promemorior/2025/11/ett-energipolitiskt-mal-for-en-effektiv-energianvandning/"
             },
             {
-                "name": "Pressmeddelande: Nytt mål för effektiv energianvändning",
-                "url": "/pressmeddelanden/2026/03/nytt-mal-for-effektiv-energianvandning/"
+                "name": "Pressmeddelande: Nytt mål för effektiv energianvändning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/nytt-mal-for-effektiv-energianvandning/"
             }
         ],
         "attachments": [
@@ -5892,8 +5855,7 @@
         ],
         "categories": [
             "1217",
-            "1226",
-            "2777"
+            "1226"
         ],
         "chains": [
             "f6e1984c789d7ce2"
@@ -5916,8 +5878,8 @@
         "id": "Prop. 2025/26:165",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nu skapas förutsättningar för en kunskapsbaserad socialtjänst",
-                "url": "/pressmeddelanden/2026/03/nu-skapas-forutsattningar-for-en-kunskapsbaserad-socialtjanst/"
+                "name": "Pressmeddelande: Nu skapas förutsättningar för en kunskapsbaserad socialtjänst (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/nu-skapas-forutsattningar-for-en-kunskapsbaserad-socialtjanst/"
             }
         ],
         "attachments": [
@@ -5950,8 +5912,8 @@
         "id": "Prop. 2025/26:150",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: AI-ansiktsigenkänning i realtid ökar trycket mot gängen",
-                "url": "/pressmeddelanden/2026/03/ai-ansiktsigenkanning-i-realtid-okar-trycket-mot-gangen/"
+                "name": "Pressmeddelande: AI-ansiktsigenkänning i realtid ökar trycket mot gängen (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/ai-ansiktsigenkanning-i-realtid-okar-trycket-mot-gangen/"
             }
         ],
         "attachments": [
@@ -5961,8 +5923,6 @@
             }
         ],
         "categories": [
-            "2690",
-            "2688",
             "2710"
         ],
         "chains": [
@@ -5986,8 +5946,8 @@
         "id": "Prop. 2025/26:148",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Fler ska kunna ladda bilen hemma",
-                "url": "/pressmeddelanden/2026/03/fler-ska-kunna-ladda-bilen-hemma/"
+                "name": "Pressmeddelande: Fler ska kunna ladda bilen hemma (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/fler-ska-kunna-ladda-bilen-hemma/"
             }
         ],
         "attachments": [
@@ -6053,8 +6013,8 @@
         "id": "Prop. 2025/26:109",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen går vidare med förslag om sänkt dansbandsmoms",
-                "url": "/pressmeddelanden/2026/03/regeringen-gar-vidare-med-forslag-om-sankt-dansbandsmoms/"
+                "name": "Pressmeddelande: Regeringen går vidare med förslag om sänkt dansbandsmoms (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/03/regeringen-gar-vidare-med-forslag-om-sankt-dansbandsmoms/"
             }
         ],
         "attachments": [
@@ -6146,8 +6106,8 @@
         "id": "Prop. 2025/26:146",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen föreslår förbättrade förutsättningar för utländska doktorander och forskare samt åtgärder för att motverka att uppehållstillstånd för studier missbrukas",
-                "url": "/pressmeddelanden/2026/02/regeringen-foreslar-forbattrade-forutsattningar-for-utlandska-doktorander-och-forskare-samt-atgarder-for-att-motverka-att-uppehallstillstand-for-studier-missbrukas/"
+                "name": "Pressmeddelande: Regeringen föreslår förbättrade förutsättningar för utländska doktorander och forskare samt åtgärder för att motverka att uppehållstillstånd för studier missbrukas (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/regeringen-foreslar-forbattrade-forutsattningar-for-utlandska-doktorander-och-forskare-samt-atgarder-for-att-motverka-att-uppehallstillstand-for-studier-missbrukas/"
             }
         ],
         "attachments": [
@@ -6181,8 +6141,8 @@
         "id": "Prop. 2025/26:131",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Nu blir det lättare för familjer att förvärva lantbruksegendom",
-                "url": "/pressmeddelanden/2026/01/nu-blir-det-lattare-for-familjer-att-forvarva-lantbruksegendom/"
+                "name": "Pressmeddelande: Nu blir det lättare för familjer att förvärva lantbruksegendom (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/nu-blir-det-lattare-for-familjer-att-forvarva-lantbruksegendom/"
             }
         ],
         "attachments": [
@@ -6215,8 +6175,8 @@
         "id": "Prop. 2025/26:127",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen lägger fram förslag om slopad introduktionsutbildning för privat övningskörning",
-                "url": "/pressmeddelanden/2026/02/regeringen-lagger-fram-forslag-om-slopad-introduktionsutbildning-for-privat-ovningskorning/"
+                "name": "Pressmeddelande: Regeringen lägger fram förslag om slopad introduktionsutbildning för privat övningskörning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/regeringen-lagger-fram-forslag-om-slopad-introduktionsutbildning-for-privat-ovningskorning/"
             },
             {
                 "name": "Regeringsuppdrag: Uppdrag att genomföra en generell översyn av förarutbildningen",
@@ -6257,8 +6217,8 @@
         "id": "Prop. 2025/26:133",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen lämnar en proposition för ökad säkerhet vid allmänna sammankomster och offentliga tillställningar",
-                "url": "/pressmeddelanden/2026/02/regeringen-lamnar-en-proposition-for-okad-sakerhet-vid-allmanna-sammankomster-och-offentliga-tillstallningar/"
+                "name": "Pressmeddelande: Regeringen lämnar en proposition för ökad säkerhet vid allmänna sammankomster och offentliga tillställningar (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/regeringen-lamnar-en-proposition-for-okad-sakerhet-vid-allmanna-sammankomster-och-offentliga-tillstallningar/"
             }
         ],
         "attachments": [
@@ -6342,8 +6302,8 @@
                 "url": "/rattsliga-dokument/lagradsremiss/2025/12/en-sarskild-straffbestammelse-for-psykiskt-vald/"
             },
             {
-                "name": "Pressmeddelande: Regeringen föreslår stärkt straffrättsligt skydd mot psykiskt våld",
-                "url": "/pressmeddelanden/2026/02/regeringen-foreslar-starkt-straffrattsligt-skydd-mot-psykiskt-vald/"
+                "name": "Pressmeddelande: Regeringen föreslår stärkt straffrättsligt skydd mot psykiskt våld (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/regeringen-foreslar-starkt-straffrattsligt-skydd-mot-psykiskt-vald/"
             }
         ],
         "attachments": [
@@ -6355,7 +6315,6 @@
         "categories": [
             "1239",
             "1263",
-            "2403",
             "2671"
         ],
         "chains": [
@@ -6399,8 +6358,8 @@
                 "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/ett-starkare-skydd-for-civilbefolkningen-vid-hojd_hd01f%C3%B6u12/"
             },
             {
-                "name": "Pressmeddelande: Ny lag ska stärka skyddet av civilbefolkningen vid krig och väpnat angrepp",
-                "url": "/pressmeddelanden/2026/02/ny-lag-ska-starka-skyddet-av-civilbefolkningen-vid-krig-och-vapnat-angrepp/"
+                "name": "Pressmeddelande: Ny lag ska stärka skyddet av civilbefolkningen vid krig och väpnat angrepp (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/ny-lag-ska-starka-skyddet-av-civilbefolkningen-vid-krig-och-vapnat-angrepp/"
             }
         ],
         "attachments": [
@@ -6410,8 +6369,7 @@
             }
         ],
         "categories": [
-            "2248",
-            "2703"
+            "2248"
         ],
         "chains": [
             "4395f042995a1174"
@@ -6450,8 +6408,8 @@
                 "url": "/remisser/2022/03/remiss-av-sou-202186-ilos-konvention-om-vald-och-trakasserier-i-arbetslivet/"
             },
             {
-                "name": "Pressmeddelande: Sverige stärker det internationella arbetet mot våld och trakasserier i arbetslivet",
-                "url": "/pressmeddelanden/2026/02/sverige-starker-det-internationella-arbetet-mot-vald-och-trakasserier-i-arbetslivet/"
+                "name": "Pressmeddelande: Sverige stärker det internationella arbetet mot våld och trakasserier i arbetslivet (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/sverige-starker-det-internationella-arbetet-mot-vald-och-trakasserier-i-arbetslivet/"
             }
         ],
         "attachments": [
@@ -6484,8 +6442,8 @@
         "id": "Prop. 2025/26:136",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Tredje delen av bidragsreformen – kvalificering till socialförsäkringen",
-                "url": "/pressmeddelanden/2026/02/tredje-delen-av-bidragsreformen--kvalificering-till-socialforsakringen/"
+                "name": "Pressmeddelande: Tredje delen av bidragsreformen – kvalificering till socialförsäkringen (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/tredje-delen-av-bidragsreformen--kvalificering-till-socialforsakringen/"
             }
         ],
         "attachments": [
@@ -6516,8 +6474,8 @@
         "id": "Prop. 2025/26:145",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: En ny ordning för vissa utlänningar som på grund av tillfälliga verkställighetshinder inte kan utvisas",
-                "url": "/pressmeddelanden/2026/02/en-ny-ordning-for-vissa-utlanningar-som-pa-grund-av-tillfalliga-verkstallighetshinder-inte-kan-utvisas/"
+                "name": "Pressmeddelande: En ny ordning för vissa utlänningar som på grund av tillfälliga verkställighetshinder inte kan utvisas (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/en-ny-ordning-for-vissa-utlanningar-som-pa-grund-av-tillfalliga-verkstallighetshinder-inte-kan-utvisas/"
             }
         ],
         "attachments": [
@@ -6528,8 +6486,6 @@
         ],
         "categories": [
             "1249",
-            "2661",
-            "2688",
             "2675"
         ],
         "chains": [
@@ -6553,8 +6509,8 @@
         "id": "Prop. 2025/26:143",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Luftförsvar i fokus för nytt stort stödpaket till Ukraina",
-                "url": "/pressmeddelanden/2026/02/luftforsvar-i-fokus-for-nytt-stort-stodpaket-till-ukraina/"
+                "name": "Pressmeddelande: Luftförsvar i fokus för nytt stort stödpaket till Ukraina (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/luftforsvar-i-fokus-for-nytt-stort-stodpaket-till-ukraina/"
             }
         ],
         "attachments": [
@@ -6591,8 +6547,8 @@
         "id": "Prop. 2025/26:132",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen går vidare med förslag om ungdomsfängelser",
-                "url": "/pressmeddelanden/2026/02/regeringen-gar-vidare-med-forslag-om-ungdomsfangelser/"
+                "name": "Pressmeddelande: Regeringen går vidare med förslag om ungdomsfängelser (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/regeringen-gar-vidare-med-forslag-om-ungdomsfangelser/"
             }
         ],
         "attachments": [
@@ -6606,8 +6562,6 @@
             "1263",
             "1268",
             "2708",
-            "2690",
-            "2688",
             "2710"
         ],
         "chains": [
@@ -6695,8 +6649,8 @@
                 "url": "https://svenskforfattningssamling.se/doc/2023376.html"
             },
             {
-                "name": "Pressmeddelande: Stora lättnader för legala vapenägare och samverkan om aktivitetskrav mellan",
-                "url": "/pressmeddelanden/2026/02/stora-lattnader-for-legala-vapenagare-och-samverkan-om-aktivitetskrav-mellan-polismyndigheten-och-sportskyttarna/"
+                "name": "Pressmeddelande: Stora lättnader för legala vapenägare och samverkan om aktivitetskrav mellan (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/stora-lattnader-for-legala-vapenagare-och-samverkan-om-aktivitetskrav-mellan-polismyndigheten-och-sportskyttarna/"
             }
         ],
         "attachments": [
@@ -6847,8 +6801,8 @@
         "id": "Prop. 2025/26:116",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ny krishanteringsfunktion vid allvarliga störningar i det finansiella systemet",
-                "url": "/pressmeddelanden/2026/02/ny-krishanteringsfunktion-vid-allvarliga-storningar-i-det-finansiella-systemet/"
+                "name": "Pressmeddelande: Ny krishanteringsfunktion vid allvarliga störningar i det finansiella systemet (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/ny-krishanteringsfunktion-vid-allvarliga-storningar-i-det-finansiella-systemet/"
             }
         ],
         "attachments": [
@@ -6882,8 +6836,8 @@
         "id": "Prop. 2025/26:128",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen går vidare med förslag för att stoppa momsbedrägerier",
-                "url": "/pressmeddelanden/2026/02/regeringen-gar-vidare-med-forslag-for-att-stoppa-momsbedragerier/"
+                "name": "Pressmeddelande: Regeringen går vidare med förslag för att stoppa momsbedrägerier (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/regeringen-gar-vidare-med-forslag-for-att-stoppa-momsbedragerier/"
             }
         ],
         "attachments": [
@@ -7023,8 +6977,8 @@
         "id": "Prop. 2025/26:117",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen slopar kravet på anmälan före ansökan om föräldrapenning",
-                "url": "/pressmeddelanden/2026/02/regeringen-slopar-kravet-pa-anmalan-fore-ansokan-om-foraldrapenning/"
+                "name": "Pressmeddelande: Regeringen slopar kravet på anmälan före ansökan om föräldrapenning (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/regeringen-slopar-kravet-pa-anmalan-fore-ansokan-om-foraldrapenning/"
             }
         ],
         "attachments": [
@@ -7120,8 +7074,8 @@
         "id": "Prop. 2025/26:119",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen går vidare med förslag om nya bolåneregler",
-                "url": "/pressmeddelanden/2026/02/regeringen-gar-vidare-med-forslag-om-nya-bolaneregler/"
+                "name": "Pressmeddelande: Regeringen går vidare med förslag om nya bolåneregler (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/regeringen-gar-vidare-med-forslag-om-nya-bolaneregler/"
             }
         ],
         "attachments": [
@@ -7174,8 +7128,8 @@
                 "url": "/rattsliga-dokument/lagradsremiss/2025/12/starkt-sakerhetsskydd-vid-overlatelse-av-fast-egendom/"
             },
             {
-                "name": "Pressmeddelande: Regeringen föreslår tydligare identitetskrav vid lagfart och stärkt säkerhet vid fastighetsöverlåtelser",
-                "url": "/pressmeddelanden/2026/01/regeringen-foreslar-tydligare-identitetskrav-vid-lagfart-och-starkt-sakerhet-vid-fastighetsoverlatelser/"
+                "name": "Pressmeddelande: Regeringen föreslår tydligare identitetskrav vid lagfart och stärkt säkerhet vid fastighetsöverlåtelser (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/regeringen-foreslar-tydligare-identitetskrav-vid-lagfart-och-starkt-sakerhet-vid-fastighetsoverlatelser/"
             }
         ],
         "attachments": [
@@ -7229,8 +7183,8 @@
                 "url": "/rattsliga-dokument/lagradsremiss/2025/12/identitetskrav-vid-lagfart-och-atgarder-mot-kringgaenden-av-bostadsrattslagen/"
             },
             {
-                "name": "Pressmeddelane: Regeringen föreslår tydligare identitetskrav vid lagfart och stärkt säkerhet vid fastighetsöverlåtelser",
-                "url": "/pressmeddelanden/2026/01/regeringen-foreslar-tydligare-identitetskrav-vid-lagfart-och-starkt-sakerhet-vid-fastighetsoverlatelser/"
+                "name": "Pressmeddelane: Regeringen föreslår tydligare identitetskrav vid lagfart och stärkt säkerhet vid fastighetsöverlåtelser (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/regeringen-foreslar-tydligare-identitetskrav-vid-lagfart-och-starkt-sakerhet-vid-fastighetsoverlatelser/"
             }
         ],
         "attachments": [
@@ -7241,9 +7195,7 @@
         ],
         "categories": [
             "1217",
-            "1263",
-            "2690",
-            "2688"
+            "1263"
         ],
         "chains": [
             "180662a1b4a43c34"
@@ -7295,8 +7247,8 @@
         "id": "Prop. 2025/26:107",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen lämnar förslag som ska underlätta kontroll av företags bokföring",
-                "url": "/pressmeddelanden/2026/02/regeringen-lamnar-forslag-som-ska-underlatta-kontroll-av-foretags-bokforing/"
+                "name": "Pressmeddelande: Regeringen lämnar förslag som ska underlätta kontroll av företags bokföring (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/regeringen-lamnar-forslag-som-ska-underlatta-kontroll-av-foretags-bokforing/"
             }
         ],
         "attachments": [
@@ -7443,8 +7395,8 @@
                 "url": "/rattsliga-dokument/proposition/2025/10/prop.-20252634"
             },
             {
-                "name": "Pressmeddelande: Regeringen föreslår en ny tidsobestämd påföljd för att stärka samhällsskyddet mot allvarlig brottslighet",
-                "url": "/pressmeddelanden/2026/01/regeringen-foreslar-en-ny-tidsobestamd-pafoljd-for-att-starka-samhallsskyddet-mot-allvarlig-brottslighet/"
+                "name": "Pressmeddelande: Regeringen föreslår en ny tidsobestämd påföljd för att stärka samhällsskyddet mot allvarlig brottslighet (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/regeringen-foreslar-en-ny-tidsobestamd-pafoljd-for-att-starka-samhallsskyddet-mot-allvarlig-brottslighet/"
             }
         ],
         "attachments": [
@@ -7454,9 +7406,7 @@
             }
         ],
         "categories": [
-            "1263",
-            "2690",
-            "2688"
+            "1263"
         ],
         "chains": [
             "c4475af35826faab"
@@ -7479,8 +7429,8 @@
         "id": "Prop. 2025/26:93",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen lämnar proposition om ett språkkrav inom äldreomsorgen",
-                "url": "/pressmeddelanden/2026/01/regeringen-lamnar-proposition-om-ett-sprakkrav-inom-aldreomsorgen/"
+                "name": "Pressmeddelande: Regeringen lämnar proposition om ett språkkrav inom äldreomsorgen (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/01/regeringen-lamnar-proposition-om-ett-sprakkrav-inom-aldreomsorgen/"
             }
         ],
         "attachments": [
@@ -7563,8 +7513,8 @@
                 "url": "/rattsliga-dokument/lagradsremiss/2025/11/ett-stallforetradarskap-att-lita-pa/"
             },
             {
-                "name": "Pressmeddelande: Tryggare ställföreträdarskap och stärkt självbestämmande för den enskildes bästa",
-                "url": "/pressmeddelanden/2025/12/tryggare-stallforetradarskap-och-starkt-sjalvbestammande-for-den-enskildes-basta/"
+                "name": "Pressmeddelande: Tryggare ställföreträdarskap och stärkt självbestämmande för den enskildes bästa (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2025/12/tryggare-stallforetradarskap-och-starkt-sjalvbestammande-for-den-enskildes-basta/"
             }
         ],
         "attachments": [
@@ -8026,7 +7976,8 @@
             "1012"
         ],
         "chains": [
-            "ba551e74d8c92385"
+            "ba551e74d8c92385",
+            "cac2d29defddbc18"
         ]
     },
     {

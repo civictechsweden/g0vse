@@ -14,8 +14,8 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ny biståndsstrategi ökar fokus på demokratiförsvarare och oberoende journalister",
-                "url": "/pressmeddelanden/2024/02/ny-bistandsstrategi-okar-fokus-pa-demokratiforsvarare-och-oberoende-journalister2/"
+                "name": "Pressmeddelande: Ny biståndsstrategi ökar fokus på demokratiförsvarare och oberoende journalister (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2024/02/ny-bistandsstrategi-okar-fokus-pa-demokratiforsvarare-och-oberoende-journalister2/"
             }
         ],
         "attachments": [
@@ -39,7 +39,6 @@
             "1336"
         ],
         "senders": [
-            "1296",
             "1295"
         ],
         "summary": "(Ny version) Målet för svenskt internationellt bistånd är att skapa förutsättningar för bättre levnadsvillkor för människor som lever i fattigdom och förtryck. Utvecklingssamarbetet utgör samtidigt ett viktigt verktyg för utrikespolitiken och kan bidra till att främja och värna svenska intressen och prioriteringar.",
@@ -56,7 +55,7 @@
         ]
     },
     {
-        "title": "Strategi för Sveriges utvecklingssamarbete med Kuba 2026-2031",
+        "title": "Strategi för Sveriges utvecklingssamarbete med Kuba 2026–2031",
         "url": "/strategier-for-internationellt-bistand/2026/06/strategi-for-sveriges-utvecklingssamarbete-med-kuba-2026-2031/",
         "published": "2026-06-30",
         "updated": null,
@@ -68,23 +67,27 @@
         ],
         "summary": "Målet för svenskt internationellt bistånd är att skapa förutsättningar för bättre levnadsvillkor för människor som lever i fattigdom och förtryck. Utvecklingssamarbetet utgör samtidigt ett viktigt verktyg för utrikespolitiken och kan bidra till att främja och värna svenska intressen och prioriteringar.",
         "id": null,
-        "shortcuts": [],
+        "shortcuts": [
+            {
+                "name": "Strategy for Sweden’s development cooperation with Cuba 2026–2031- extern webbplats,",
+                "url": "https://www.government.se/international-development-cooperation-strategies/2026/09/strategy-for-swedens-development-cooperation-with-cuba-2026-2031/"
+            }
+        ],
         "attachments": [
             {
-                "name": "Strategi för Sveriges utvecklingssamarbete med Kuba 2026-2031 (pdf 158 kB)",
+                "name": "Strategi för Sveriges utvecklingssamarbete med Kuba 2026–2031 (pdf 158 kB)",
                 "url": "/globalassets/regeringen/dokument/utrikesdepartementet/landsstrategier/strategi-for-sveriges-utvecklingssamarbete-med-kuba-2026-2031.pdf"
             }
         ],
         "categories": [
             "1215",
             "1279",
-            "2800",
             "1013",
             "1104"
         ]
     },
     {
-        "title": "Strategi för Sveriges utvecklingssamarbete med Guatemala 2026-2031",
+        "title": "Strategi för Sveriges utvecklingssamarbete med Guatemala 2026–2031",
         "url": "/strategier-for-internationellt-bistand/2026/06/strategi-for-sveriges-utvecklingssamarbete-med-guatemala-2026-2031/",
         "published": "2026-06-30",
         "updated": null,
@@ -96,23 +99,27 @@
         ],
         "summary": "Målet för svenskt internationellt bistånd är att skapa förutsättningar för bättre levnadsvillkor för människor som lever i fattigdom och förtryck. Utvecklingssamarbetet utgör samtidigt ett viktigt verktyg för utrikespolitiken och kan bidra till att främja och värna svenska intressen och prioriteringar.",
         "id": null,
-        "shortcuts": [],
+        "shortcuts": [
+            {
+                "name": "Strategy for Sweden’s development cooperation with Guatemala 2026–2031- extern webbplats,",
+                "url": "https://www.government.se/international-development-cooperation-strategies/2026/09/strategy-for-swedens-development-cooperation-with-guatemala-20262031/"
+            }
+        ],
         "attachments": [
             {
-                "name": "Strategi för Sveriges utvecklingssamarbete med Guatemala 2026-2031 (pdf 165 kB)",
+                "name": "Strategi för Sveriges utvecklingssamarbete med Guatemala 2026–2031 (pdf 165 kB)",
                 "url": "/globalassets/regeringen/dokument/utrikesdepartementet/landsstrategier/strategi-for-sveriges-utvecklingssamarbete-med-guatemala-2026-2031.pdf"
             }
         ],
         "categories": [
             "1215",
             "1279",
-            "2800",
             "1013",
             "1071"
         ]
     },
     {
-        "title": "Strategi för Sveriges utvecklingssamarbete med Colombia 2026-2031",
+        "title": "Strategi för Sveriges utvecklingssamarbete med Colombia 2026–2031",
         "url": "/strategier-for-internationellt-bistand/2026/06/strategi-for-sveriges-utvecklingssamarbete-med-colombia-2026-2031/",
         "published": "2026-06-30",
         "updated": null,
@@ -124,23 +131,27 @@
         ],
         "summary": "Målet för svenskt internationellt bistånd är att skapa förutsättningar för bättre levnadsvillkor för människor som lever i fattigdom och förtryck. Utvecklingssamarbetet utgör samtidigt ett viktigt verktyg för utrikespolitiken och kan bidra till att främja och värna svenska intressen och prioriteringar.",
         "id": null,
-        "shortcuts": [],
+        "shortcuts": [
+            {
+                "name": "Strategy for Sweden’s development cooperation with Colombia 2026–2031- extern webbplats,",
+                "url": "https://www.government.se/international-development-cooperation-strategies/2026/09/strategy-for-swedens-development-cooperation-with-colombia-20262031/"
+            }
+        ],
         "attachments": [
             {
-                "name": "Strategi för Sveriges utvecklingssamarbete med Colombia 2026-2031 (pdf 176 kB)",
+                "name": "Strategi för Sveriges utvecklingssamarbete med Colombia 2026–2031 (pdf 176 kB)",
                 "url": "/globalassets/regeringen/dokument/utrikesdepartementet/landsstrategier/strategi-for-sveriges-utvecklingssamarbete-med-colombia-2026-2031.pdf"
             }
         ],
         "categories": [
             "1215",
             "1279",
-            "2800",
             "1013",
             "1044"
         ]
     },
     {
-        "title": "Strategi för Sveriges utvecklingssamarbete med Bangladesh 2026-2031",
+        "title": "Strategi för Sveriges utvecklingssamarbete med Bangladesh 2026–2031",
         "url": "/strategier-for-internationellt-bistand/2026/06/strategi-for-sveriges-utvecklingssamarbete-med-bangladesh-2026-2031/",
         "published": "2026-06-30",
         "updated": null,
@@ -152,23 +163,27 @@
         ],
         "summary": "Målet för svenskt internationellt bistånd är att skapa förutsättningar för bättre levnadsvillkor för människor som lever i fattigdom och förtryck. Utvecklingssamarbetet utgör samtidigt ett viktigt verktyg för utrikespolitiken och kan bidra till att främja och värna svenska intressen och prioriteringar.",
         "id": null,
-        "shortcuts": [],
+        "shortcuts": [
+            {
+                "name": "Strategy for Sweden’s development cooperation with Bangladesh 2026–2031- extern webbplats,",
+                "url": "https://www.government.se/international-development-cooperation-strategies/2026/09/strategy-for-swedens-development-cooperation-with-bangladesh-20262031/"
+            }
+        ],
         "attachments": [
             {
-                "name": "Strategi för Sveriges utvecklingssamarbete med Bangladesh 2026-2031 (pdf 196 kB)",
+                "name": "Strategi för Sveriges utvecklingssamarbete med Bangladesh 2026–2031 (pdf 196 kB)",
                 "url": "/globalassets/regeringen/dokument/utrikesdepartementet/landsstrategier/strategi-for-sveriges-utvecklingssamarbete-med-bangladesh-2026-2031.pdf"
             }
         ],
         "categories": [
             "1215",
             "1279",
-            "2800",
             "1013",
             "1028"
         ]
     },
     {
-        "title": "Strategi för Sveriges utvecklingssamarbete med Sudan 2026-2031",
+        "title": "Strategi för Sveriges utvecklingssamarbete med Sudan 2026–2031",
         "url": "/strategier-for-internationellt-bistand/2026/06/strategi-for-sveriges-utvecklingssamarbete-med-sudan-2026-2031/",
         "published": "2026-06-30",
         "updated": null,
@@ -183,20 +198,19 @@
         "shortcuts": [],
         "attachments": [
             {
-                "name": "Strategi för Sveriges utvecklingssamarbete med Sudan 2026-2031 (pdf 167 kB)",
+                "name": "Strategi för Sveriges utvecklingssamarbete med Sudan 2026–2031 (pdf 167 kB)",
                 "url": "/globalassets/regeringen/dokument/utrikesdepartementet/landsstrategier/strategi-for-sveriges-utvecklingssamarbete-med-sudan-2026-2031.pdf"
             }
         ],
         "categories": [
             "1215",
             "1279",
-            "2800",
             "1013",
             "1178"
         ]
     },
     {
-        "title": "Strategi för Sveriges utvecklingssamarbete med Rwanda 2026-2031",
+        "title": "Strategi för Sveriges utvecklingssamarbete med Rwanda 2026–2031",
         "url": "/strategier-for-internationellt-bistand/2026/06/strategi-for-sveriges-utvecklingssamarbete-med-rwanda-2026-2031/",
         "published": "2026-06-30",
         "updated": null,
@@ -208,23 +222,27 @@
         ],
         "summary": "Målet för svenskt internationellt bistånd är att skapa förutsättningar för bättre levnadsvillkor för människor som lever i fattigdom och förtryck. Utvecklingssamarbetet utgör samtidigt ett viktigt verktyg för utrikespolitiken och kan bidra till att främja och värna svenska intressen och prioriteringar.",
         "id": null,
-        "shortcuts": [],
+        "shortcuts": [
+            {
+                "name": "Strategy for Sweden’s development cooperation with Rwanda 2026–2031 (in English)- extern webbplats,",
+                "url": "https://www.government.se/international-development-cooperation-strategies/2026/09/strategy-for-swedens-development-cooperation-with-rwanda-20262031/?_t_id=t6DQnKzLhOZFJDoVlcXktw%3d%3d&_t_uuid=Iz-bd_RcTDegtKtrDbLS0g&_t_q=rwanda&_t_tags=siteid:c5a774ab-a6e3-4456-8f59-3bde614ae911,language:en,andquerymatch&_t_hit.id=RKWeb_Features_StandardPage_StandardPage/_a8c60769-dbfb-409d-883f-51865116056e_en&_t_hit.pos=1"
+            }
+        ],
         "attachments": [
             {
-                "name": "Strategi för Sveriges utvecklingssamarbete med Rwanda 2026-2031 (pdf 165 kB)",
+                "name": "Strategi för Sveriges utvecklingssamarbete med Rwanda 2026–2031 (pdf 165 kB)",
                 "url": "/globalassets/regeringen/dokument/utrikesdepartementet/landsstrategier/strategi-for-sveriges-utvecklingssamarbete-med-rwanda-2026-2031.pdf"
             }
         ],
         "categories": [
             "1215",
             "1279",
-            "2800",
             "1013",
             "1156"
         ]
     },
     {
-        "title": "Strategi för Sveriges utvecklingssamarbete med Kenya 2026-2031",
+        "title": "Strategi för Sveriges utvecklingssamarbete med Kenya 2026–2031",
         "url": "/strategier-for-internationellt-bistand/2026/06/strategi-for-sveriges-utvecklingssamarbete-med-kenya-2026-2031/",
         "published": "2026-06-30",
         "updated": null,
@@ -236,23 +254,27 @@
         ],
         "summary": "Målet för svenskt internationellt bistånd är att skapa förutsättningar för bättre levnadsvillkor för människor som lever i fattigdom och förtryck. Utvecklingssamarbetet utgör samtidigt ett viktigt verktyg för utrikespolitiken och kan bidra till att främja och värna svenska intressen och prioriteringar.",
         "id": null,
-        "shortcuts": [],
+        "shortcuts": [
+            {
+                "name": "Strategi för Sveriges utvecklingssamarbete med Kenya 2026–2031 (på engelska, government.se)- extern webbplats,",
+                "url": "https://www.government.se/international-development-cooperation-strategies/2026/11/strategy-for-swedens-development-cooperation-with-kenya-20262031/"
+            }
+        ],
         "attachments": [
             {
-                "name": "Strategi för Sveriges utvecklingssamarbete med Kenya 2026-2031 (pdf 166 kB)",
+                "name": "Strategi för Sveriges utvecklingssamarbete med Kenya 2026–2031 (pdf 166 kB)",
                 "url": "/contentassets/75f1f33000a94dc6aba0519cde57b55a/strategi-for-sveriges-utvecklingssamarbete-med-kenya-2026-2031.pdf"
             }
         ],
         "categories": [
             "1215",
             "1279",
-            "2800",
             "1013",
             "1095"
         ]
     },
     {
-        "title": "Strategi för Sveriges utvecklingssamarbete med Demokratiska republiken Kongo 2026-2031",
+        "title": "Strategi för Sveriges utvecklingssamarbete med Demokratiska republiken Kongo 2026–2031",
         "url": "/strategier-for-internationellt-bistand/2026/06/strategi-for-sveriges-utvecklingssamarbete-med-demokratiska-republiken-kongo-2026-2031/",
         "published": "2026-06-30",
         "updated": null,
@@ -264,23 +286,27 @@
         ],
         "summary": "Målet för svenskt internationellt bistånd är att skapa förutsättningar för bättre levnadsvillkor för människor som lever i fattigdom och förtryck. Utvecklingssamarbetet utgör samtidigt ett viktigt verktyg för utrikespolitiken och kan bidra till att främja och värna svenska intressen och prioriteringar.",
         "id": null,
-        "shortcuts": [],
+        "shortcuts": [
+            {
+                "name": "Strategy for Sweden's development cooperation with the Democratic Republic of the Congo 2026–2031 (in English)- extern webbplats,",
+                "url": "https://www.government.se/international-development-cooperation-strategies/2026/09/strategy-for-swedens-development-cooperation-with-the-democratic-republic-of-the-congo-20262031/?_t_id=t6DQnKzLhOZFJDoVlcXktw%3d%3d&_t_uuid=0y9Zje5VQU23fkcTYqYD4A&_t_q=democratic+republic+of+congo&_t_tags=siteid:c5a774ab-a6e3-4456-8f59-3bde614ae911,language:en,andquerymatch&_t_hit.id=RKWeb_Features_StandardPage_StandardPage/_1087cb4a-d237-4fda-ae94-349760573271_en&_t_hit.pos=1"
+            }
+        ],
         "attachments": [
             {
-                "name": "Strategi för Sveriges utvecklingssamarbete med Demokratiska Republiken Kongo 2026-2031 (pdf 207 kB)",
+                "name": "Strategi för Sveriges utvecklingssamarbete med Demokratiska Republiken Kongo 2026–2031 (pdf 207 kB)",
                 "url": "/globalassets/regeringen/dokument/utrikesdepartementet/landsstrategier/strategi-for-sveriges-utvecklingssamarbete-med-demokratiska-republiken-kongo-2026-2031.pdf"
             }
         ],
         "categories": [
             "1215",
             "1279",
-            "2800",
             "1013",
             "1048"
         ]
     },
     {
-        "title": "Strategi för Sveriges regionala utvecklingssamarbete med Latinamerika och Karibien 2026-2031",
+        "title": "Strategi för Sveriges regionala utvecklingssamarbete med Latinamerika och Karibien 2026–2031",
         "url": "/strategier-for-internationellt-bistand/2026/06/strategi-for-sveriges-regionala-utvecklingssamarbete-med-latinamerika-och-karibien-2026-2031/",
         "published": "2026-06-30",
         "updated": null,
@@ -292,17 +318,21 @@
         ],
         "summary": "Målet för svenskt internationellt bistånd är att skapa förutsättningar för bättre levnadsvillkor för människor som lever i fattigdom och förtryck. Utvecklingssamarbetet utgör samtidigt ett viktigt verktyg för utrikespolitiken och kan bidra till att främja och värna svenska intressen och prioriteringar.",
         "id": null,
-        "shortcuts": [],
+        "shortcuts": [
+            {
+                "name": "Strategy for Sweden’s regional development cooperation with Latin America and the Caribbean 2026-2031- extern webbplats,",
+                "url": "https://www.government.se/international-development-cooperation-strategies/2026/09/strategy-for-swedens-regional-development-cooperation-with-latin-america-and-the-caribbean-2026-2031/"
+            }
+        ],
         "attachments": [
             {
-                "name": "Strategi för Sveriges regionala utvecklingssamarbete med Latinamerika och Karibien 2026-2031 (pdf 206 kB)",
+                "name": "Strategi för Sveriges regionala utvecklingssamarbete med Latinamerika och Karibien 2026–2031 (pdf 206 kB)",
                 "url": "/globalassets/regeringen/dokument/utrikesdepartementet/landsstrategier/strategi-for-sveriges-regionala-utvecklingssamarbete-med-latinamerika-och-karibien-2026-2031.pdf"
             }
         ],
         "categories": [
             "1215",
             "1279",
-            "2800",
             "1013"
         ]
     },
@@ -321,8 +351,8 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Regeringen antar ny biståndsstrategi för Mellanöstern och Nordafrika – fokus på ekonomisk utveckling och att motverka irreguljär migration",
-                "url": "/pressmeddelanden/2024/03/regeringen-antar-ny-bistandsstrategi-for-mellanostern-och-nordafrika--fokus-pa-ekonomisk-utveckling-och-att-motverka-irreguljar-migration/"
+                "name": "Pressmeddelande: Regeringen antar ny biståndsstrategi för Mellanöstern och Nordafrika – fokus på ekonomisk utveckling och att motverka irreguljär migration (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2024/03/regeringen-antar-ny-bistandsstrategi-for-mellanostern-och-nordafrika--fokus-pa-ekonomisk-utveckling-och-att-motverka-irreguljar-migration/"
             }
         ],
         "attachments": [
@@ -354,8 +384,8 @@
         "id": "Diarienummer: UD2026/02649",
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ny strategi för reformsamarbetet med Österuropa, västra Balkan och Turkiet",
-                "url": "/pressmeddelanden/2026/02/ny-strategi-for-reformsamarbetet-med-osteuropa-vastra-balkan-och-turkiet/"
+                "name": "Pressmeddelande: Ny strategi för reformsamarbetet med Österuropa, västra Balkan och Turkiet (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/02/ny-strategi-for-reformsamarbetet-med-osteuropa-vastra-balkan-och-turkiet/"
             },
             {
                 "name": "Strategy for Sweden’s reform cooperation with Eastern Europe, the Western Balkans and Türkiye 2026–2030 (Government.se)- extern webbplats,",
@@ -394,8 +424,12 @@
         "id": null,
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Ny strategi för utvecklingssamarbetet med Somalia",
-                "url": "/pressmeddelanden/2026/04/ny-strategi-for-utvecklingssamarbetet-med-somalia/"
+                "name": "Pressmeddelande: Ny strategi för utvecklingssamarbetet med Somalia (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/04/ny-strategi-for-utvecklingssamarbetet-med-somalia/"
+            },
+            {
+                "name": "Strategi för Sveriges utvecklingssamarbete med Somalia 2026–2028 (på engelska, government.se)- extern webbplats,",
+                "url": "https://www.government.se/international-development-cooperation-strategies/2026/10/strategy-for-swedens-development-cooperation-with-somalia-20262028/?_t_id=t6DQnKzLhOZFJDoVlcXktw%3d%3d&_t_uuid=yJooCZfPTse_W3aSINTW1g&_t_q=somalia&_t_tags=siteid:c5a774ab-a6e3-4456-8f59-3bde614ae911,language:en,andquerymatch&_t_hit.id=RKWeb_Features_StandardPage_StandardPage/_1a2491e4-5348-4010-bde8-86c456690f7d_en&_t_hit.pos=1"
             }
         ],
         "attachments": [

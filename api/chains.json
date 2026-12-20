@@ -3228,6 +3228,16 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/avveckling-av-skatteverkets-id-kortsverksamhet_he01sku11/",
+                                            "title": "Skatteutskottets betänkande 2026/27:SkU11",
+                                            "date": "2027-01-20"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
@@ -7255,6 +7265,9 @@
                                 {
                                     "documents": [
                                         {
+                                            "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/09/sou-202662/"
+                                        },
+                                        {
                                             "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/07/sou-202648/"
                                         }
                                     ],
@@ -7264,6 +7277,9 @@
                                     "documents": [
                                         {
                                             "url": "/remisser/2026/07/remiss-av-sou-202648/"
+                                        },
+                                        {
+                                            "url": "/remisser/2026/10/remiss-av-delbetankandet-preventiva-vistelseforbud/"
                                         }
                                     ],
                                     "type": "2099"
@@ -14613,7 +14629,7 @@
                                     "documents": [
                                         {
                                             "url": "https://eur-lex.europa.eu/legal-content/SV/ALL/?uri=CELEX:52026PC0152",
-                                            "title": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the European Union Space Services Agency and amending Regulation (EU) 2021/696",
+                                            "title": "Förslag till EUROPAPARLAMENTETS OCH RÅDETS FÖRORDNING om Europeiska unionens rymdtjänstbyrå och om ändring av förordning (EU) 2021/696",
                                             "date": "2026-04-07"
                                         }
                                     ]
@@ -14826,6 +14842,15 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/kommuners-och-regioners-grundlaggande-beredskap_he01föu5/",
+                                            "title": "Kommuners och regioners grundläggande beredskap inför kris och krig, 2026/27:FöU5"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
@@ -18724,13 +18749,12 @@
                                     "type": "1331"
                                 },
                                 {
-                                    "type": "2099",
                                     "documents": [
                                         {
-                                            "url": "/remisser/2026/11/remiss-av-betankandet-akademisk-frihet--ansvar-uppdrag-och-starkta-forutsattningar-for-framtiden-sou-202657/",
-                                            "inferred": true
+                                            "url": "/remisser/2026/11/remiss-av-betankandet-akademisk-frihet--ansvar-uppdrag-och-starkta-forutsattningar-for-framtiden-sou-202657/"
                                         }
-                                    ]
+                                    ],
+                                    "type": "2099"
                                 }
                             ]
                         }
@@ -21365,6 +21389,14 @@
                                 {
                                     "documents": [
                                         {
+                                            "url": "/remisser/2025/06/remiss-av-ds-202515-nya-regler-om-aktier-pa-multilaterala-handelsplattformar/"
+                                        }
+                                    ],
+                                    "type": "2099"
+                                },
+                                {
+                                    "documents": [
+                                        {
                                             "url": "/rattsliga-dokument/lagradsremiss/2026/01/nya-regler-om-aktier-pa-mtf-plattformar/"
                                         }
                                     ],
@@ -21377,18 +21409,11 @@
                                         }
                                     ],
                                     "type": "1329"
-                                },
-                                {
-                                    "documents": [
-                                        {
-                                            "url": "/remisser/2025/06/remiss-av-ds-202515-nya-regler-om-aktier-pa-multilaterala-handelsplattformar/"
-                                        }
-                                    ],
-                                    "type": "2099"
                                 }
                             ]
                         }
-                    ]
+                    ],
+                    "ongoing": true
                 }
             ]
         },
@@ -21796,6 +21821,16 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/en-mer-enhetlig-reglering-av-tillsyn-och-kontroll_he01mju4/",
+                                            "title": "Betänkande 2026/27:MJU4 En mer enhetlig reglering av tillsyn och kontroll på miljöbalkens område",
+                                            "date": "2026-11-18"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
@@ -22099,6 +22134,16 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/andring-i-reglerna-om-information-vid_he01cu5/",
+                                            "title": "Civilutskottets betänkande 2026/27:CU5",
+                                            "date": "2027-01-27"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
@@ -23847,6 +23892,42 @@
                 }
             ]
         },
+        "1f7d62e0aa7d5404": {
+            "phases": [
+                {
+                    "name": "Förslag till ny rättsakt inom EU",
+                    "actors": [
+                        {
+                            "name": "EU-kommissionen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://eur-lex.europa.eu/legal-content/SV/ALL/?uri=CELEX:52026PC0980",
+                                            "title": "Förslag till EUROPAPARLAMENTETS OCH RÅDETS FÖRORDNING om digitalisering av samordningen av de sociala trygghetssystemen, om fastställande av en ram för det europeiska socialförsäkringskortet och om ändring av förordningarna (EG) nr 883/2004, (EG) nr 987/2009 och (EU) 2018/1724",
+                                            "date": "2026-09-15"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/faktapromemoria/2026/10/202627fpm6/"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": false
+                }
+            ]
+        },
         "1f909bc5c1a6a4a5": {
             "phases": [
                 {
@@ -24426,6 +24507,16 @@
                                         }
                                     ],
                                     "type": "2099"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/statens-budget-2027-rambeslutet_he01fiu1/",
+                                            "title": "Finansutskottets betänkande 2026/27:FiU1 (Rambeslutet)",
+                                            "date": "2026-12-09"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
@@ -34617,6 +34708,10 @@
                                 {
                                     "documents": [
                                         {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/personalforsorjning-av-det-militara-forsvaret_he01föu2/",
+                                            "title": "Personalförsörjning av det militära försvaret, 2026/27:FöU2"
+                                        },
+                                        {
                                             "url": "https://www.riksdagen.se/sv/webb-tv/video/beslut/beslut-forbattrade-forutsattningar-for-operativt_hdc320260617föu14/",
                                             "title": "Försvarsutskottets betänkande 2025/26:FöU14",
                                             "date": "2026-06-17"
@@ -34627,7 +34722,7 @@
                             ]
                         }
                     ],
-                    "ongoing": true
+                    "ongoing": false
                 }
             ]
         },
@@ -36118,11 +36213,21 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/sarskilda-bestammelser-i-systemet-for_he01sku7/",
+                                            "title": "Skatteutskottets betänkande 2026/27:SkU7",
+                                            "date": "2026-11-25"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
                     ],
-                    "ongoing": true
+                    "ongoing": false
                 }
             ]
         },
@@ -36920,6 +37025,49 @@
                                             "date": "2024-11-27"
                                         }
                                     ]
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
+                },
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/departementsserien-och-promemorior/2025/05/ds-202514/"
+                                        }
+                                    ],
+                                    "type": "1325"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2025/05/remiss-av-promemorian-kompletterande-bestammelser-till-eus-forordning-om-overforing-av-straffrattsliga-forfaranden-ds-202514/"
+                                        }
+                                    ],
+                                    "type": "2099"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/lagradsremiss/2026/05/kompletterande-bestammelser-till-eus-forordning-om-overforing-av-straffrattsliga-forfaranden/"
+                                        }
+                                    ],
+                                    "type": "2085"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/proposition/2026/07/prop.-202526298"
+                                        }
+                                    ],
+                                    "type": "1329"
                                 }
                             ]
                         }
@@ -37820,13 +37968,12 @@
                                     "type": "1331"
                                 },
                                 {
-                                    "type": "2099",
                                     "documents": [
                                         {
-                                            "url": "/remisser/2026/11/remiss-av-starkt-patientsakerhet-och-okad-motstandskraft-sou-202661/",
-                                            "inferred": true
+                                            "url": "/remisser/2026/11/remiss-av-starkt-patientsakerhet-och-okad-motstandskraft-sou-202661/"
                                         }
-                                    ]
+                                    ],
+                                    "type": "2099"
                                 }
                             ]
                         }
@@ -51775,13 +51922,12 @@
                                     "type": "1325"
                                 },
                                 {
-                                    "type": "2099",
                                     "documents": [
                                         {
-                                            "url": "/remisser/2026/03/remiss-av-en-brottsbekampande-verksamhet-hos-forsakringskassan-ds-20264/",
-                                            "inferred": true
+                                            "url": "/remisser/2026/03/remiss-av-en-brottsbekampande-verksamhet-hos-forsakringskassan-ds-20264/"
                                         }
-                                    ]
+                                    ],
+                                    "type": "2099"
                                 }
                             ]
                         }
@@ -56915,11 +57061,21 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/hostandringsbudget-for-2026_he01fiu11/",
+                                            "title": "Finansutskottets betänkande 2026/27:FiU11",
+                                            "date": "2026-12-09"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
                     ],
-                    "ongoing": true
+                    "ongoing": false
                 }
             ]
         },
@@ -57186,11 +57342,21 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/statens-budget-2027-rambeslutet_he01fiu1/",
+                                            "title": "Finansutskottets betänkande 2026/27:FiU1 (Rambeslutet)",
+                                            "date": "2026-12-09"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
                     ],
-                    "ongoing": true
+                    "ongoing": false
                 }
             ]
         },
@@ -59480,11 +59646,20 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/svenskt-bidrag-till-natos-avskrackning-och-forsvar_he01uföu1/",
+                                            "title": "Svenskt bidrag till Natos avskräckning och försvar under 2027, 2026/27:UFöU1"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
                     ],
-                    "ongoing": true
+                    "ongoing": false
                 }
             ]
         },
@@ -67416,18 +67591,6 @@
                     "name": "Förhandling och beslut inom EU",
                     "actors": [
                         {
-                            "name": "Regeringen",
-                            "stages": [
-                                {
-                                    "documents": [
-                                        {
-                                            "url": "/kommenterade-dagordningar/2023/05/kommenterad-dagordning-for-radets-mote-for-rattsliga-och-inrikes-fragor-rif-den-89-juni-2023/"
-                                        }
-                                    ]
-                                }
-                            ]
-                        },
-                        {
                             "name": "EU-beslut",
                             "stages": [
                                 {
@@ -67440,9 +67603,72 @@
                                     ]
                                 }
                             ]
+                        },
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/kommenterade-dagordningar/2023/05/kommenterad-dagordning-for-radets-mote-for-rattsliga-och-inrikes-fragor-rif-den-89-juni-2023/"
+                                        }
+                                    ]
+                                }
+                            ]
                         }
                     ],
                     "ongoing": false
+                },
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/kommittedirektiv/2025/02/dir.-20258"
+                                        }
+                                    ],
+                                    "type": "1327"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/statens-offentliga-utredningar/2025/12/sou-2025119/"
+                                        }
+                                    ],
+                                    "type": "1331"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2025/12/remiss-av-betankandet-sou-2025119/"
+                                        }
+                                    ],
+                                    "type": "2099"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/lagradsremiss/2026/06/ett-nytt-brott-och-andra-atgarder-mot-manniskohandel/"
+                                        }
+                                    ],
+                                    "type": "2085"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/proposition/2026/09/prop.-202526313"
+                                        }
+                                    ],
+                                    "type": "1329"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
                 }
             ]
         },
@@ -73366,6 +73592,52 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/atgarder-mot-manipulation-och-missbruk-av_hd01tu22/",
+                                            "title": "Åtgärder mot manipulation och missbruk av färdskrivare, 2025/26:TU22"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://svenskforfattningssamling.se/doc/20261274.html",
+                                            "title": "Lag (2026:1274) om åtgärder mot manipulation och missbruk av färdskrivare"
+                                        },
+                                        {
+                                            "url": "https://svenskforfattningssamling.se/doc/20261275.html",
+                                            "title": "Lag (2026:1275) om ändring i fordonslagen (2002:574)"
+                                        },
+                                        {
+                                            "url": "https://svenskforfattningssamling.se/doc/20261276.html",
+                                            "title": "Förordning (2026:1276) om ändring i förordningen (1993:185) om arbetsförhållanden vid vissa internationella vägtransporter"
+                                        },
+                                        {
+                                            "url": "https://svenskforfattningssamling.se/doc/20261277.html",
+                                            "title": "Förordning (2026:1277) om ändring i förordningen (1999:1134) om belastningsregister"
+                                        },
+                                        {
+                                            "url": "https://svenskforfattningssamling.se/doc/20261278.html",
+                                            "title": "Förordning (2026:1278) om ändring i förordningen (2004:865) om kör- och vilotider samt färdskrivare, m.m."
+                                        },
+                                        {
+                                            "url": "https://svenskforfattningssamling.se/doc/20261279.html",
+                                            "title": "Förordning (2026:1279) om ändring i förordningen (2005:399) om arbetstid vid visst vägtransportarbete"
+                                        },
+                                        {
+                                            "url": "https://svenskforfattningssamling.se/doc/20261280.html",
+                                            "title": "Förordning (2026:1280) om ändring i vägtrafikdataförordningen (2019:382)"
+                                        },
+                                        {
+                                            "url": "https://svenskforfattningssamling.se/doc/20261378.html",
+                                            "title": "Lag (2026:1378) om ändring i lagen (2016:319) om skydd för geografisk information"
+                                        }
+                                    ],
+                                    "type": "sfs"
                                 }
                             ]
                         }
@@ -74047,11 +74319,21 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/nya-forenklingsregler-och-andra-kompletteringar-i_he01sku8/",
+                                            "title": "Skatteutskottets betänkande 2026/27:SkU8",
+                                            "date": "2026-11-25"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
                     ],
-                    "ongoing": true
+                    "ongoing": false
                 }
             ]
         },
@@ -78504,6 +78786,16 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/andring-i-skatteavtalet-mellan-sverige-och-irland_he01sku19/",
+                                            "title": "Skatteutskottets betänkande 2026/27:SkU19",
+                                            "date": "2027-02-03"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
@@ -85226,17 +85518,6 @@
                                 {
                                     "documents": [
                                         {
-                                            "url": "/remisser/2025/09/remiss-av-kompletterande-promemoria-till-betankandet-livsmedelsberedskap-for-en-ny-tid-sou-20248/"
-                                        },
-                                        {
-                                            "url": "/remisser/2024/02/remiss-av-betankandet-livsmedelsberedskap-for-en-ny-tid-sou-20248/"
-                                        }
-                                    ],
-                                    "type": "2099"
-                                },
-                                {
-                                    "documents": [
-                                        {
                                             "url": "/rattsliga-dokument/statens-offentliga-utredningar/2024/02/sou-20248/"
                                         }
                                     ],
@@ -85249,6 +85530,17 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2025/09/remiss-av-kompletterande-promemoria-till-betankandet-livsmedelsberedskap-for-en-ny-tid-sou-20248/"
+                                        },
+                                        {
+                                            "url": "/remisser/2024/02/remiss-av-betankandet-livsmedelsberedskap-for-en-ny-tid-sou-20248/"
+                                        }
+                                    ],
+                                    "type": "2099"
                                 }
                             ]
                         }
@@ -87081,20 +87373,6 @@
                                 {
                                     "documents": [
                                         {
-                                            "url": "/remisser/2023/06/remiss-av-sou-202310-tandvardens-stod-till-valdsutsatta-patienter/"
-                                        },
-                                        {
-                                            "url": "/remisser/2024/01/remiss-sou-202382/"
-                                        },
-                                        {
-                                            "url": "/remisser/2024/11/remiss-sou-202470-tiotandvard---ett-forstarkt-hogkostnadsskydd-for-tandvard/"
-                                        }
-                                    ],
-                                    "type": "2099"
-                                },
-                                {
-                                    "documents": [
-                                        {
                                             "url": "/rattsliga-dokument/lagradsremiss/2025/05/starkt-kontroll-over-tandvardssektorn/"
                                         }
                                     ],
@@ -87110,6 +87388,20 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2023/06/remiss-av-sou-202310-tandvardens-stod-till-valdsutsatta-patienter/"
+                                        },
+                                        {
+                                            "url": "/remisser/2024/01/remiss-sou-202382/"
+                                        },
+                                        {
+                                            "url": "/remisser/2024/11/remiss-sou-202470-tiotandvard---ett-forstarkt-hogkostnadsskydd-for-tandvard/"
+                                        }
+                                    ],
+                                    "type": "2099"
                                 },
                                 {
                                     "documents": [
@@ -89500,7 +89792,8 @@
                                 }
                             ]
                         }
-                    ]
+                    ],
+                    "ongoing": true
                 }
             ]
         },
@@ -94864,6 +95157,16 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/skattskyldighet-for-samriskforetag-och-deras_he01sku10/",
+                                            "title": "Skatteutskottets betänkande 2026/27:SkU10",
+                                            "date": "2027-01-20"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
@@ -95622,6 +95925,16 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/andring-i-skatteavtalet-mellan-sverige-och-cypern_he01sku18/",
+                                            "title": "Skatteutskottets betänkande 2026/27:SkU18",
+                                            "date": "2027-02-03"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
@@ -98156,11 +98469,21 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/teknisk-oversyn-av-mervardesskattereglerna-vid_he01sku2/",
+                                            "title": "Skatteutskottets betänkande 2026/27:SkU2",
+                                            "date": "2026-11-11"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
                     ],
-                    "ongoing": true
+                    "ongoing": false
                 }
             ]
         },
@@ -106608,6 +106931,47 @@
                 }
             ]
         },
+        "8f7a7a82744c3032": {
+            "phases": [
+                {
+                    "name": "Förslag till ny rättsakt inom EU",
+                    "actors": [
+                        {
+                            "name": "EU-kommissionen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://eur-lex.europa.eu/legal-content/SV/ALL/?uri=CELEX:52026PC0313(01)",
+                                            "title": "Förslag till EUROPAPARLAMENTETS OCH RÅDETS DIREKTIV om en europeisk utredningsorder på det straffrättsliga området och en europeisk distansdeltagandeorder (omarbetning)",
+                                            "date": "2026-10-02"
+                                        },
+                                        {
+                                            "url": "https://eur-lex.europa.eu/legal-content/SV/ALL/?uri=CELEX:52026PC0313",
+                                            "title": "Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL regarding the European Investigation Order in criminal matters and the European Remote Participation Order (recast)",
+                                            "date": "2026-06-23"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/faktapromemoria/2026/08/202526fpm103/"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": false
+                }
+            ]
+        },
         "8f8b1764cb7936d0": {
             "phases": [
                 {
@@ -106695,7 +107059,7 @@
                                 {
                                     "documents": [
                                         {
-                                            "url": "/rattsliga-dokument/proposition/2026/10/prop.-262712"
+                                            "url": "/rattsliga-dokument/proposition/2026/10/prop.-20262712"
                                         }
                                     ],
                                     "type": "1329"
@@ -120897,14 +121261,6 @@
                                 {
                                     "documents": [
                                         {
-                                            "url": "/rattsliga-dokument/kommittedirektiv/2026/02/dir.-20269"
-                                        }
-                                    ],
-                                    "type": "1327"
-                                },
-                                {
-                                    "documents": [
-                                        {
                                             "url": "/rattsliga-dokument/departementsserien-och-promemorior/2025/04/genomforande-av-bestammelser-i-fornybartdirektivet-om-tillstandsforfaranden-for-fornybar-energi/"
                                         }
                                     ],
@@ -120925,6 +121281,14 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/kommittedirektiv/2026/02/dir.-20269"
+                                        }
+                                    ],
+                                    "type": "1327"
                                 }
                             ]
                         }
@@ -123327,7 +123691,8 @@
                                     "documents": [
                                         {
                                             "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/avveckling-av-utbetalningsmyndighetens-system-med_he01fiu7/",
-                                            "title": "Finansutskottets betänkande 2026/27:FiU7"
+                                            "title": "Finansutskottets betänkande 2026/27:FiU7",
+                                            "date": "2026-11-04"
                                         }
                                     ],
                                     "type": "riksdagsbeslut"
@@ -123335,7 +123700,7 @@
                             ]
                         }
                     ],
-                    "ongoing": true
+                    "ongoing": false
                 }
             ]
         },
@@ -125116,6 +125481,34 @@
                         }
                     ],
                     "ongoing": false
+                },
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/departementsserien-och-promemorior/2026/11/starkt-regelverk-om-rostratt-och-valbarhet-vid-val-till-europaparlamentet/"
+                                        }
+                                    ],
+                                    "type": "1325"
+                                },
+                                {
+                                    "type": "2099",
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2026/11/remiss-av-promemorian-starkt-regelverk-om-rostratt-och-valbarhet-vid-val-till-europaparlamentet/",
+                                            "inferred": true
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
                 }
             ]
         },
@@ -130340,6 +130733,26 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/mojligheten-till-tidsbegransade-bygglov-for_ha01cu16/",
+                                            "title": "Möjligheten till tidsbegränsade bygglov för bostäder förlängs, 2022/23:CU16",
+                                            "date": "2023-03-29"
+                                        },
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/ett-nytt-regelverk-for-bygglov_hd01cu2/",
+                                            "title": "Ett nytt regelverk för bygglov, 2025/26:CU2",
+                                            "date": "2025-10-22"
+                                        },
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/nagra-fortydliganden-och-justeringar-i-de-nya_he01cu3/",
+                                            "title": "Några förtydliganden och justeringar i de nya reglerna om bygglov, 2026/27:CU3",
+                                            "date": "2026-11-25"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
@@ -134065,18 +134478,6 @@
                                 {
                                     "documents": [
                                         {
-                                            "url": "/kommenterade-dagordningar/2021/06/kommenterad-dagordning-radet-for-ekonomiska-och-finansiella-fragor-den-18-juni-2021/"
-                                        },
-                                        {
-                                            "url": "/kommenterade-dagordningar/2022/01/kommenterad-dagordning-radet-for-ekonomiska-och-finansiella-fragor-den-18-januari-2022/"
-                                        },
-                                        {
-                                            "url": "/kommenterade-dagordningar/2022/03/kommenterad-dagordning-radet-for-ekonomiska-och-finansiella-fragor-den-5-april-2022/"
-                                        },
-                                        {
-                                            "url": "/kommenterade-dagordningar/2022/03/kommenterad-dagordning-radet-for-ekonomiska-och-finansiella-fragor-den-15-mars-2022/"
-                                        },
-                                        {
                                             "url": "/kommenterade-dagordningar/2026/06/kommenterad-dagordning-radet-for-ekonomiska-och-finansiella-fragor-den-10-juli-2026/"
                                         },
                                         {
@@ -134102,6 +134503,18 @@
                                         },
                                         {
                                             "url": "/kommenterade-dagordningar/2022/04/kommenterad-dagordning-infor-informellt-videomote-med-eus-ekonomi--och-finansministrar-den-3-maj-2022/"
+                                        },
+                                        {
+                                            "url": "/kommenterade-dagordningar/2021/06/kommenterad-dagordning-radet-for-ekonomiska-och-finansiella-fragor-den-18-juni-2021/"
+                                        },
+                                        {
+                                            "url": "/kommenterade-dagordningar/2022/01/kommenterad-dagordning-radet-for-ekonomiska-och-finansiella-fragor-den-18-januari-2022/"
+                                        },
+                                        {
+                                            "url": "/kommenterade-dagordningar/2022/03/kommenterad-dagordning-radet-for-ekonomiska-och-finansiella-fragor-den-5-april-2022/"
+                                        },
+                                        {
+                                            "url": "/kommenterade-dagordningar/2022/03/kommenterad-dagordning-radet-for-ekonomiska-och-finansiella-fragor-den-15-mars-2022/"
                                         },
                                         {
                                             "url": "/kommenterade-dagordningar/2022/11/kommenterad-dagordning-radet-for-ekonomiska-och-finansiella-fragor-den-6-december-2022/"
@@ -137893,11 +138306,21 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/skatteavtal-mellan-sverige-och-nederlanderna_he01sku6/",
+                                            "title": "Skatteutskottets betänkande 2026/27:SkU6",
+                                            "date": "2026-11-25"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
                     ],
-                    "ongoing": true
+                    "ongoing": false
                 }
             ]
         },
@@ -138274,6 +138697,15 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/en-modern-personalforsorjning-av-det-civila_he01föu3/",
+                                            "title": "En modern personalförsörjning av det civila försvaret, 2026/27:FöU3"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
@@ -138410,11 +138842,31 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/stadigvarande-vistelse-en-definition_he01sku4/",
+                                            "title": "Skatteutskottets betänkande 2026/27:SkU4",
+                                            "date": "2026-11-25"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://svenskforfattningssamling.se/doc/20262136.html",
+                                            "title": "Lag (2026:2136) om ändring i inkomstskattelagen (1999:1229)",
+                                            "date": "2026-12-03"
+                                        }
+                                    ],
+                                    "type": "sfs"
                                 }
                             ]
                         }
                     ],
-                    "ongoing": true
+                    "ongoing": false
                 }
             ]
         },
@@ -142535,6 +142987,16 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/en-myndighet-for-redovisning-och-revision_he01nu7/",
+                                            "title": "Näringsutskottets betänkande 2026/27:NU7",
+                                            "date": "2026-12-16"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
@@ -145586,6 +146048,37 @@
                 }
             ]
         },
+        "c311b275523fc4b9": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/departementsserien-och-promemorior/2026/12/genomforande-av-andringar-i-eus-direktiv-om-utredning-av-olyckor-inom-sjotransportsektorn/"
+                                        }
+                                    ],
+                                    "type": "1325"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2026/12/remiss-av-promemorian-genomforande-av-andringar-i-eus-direktiv-om-utredning-av-olyckor-inom-sjotransportsektorn/"
+                                        }
+                                    ],
+                                    "type": "2099"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
+                }
+            ]
+        },
         "c31607ea9f5f91c7": {
             "phases": [
                 {
@@ -146734,6 +147227,17 @@
                                 {
                                     "documents": [
                                         {
+                                            "url": "/remisser/2024/03/remiss-for-sou-202418-delbetankandet-nya-regler-om-cybersakerhet/"
+                                        },
+                                        {
+                                            "url": "/remisser/2024/10/remiss-av-sou-202464-motstandskraft-i-samhallsviktiga-tjanster/"
+                                        }
+                                    ],
+                                    "type": "2099"
+                                },
+                                {
+                                    "documents": [
+                                        {
                                             "url": "/rattsliga-dokument/lagradsremiss/2026/05/en-ny-lag-for-okad-motstandskraft-hos-kritiska-verksamhetsutovare/"
                                         },
                                         {
@@ -146756,26 +147260,20 @@
                                 {
                                     "documents": [
                                         {
-                                            "url": "/remisser/2024/03/remiss-for-sou-202418-delbetankandet-nya-regler-om-cybersakerhet/"
-                                        },
-                                        {
-                                            "url": "/remisser/2024/10/remiss-av-sou-202464-motstandskraft-i-samhallsviktiga-tjanster/"
-                                        }
-                                    ],
-                                    "type": "2099"
-                                },
-                                {
-                                    "documents": [
-                                        {
                                             "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/ett-starkt-skydd-for-natverks-och_hd01föu2/",
                                             "title": "Ett starkt skydd för nätverks- och informationssystem – en ny cybersäkerhetslag, 2025/26:FöU2"
+                                        },
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/en-ny-lag-for-okad-motstandskraft-hos-kritiska_he01föu4/",
+                                            "title": "En ny lag för ökad motståndskraft hos kritiska verksamhetsutövare, 2026/27:FöU4"
                                         }
                                     ],
                                     "type": "riksdagsbeslut"
                                 }
                             ]
                         }
-                    ]
+                    ],
+                    "ongoing": true
                 }
             ]
         },
@@ -151531,6 +152029,52 @@
                         }
                     ],
                     "ongoing": false
+                },
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/departementsserien-och-promemorior/2025/12/publicering-av-domar-med-anledning-av-genomforandet-av-direktivet-om-skydd-for-personer-som-deltar-i-den-offentliga-debatten/"
+                                        },
+                                        {
+                                            "url": "/rattsliga-dokument/departementsserien-och-promemorior/2025/02/ds-20255/"
+                                        }
+                                    ],
+                                    "type": "1325"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2025/02/remiss-av-genomforande-av-direktivet-om-skydd-for-personer-som-deltar-i-den-offentliga-debatten-ds-20255/"
+                                        }
+                                    ],
+                                    "type": "2099"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/lagradsremiss/2025/10/genomforande-av-direktivet-om-skydd-for-personer-som-deltar-i-den-offentliga-debatten-samt-inforande-av-en-ny-tredskodomssanktion/"
+                                        }
+                                    ],
+                                    "type": "2085"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/proposition/2025/12/prop.-20252664"
+                                        }
+                                    ],
+                                    "type": "1329"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
                 },
                 {
                     "name": "Förhandling och beslut inom EU",
@@ -156824,11 +157368,41 @@
                                         }
                                     ],
                                     "type": "riksdagsbeslut"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://svenskforfattningssamling.se/doc/20261358.html",
+                                            "title": "Lag (2026:1358) om statlig e-legitimation och elektronisk identifiering",
+                                            "date": "2026-06-25"
+                                        },
+                                        {
+                                            "url": "https://svenskforfattningssamling.se/doc/20261359.html",
+                                            "title": "Förordning (2026:1359) om statlig e-legitimation och elektronisk identifiering",
+                                            "date": "2026-06-25"
+                                        },
+                                        {
+                                            "url": "https://svenskforfattningssamling.se/doc/20261360.html",
+                                            "title": "Förordning (2026:1360) om ändring i förordningen (2023:709) om auktorisationssystem i fråga om tjänster för elektronisk identifiering och för digital post",
+                                            "date": "2026-06-25"
+                                        },
+                                        {
+                                            "url": "https://svenskforfattningssamling.se/doc/20261361.html",
+                                            "title": "Förordning (2026:1361) om ändring i förordningen (2005:661) om nationellt identitetskort",
+                                            "date": "2026-06-25"
+                                        },
+                                        {
+                                            "url": "https://svenskforfattningssamling.se/doc/20261848.html",
+                                            "title": "Förordning (2026:1848) om ändring i offentlighets- och sekretessförordningen (2009:641)",
+                                            "date": "2026-11-03"
+                                        }
+                                    ],
+                                    "type": "sfs"
                                 }
                             ]
                         }
                     ],
-                    "ongoing": true
+                    "ongoing": false
                 }
             ]
         },
@@ -158890,13 +159464,12 @@
                                     "type": "1331"
                                 },
                                 {
-                                    "type": "2099",
                                     "documents": [
                                         {
-                                            "url": "/remisser/2026/10/remiss-av-sou-202651-fri-att-lara-och-leva--insatser-mot-hedersrelaterat-vald-och-fortryck-i-forskolan-skolan-och-fritidshemmet/",
-                                            "inferred": true
+                                            "url": "/remisser/2026/10/remiss-av-sou-202651-fri-att-lara-och-leva--insatser-mot-hedersrelaterat-vald-och-fortryck-i-forskolan-skolan-och-fritidshemmet/"
                                         }
-                                    ]
+                                    ],
+                                    "type": "2099"
                                 }
                             ]
                         }
@@ -165991,6 +166564,30 @@
                 }
             ]
         },
+        "dd8a41777f14b40b": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/riksrevisionens-rapport-om-forsakringskassans-och_he01sfu5/",
+                                            "title": "Riksrevisionens rapport om Försäkringskassans och Pensionsmyndighetens hantering av ändrade förhållanden på riksdagens webbplats"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
+                }
+            ]
+        },
         "dda55710fab4e135": {
             "phases": [
                 {
@@ -168302,10 +168899,6 @@
                                     "documents": [
                                         {
                                             "url": "/remisser/2024/10/remiss-av-sou-202469-ett-nytt-konsumentkreditdirektiv/"
-                                        },
-                                        {
-                                            "url": "/remisser/2024/10/remiss-av-sou-202469-ett-nytt-konsumentkreditdirektiv/",
-                                            "date": "2025-04-11"
                                         }
                                     ],
                                     "type": "2099"
@@ -170986,8 +171579,7 @@
                                             "url": "/remisser/2025/02/remiss-av-sou-202473-juridiska-personers-forvarv-av-lantbruksegendom-genom-testamente/"
                                         },
                                         {
-                                            "url": "/remisser/2025/09/remiss-av-sou-202582-sysselsattning-och-boende-pa-landsbygden--juridiska-personers-forvarv-av-jordbruksmark-och-en-effektiv-tillampning-av-glesbygdsbestammelserna/",
-                                            "inferred": true
+                                            "url": "/remisser/2025/09/remiss-av-sou-202582-sysselsattning-och-boende-pa-landsbygden--juridiska-personers-forvarv-av-jordbruksmark-och-en-effektiv-tillampning-av-glesbygdsbestammelserna/"
                                         }
                                     ],
                                     "type": "2099"
@@ -171013,6 +171605,21 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/juridiska-personers-forvarv-av-lantbruksegendom_hd01cu9/",
+                                            "title": "Juridiska personers förvärv av lantbruksegendom genom testamente, 2025/26:CU9",
+                                            "date": "2026-03-11"
+                                        },
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/sysselsattning-och-boende-pa-landsbygden_hd01cu23/",
+                                            "title": "Sysselsättning och boende på landsbygden, 2025/26:CU23",
+                                            "date": "2026-04-15"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
@@ -171459,18 +172066,6 @@
                     "name": "Förhandling och beslut inom EU",
                     "actors": [
                         {
-                            "name": "Regeringen",
-                            "stages": [
-                                {
-                                    "documents": [
-                                        {
-                                            "url": "/kommenterade-dagordningar/2023/05/kommenterad-dagordning-for-radets-mote-for-rattsliga-och-inrikes-fragor-rif-den-89-juni-2023/"
-                                        }
-                                    ]
-                                }
-                            ]
-                        },
-                        {
                             "name": "EU-beslut",
                             "stages": [
                                 {
@@ -171479,6 +172074,18 @@
                                             "url": "https://eur-lex.europa.eu/legal-content/SV/ALL/?uri=CELEX:32024L1385",
                                             "title": "Europaparlamentets och rådets direktiv (EU) 2024/1385 av den 14 maj 2024 om bekämpning av våld mot kvinnor och våld i nära relationer",
                                             "date": "2024-05-14"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/kommenterade-dagordningar/2023/05/kommenterad-dagordning-for-radets-mote-for-rattsliga-och-inrikes-fragor-rif-den-89-juni-2023/"
                                         }
                                     ]
                                 }
@@ -171522,7 +172129,8 @@
                                 }
                             ]
                         }
-                    ]
+                    ],
+                    "ongoing": true
                 }
             ]
         },
@@ -174954,11 +175562,10 @@
                                 {
                                     "documents": [
                                         {
-                                            "url": "/remisser/2025/09/remiss-av-betankandet-verktyg-for-en-mer-likvardig-resursfordelning-till-skolan-sou-202572/"
+                                            "url": "/remisser/2026/11/remiss-av-betankandet-verktyg-for-en-mer-likvardig-resursfordelning--forslag-for-gymnasieskolan-och-anpassade-gymnasieskolan-sou-202665/"
                                         },
                                         {
-                                            "url": "/remisser/2026/11/remiss-av-betankandet-verktyg-for-en-mer-likvardig-resursfordelning--forslag-for-gymnasieskolan-och-anpassade-gymnasieskolan-sou-202665/",
-                                            "inferred": true
+                                            "url": "/remisser/2025/09/remiss-av-betankandet-verktyg-for-en-mer-likvardig-resursfordelning-till-skolan-sou-202572/"
                                         }
                                     ],
                                     "type": "2099"
@@ -176653,6 +177260,30 @@
                             ]
                         }
                     ]
+                }
+            ]
+        },
+        "eb60880bd7fbead0": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/regeringens-skrivelse/riksrevisionens-rapport-om-tandvardsstodet_hd03219/",
+                                            "title": "Riksrevisionens rapport om tandvårdsstödet Skr 2025/26:219"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
                 }
             ]
         },
@@ -178553,6 +179184,15 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/en-forandrad-abortlag_he01sou3/",
+                                            "title": "En förändrad abortlag på riksdagens webbplats"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
@@ -180035,7 +180675,8 @@
                                     "documents": [
                                         {
                                             "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/skattetransparenta-vardepappersfonder-for_he01fiu8/",
-                                            "title": "Finansutskottets betänkande 2026/27:FiU8"
+                                            "title": "Finansutskottets betänkande 2026/27:FiU8",
+                                            "date": "2026-11-18"
                                         },
                                         {
                                             "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/en-starkare-fondmarknad_hd01fiu40/",
@@ -180061,7 +180702,7 @@
                             ]
                         }
                     ],
-                    "ongoing": true
+                    "ongoing": false
                 }
             ]
         },
@@ -186076,12 +186717,18 @@
                                     "documents": [
                                         {
                                             "url": "/rattsliga-dokument/departementsserien-och-promemorior/2025/09/en-forbattrad-mojlighet-att-utova-tillsyn-over-att-lagen-om-energideklarationer-foljs/"
+                                        },
+                                        {
+                                            "url": "/rattsliga-dokument/departementsserien-och-promemorior/2025/06/ratt-att-installera-laddpunkt-hemma/"
                                         }
                                     ],
                                     "type": "1325"
                                 },
                                 {
                                     "documents": [
+                                        {
+                                            "url": "/remisser/2025/06/remiss-av-promemorian-ratt-att-installera-laddpunkt-hemma/"
+                                        },
                                         {
                                             "url": "/remisser/2025/09/remiss-av-promemorian-en-forbattrad-mojlighet-att-utova-tillsyn-over-att-lagen-om-energideklarationer-foljs/"
                                         }
@@ -187280,6 +187927,34 @@
                         }
                     ],
                     "ongoing": false
+                },
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/04/sou-202626/"
+                                        }
+                                    ],
+                                    "type": "1331"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2026/08/remiss-av-sou-202626-digitala-verktyg-inom-bolagsratten---genomforande-av-eus-direktiv-om-ytterligare-digitalisering-inom-bolagsratten/",
+                                            "date": "2026-05-15"
+                                        }
+                                    ],
+                                    "type": "2099"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
                 }
             ]
         },
@@ -188833,11 +189508,21 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/forandringar-i-forfarandet-for-kupongskatt_he01sku5/",
+                                            "title": "Skatteutskottets betänkande 2026/27:SkU5",
+                                            "date": "2026-11-25"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
                     ],
-                    "ongoing": true
+                    "ongoing": false
                 }
             ]
         },
@@ -189462,6 +190147,30 @@
                             ]
                         }
                     ]
+                }
+            ]
+        },
+        "fb398b6bedf08a49": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/redovisning-av-fordelning-av-medel-fran-allmanna_he01sou6/",
+                                            "title": "Redovisning av fördelning av medel från Allmänna arvsfonden under budgetåret 2025 på riksdagens webbplats"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
                 }
             ]
         },
@@ -191629,6 +192338,15 @@
                                         }
                                     ],
                                     "type": "1329"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/skarpta-villkor-for-friskolesektorn_hd01ubu30/",
+                                            "title": "Utbildningsutskottets betänkande 2025/26:UbU30"
+                                        }
+                                    ],
+                                    "type": "riksdagsbeslut"
                                 }
                             ]
                         }
@@ -191848,6 +192566,46 @@
                             ]
                         }
                     ]
+                }
+            ]
+        },
+        "fe61cac31392a96e": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/kommittedirektiv/2025/07/dir.-202572"
+                                        }
+                                    ],
+                                    "type": "1327"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/11/sou-202666/"
+                                        }
+                                    ],
+                                    "type": "1331"
+                                },
+                                {
+                                    "type": "2099",
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2026/11/remiss-av-sou-202666-lyssna-pa-barnet/",
+                                            "inferred": true
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
                 }
             ]
         },
@@ -192960,6 +193718,11 @@
                                 {
                                     "documents": [
                                         {
+                                            "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/effektivare-kontrollmojligheter-i-systemen-for-rot_he01sku3/",
+                                            "title": "Skatteutskottets betänkande 2026/27:SkU3",
+                                            "date": "2026-11-11"
+                                        },
+                                        {
                                             "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/uppgifter-som-ska-lamnas-i-samband-med_hc01sfu9/",
                                             "title": "Socialförsäkringsutskottet betänkande 2024/25:SfU9"
                                         }
@@ -192986,7 +193749,7 @@
                             ]
                         }
                     ],
-                    "ongoing": true
+                    "ongoing": false
                 }
             ]
         },

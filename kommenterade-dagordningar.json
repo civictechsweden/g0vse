@@ -11,7 +11,12 @@
             "2425"
         ],
         "id": null,
-        "shortcuts": [],
+        "shortcuts": [
+            {
+                "name": "Förordning om fiskemöjligheter i EU:s vatten i Nordostatlanten och i vissa vatten utanför EU för 2027 och i vissa fall för 2028 och 2029, 2026/27:FPM23",
+                "url": "/faktapromemoria/2026/12/202627fpm23/"
+            }
+        ],
         "attachments": [
             {
                 "name": "Kommenterad dagordning inför jordbruks- och fiskerådet  den 14-15 december 2026 (pdf 172 kB)",
@@ -174,21 +179,13 @@
         "types": [
             "2098"
         ],
-        "senders": [
-            "2609",
-            "2610",
-            "2795",
-            "2616",
-            "2792",
-            "2620",
-            "2784"
-        ],
+        "senders": [],
         "summary": "Kommenterad dagordning för EPSCO-rådets möte den 7–8 december 2026.",
-        "id": null,
+        "id": "Diarienummer: S2026/02318",
         "shortcuts": [],
         "attachments": [
             {
-                "name": "Rådets möte (sysselsättning, socialpolitik, hälso- och sjukvård (pdf 223 kB)",
+                "name": "Rådets möte (sysselsättning, socialpolitik, hälso- och sjukvård (pdf 261 kB)",
                 "url": "/contentassets/dc08945766674814978a40c1babb6c52/radets-mote-sysselsattning-socialpolitik-halso--och-sjukvard.pdf"
             }
         ],
@@ -210,7 +207,6 @@
             "2098"
         ],
         "senders": [
-            "2756",
             "1295"
         ],
         "id": null,
@@ -259,7 +255,6 @@
             "2098"
         ],
         "senders": [
-            "2756",
             "1295"
         ],
         "id": null,
@@ -334,11 +329,6 @@
             "2098"
         ],
         "senders": [
-            "2795",
-            "2616",
-            "2620",
-            "2624",
-            "2791",
             "1288",
             "1292",
             "1294"
@@ -351,7 +341,11 @@
                 "url": "/contentassets/9cb6989a275b49b6bb92c59cd567ecb3/kommenterad-dagordning-eycs-19-20-november-2026.pdf"
             }
         ],
-        "categories": []
+        "categories": [
+            "1218",
+            "1242",
+            "2246"
+        ]
     },
     {
         "title": "Kommenterad dagordning inför rådet för utrikes frågor (FAC) den 16 november 2026",
@@ -362,7 +356,6 @@
             "2098"
         ],
         "senders": [
-            "2621",
             "1295"
         ],
         "id": null,
@@ -387,7 +380,6 @@
             "2098"
         ],
         "senders": [
-            "2754",
             "1293"
         ],
         "id": null,
@@ -411,8 +403,6 @@
             "2098"
         ],
         "senders": [
-            "2611",
-            "2754",
             "1293"
         ],
         "id": null,
@@ -437,7 +427,6 @@
             "2098"
         ],
         "senders": [
-            "2627",
             "1286"
         ],
         "id": null,
@@ -554,9 +543,6 @@
             "2098"
         ],
         "senders": [
-            "2610",
-            "2792",
-            "2784",
             "1284",
             "1292"
         ],
@@ -588,7 +574,6 @@
             "2098"
         ],
         "senders": [
-            "2754",
             "1293"
         ],
         "id": null,
@@ -637,7 +622,6 @@
             "2098"
         ],
         "senders": [
-            "2621",
             "1295"
         ],
         "id": null,
@@ -703,7 +687,6 @@
             "2098"
         ],
         "senders": [
-            "2626",
             "2425"
         ],
         "id": null,
@@ -755,8 +738,6 @@
             "2098"
         ],
         "senders": [
-            "2615",
-            "2618",
             "1287"
         ],
         "id": "Diarienummer: Ju2026/02040",
@@ -783,7 +764,6 @@
             "2098"
         ],
         "senders": [
-            "2627",
             "1286"
         ],
         "id": null,
@@ -809,7 +789,6 @@
             "2098"
         ],
         "senders": [
-            "2754",
             "1293"
         ],
         "id": null,
@@ -836,7 +815,6 @@
             "2098"
         ],
         "senders": [
-            "2621",
             "1295"
         ],
         "id": null,
@@ -934,9 +912,6 @@
             "2098"
         ],
         "senders": [
-            "2609",
-            "2792",
-            "2784",
             "1284",
             "1292"
         ],
@@ -1044,7 +1019,6 @@
             "2098"
         ],
         "senders": [
-            "2754",
             "1293"
         ],
         "id": null,
@@ -1057,9 +1031,7 @@
         ],
         "categories": [
             "1238",
-            "2691",
             "2734",
-            "2695",
             "1012"
         ]
     },
@@ -1098,7 +1070,6 @@
             "2098"
         ],
         "senders": [
-            "2621",
             "1295"
         ],
         "id": null,
@@ -1123,14 +1094,13 @@
             "2098"
         ],
         "senders": [
-            "2614",
             "1285"
         ],
         "id": null,
         "shortcuts": [
             {
-                "name": "Pressmeddelande: Civilminister Erik Slottner reser till Luxemburg för högnivåmöten om digitalisering",
-                "url": "/pressmeddelanden/2026/06/civilminister-erik-slottner-reser-till-luxemburg-for-hognivamoten-om-digitalisering/"
+                "name": "Pressmeddelande: Civilminister Erik Slottner reser till Luxemburg för högnivåmöten om digitalisering (arkiverad)",
+                "url": "https://arkiv.regeringen.se/pressmeddelanden/2026/06/civilminister-erik-slottner-reser-till-luxemburg-for-hognivamoten-om-digitalisering/"
             }
         ],
         "attachments": [
@@ -1144,7 +1114,6 @@
             "2282",
             "1240",
             "2781",
-            "2790",
             "2211",
             "1012"
         ]
@@ -1204,8 +1173,6 @@
             "2098"
         ],
         "senders": [
-            "2615",
-            "2618",
             "1287"
         ],
         "id": "Diarienummer: Ju2026/01137",
@@ -1278,7 +1245,6 @@
             "2098"
         ],
         "senders": [
-            "2754",
             "1293"
         ],
         "id": null,
@@ -1303,7 +1269,6 @@
             "2098"
         ],
         "senders": [
-            "2626",
             "2425"
         ],
         "id": null,
@@ -1328,7 +1293,6 @@
             "2098"
         ],
         "senders": [
-            "2756",
             "1295"
         ],
         "id": null,
@@ -1354,7 +1318,6 @@
             "2098"
         ],
         "senders": [
-            "2627",
             "1286"
         ],
         "id": null,
@@ -1405,7 +1368,6 @@
             "2098"
         ],
         "senders": [
-            "2613",
             "1285"
         ],
         "summary": "På ekonomiska och finansiella rådets möte den 5 maj 2026 finns följande punkter på dagordningen.",
@@ -1551,7 +1513,6 @@
             "2098"
         ],
         "senders": [
-            "2754",
             "1293"
         ],
         "id": null,
@@ -1626,12 +1587,6 @@
             "2098"
         ],
         "senders": [
-            "2609",
-            "2610",
-            "2792",
-            "2620",
-            "2784",
-            "2791",
             "1284",
             "1292"
         ],
@@ -1689,8 +1644,6 @@
             "2098"
         ],
         "senders": [
-            "2615",
-            "2618",
             "1287"
         ],
         "id": "Diarienummer: Ju2026/00264",
@@ -1761,7 +1714,6 @@
             "2098"
         ],
         "senders": [
-            "2754",
             "1293"
         ],
         "id": null,
@@ -1813,7 +1765,6 @@
             "2098"
         ],
         "senders": [
-            "2626",
             "2425"
         ],
         "id": null,
@@ -1838,7 +1789,6 @@
             "2098"
         ],
         "senders": [
-            "2613",
             "1285"
         ],
         "summary": "På ekonomiska och finansiella rådets möte den 17 februari 2026 finns följande punkter på dagordningen.",
@@ -1882,7 +1832,6 @@
             "2098"
         ],
         "senders": [
-            "2627",
             "1286"
         ],
         "id": null,
@@ -1921,7 +1870,6 @@
         "categories": [
             "1219",
             "2211",
-            "2696",
             "1012"
         ]
     },

@@ -1,8 +1,8 @@
-# Utmönstring av permanent uppehållstillstånd och anpassning av svensk rätt till EU:s migrations-och asylpakt
+# Utmönstring av permanent uppehållstillstånd och anpassning av svensk rätt till EU:s migrations- och asylpakt
 
 Regeringen genomför ett paradigmskifte inom svensk migrationspolitik. Målet är att minska den asylrelaterade invandringen till hållbara nivåer för att skapa bättre förutsättningar för integration och för att minska utanförskapet. Ett viktigt led i det arbetet är att anpassa det svenska regelverket för beviljande av internationellt skydd och asylförfarandet till EU:s rättsliga miniminivå. I propositionen föreslår regeringen därför att möjligheten för vissa utlänningar att beviljas permanent uppehållstillstånd ska utmönstras ur utlänningslagen (2005:716).
 
-Propositionen innehåller även förslag om anpassning av svensk rätt till EU:s migrations-och asylpakt. Förslagen innebär bland annat följande:
+Propositionen innehåller även förslag om anpassning av svensk rätt till EU:s migrations- och asylpakt. Förslagen innebär bland annat följande:
 
 * Terminologin och systematiken för det svenska asylförfarandet ändras.
 * Det så kallade gränsförfarandet för asyl tillämpas i fler situationer än de som är obligatoriska enligt EU-rätten.
