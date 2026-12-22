@@ -12352,6 +12352,14 @@
                                         }
                                     ],
                                     "type": "2099"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/proposition/2026/12/prop.-20262734"
+                                        }
+                                    ],
+                                    "type": "1329"
                                 }
                             ]
                         }
@@ -22326,6 +22334,9 @@
                             "stages": [
                                 {
                                     "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/kommittedirektiv/2026/12/dir.-2026127"
+                                        },
                                         {
                                             "url": "/rattsliga-dokument/kommittedirektiv/2025/02/dir.-2024121"
                                         },
@@ -176248,6 +176259,14 @@
                                         }
                                     ],
                                     "type": "2099"
+                                },
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/lagradsremiss/2026/12/skarpta-regler-for-renare-luft/"
+                                        }
+                                    ],
+                                    "type": "2085"
                                 }
                             ]
                         }

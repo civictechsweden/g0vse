@@ -1,5 +1,48 @@
 [
     {
+        "title": "Vägen till självkörande fordon - introduktion",
+        "url": "/rattsliga-dokument/statens-offentliga-utredningar/2018/03/vagen-till-sjalvkorande-fordon---introduktion/",
+        "published": "2018-03-07",
+        "updated": "2026-12-21",
+        "types": [
+            "1324",
+            "1331"
+        ],
+        "senders": [
+            "1291"
+        ],
+        "summary": "Transportsektorn blir allt mer uppkopplad, digitaliserad och automatiserad. Den tekniska utvecklingen av fordon med automatiska körsystem som tar över en allt större del av förarens uppgifter är i snabbt framåtskridande, liksom utvecklingen av affärsmodeller och tjänster där automatiserade fordon ingår som en del. Både det svenska och det internationella regelverket på transportområdet har huvudsakligen\ntillkommit under en tid då all körning av fordon skedde manuellt. De är därför inte avsedda för eller anpassade till högt eller fullt automatiserad körning.",
+        "id": "SOU 2018:16",
+        "shortcuts": [
+            {
+                "name": "Självkörande fordon på väg",
+                "url": "/rattsliga-dokument/kommittedirektiv/2015/11/dir.-2015114"
+            },
+            {
+                "name": "Vägen till självkörande fordon– försöksverksamhet",
+                "url": "/rattsliga-dokument/statens-offentliga-utredningar/2016/03/sou-201628/"
+            }
+        ],
+        "attachments": [
+            {
+                "name": "SOU 2018:16 Del1 (pdf 5 MB)",
+                "url": "/contentassets/0fc1ef6f51794961b20c0c9a965164f6/sou-2018_16_del1_webb.pdf"
+            },
+            {
+                "name": "SOU 2018:16 del 2 (pdf 8 MB)",
+                "url": "/contentassets/0fc1ef6f51794961b20c0c9a965164f6/sou-201816-del-2.pdf"
+            }
+        ],
+        "categories": [
+            "1238",
+            "2282",
+            "1274"
+        ],
+        "chains": [
+            "b6b64531ba8df4b4"
+        ]
+    },
+    {
         "title": "Bakom fasaden – fler åtgärder mot att företag används för brott",
         "url": "/rattsliga-dokument/statens-offentliga-utredningar/2026/12/sou-202673/",
         "published": "2026-12-18",
@@ -36187,49 +36230,6 @@
         ],
         "chains": [
             "16a9477893006d88"
-        ]
-    },
-    {
-        "title": "Vägen till självkörande fordon - introduktion",
-        "url": "/rattsliga-dokument/statens-offentliga-utredningar/2018/03/vagen-till-sjalvkorande-fordon---introduktion/",
-        "published": "2018-03-07",
-        "updated": null,
-        "types": [
-            "1324",
-            "1331"
-        ],
-        "senders": [
-            "1291"
-        ],
-        "summary": "Transportsektorn blir allt mer uppkopplad, digitaliserad och automatiserad. Den tekniska utvecklingen av fordon med automatiska körsystem som tar över en allt större del av förarens uppgifter är i snabbt framåtskridande, liksom utvecklingen av affärsmodeller och tjänster där automatiserade fordon ingår som en del. Både det svenska och det internationella regelverket på transportområdet har huvudsakligen\ntillkommit under en tid då all körning av fordon skedde manuellt. De är därför inte avsedda för eller anpassade till högt eller fullt automatiserad körning.",
-        "id": "SOU 2018:16",
-        "shortcuts": [
-            {
-                "name": "Självkörande fordon på väg",
-                "url": "/rattsliga-dokument/kommittedirektiv/2015/11/dir.-2015114"
-            },
-            {
-                "name": "Vägen till självkörande fordon– försöksverksamhet",
-                "url": "/rattsliga-dokument/statens-offentliga-utredningar/2016/03/sou-201628/"
-            }
-        ],
-        "attachments": [
-            {
-                "name": "SOU 2018:16 Del1 (pdf 5 MB)",
-                "url": "/contentassets/0fc1ef6f51794961b20c0c9a965164f6/sou-2018_16_del1_webb.pdf"
-            },
-            {
-                "name": "SOU 2018:16 Del2 (pdf 8 MB)",
-                "url": "/contentassets/0fc1ef6f51794961b20c0c9a965164f6/sou-2018_16_del2_webb.pdf"
-            }
-        ],
-        "categories": [
-            "1238",
-            "2282",
-            "1274"
-        ],
-        "chains": [
-            "b6b64531ba8df4b4"
         ]
     },
     {

@@ -1,0 +1,13 @@
+# Regeringen förlänger Fossilfritt Sverige med sex månader
+
+– Fossilfritt Sverige gör ett fantastiskt arbete. Deras arbete med branschvisa färdplaner är världsunikt och är viktigt för Sveriges fortsatta klimatarbete. Fossilfritt Sverige har varit en motor i ett värdefullt samspel mellan staten och näringslivet för att fasa ut fossila bränslen och råvaror. Nu påbörjar vi nästa steg i detta arbete, säger miljö- och klimatminster Emma Ytterell.
+
+Regeringen arbetar för en stark klimatpolitik som påtagligt minskar utsläppen, skapar jobb och minskar vår sårbarhet mot omvärlden. Fossilfritt Sverige är en viktig motor i klimatomställningen, inte minst för näringslivet. Takten för att nå fossilfrihet behöver öka, inte minska. Därför förlängs initiativet Fossilfritt Sverige med sex månader.
+
+Fossilfritt Sverige får därmed möjlighet att vara med och utveckla arbetet mot fossilfrihet vidare, samt återrapportera på alla sina befintliga uppdrag. De ska med sina lärdomar och erfarenheter vara regeringen behjälpliga i arbetet med översyn och hur vi bäst accelererar arbetet mot fossilfrihet framöver. Förlängningen av uppdraget är i linje med överenskommelsen mellan partierna om att den gröna omställningen är betydelsefull för att stärka Sveriges långsiktiga konkurrenskraft, skapa fler jobb, minska Sveriges sårbarhet mot omvärlden och driva ekonomisk tillväxt.
+
+– Fossilfritt Sverige gör ett fantastiskt arbete. Deras arbete med branschvisa färdplaner är världsunikt och är viktigt för Sveriges fortsatta klimatarbete. Fossilfritt Sverige har varit en motor i ett värdefullt samspel mellan staten och näringslivet för att fasa ut fossila bränslen och råvaror. Nu påbörjar vi nästa steg i detta arbete, säger miljö- och klimatminster Emma Ytterell.
+
+Regeringen arbetar för en stark klimatpolitik som påtagligt minskar utsläppen, skapar jobb och minskar vår sårbarhet mot omvärlden. Fossilfritt Sverige är en viktig motor i klimatomställningen, inte minst för näringslivet. Takten för att nå fossilfrihet behöver öka, inte minska. Därför förlängs initiativet Fossilfritt Sverige med sex månader.
+
+Fossilfritt Sverige får därmed möjlighet att vara med och utveckla arbetet mot fossilfrihet vidare, samt återrapportera på alla sina befintliga uppdrag. De ska med sina lärdomar och erfarenheter vara regeringen behjälpliga i arbetet med översyn och hur vi bäst accelererar arbetet mot fossilfrihet framöver. Förlängningen av uppdraget är i linje med överenskommelsen mellan partierna om att den gröna omställningen är betydelsefull för att stärka Sveriges långsiktiga konkurrenskraft, skapa fler jobb, minska Sveriges sårbarhet mot omvärlden och driva ekonomisk tillväxt.
