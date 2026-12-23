@@ -75579,6 +75579,29 @@
                 }
             ]
         },
+        "6652a8eeb57c249c": {
+            "phases": [
+                {
+                    "name": "Lagstiftning i Sverige",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/rattsliga-dokument/departementsserien-och-promemorior/2026/12/mervardesskatt-pa-parkeringsplatser-i-anslutning-till-bostader--atgarder-for-att-neutralisera-mervardesskattekostnaden/"
+                                        }
+                                    ],
+                                    "type": "1325"
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": true
+                }
+            ]
+        },
         "666e8b93fd0d200f": {
             "phases": [
                 {
@@ -118385,6 +118408,28 @@
                             ]
                         }
                     ]
+                }
+            ]
+        },
+        "9db8a39f9bee4ece": {
+            "phases": [
+                {
+                    "name": "Förslag till ny rättsakt inom EU",
+                    "actors": [
+                        {
+                            "name": "Regeringen",
+                            "stages": [
+                                {
+                                    "documents": [
+                                        {
+                                            "url": "/faktapromemoria/2026/12/202627fpm32/"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "ongoing": false
                 }
             ]
         },
