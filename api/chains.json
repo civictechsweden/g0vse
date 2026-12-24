@@ -62263,6 +62263,15 @@
                                     "type": "1325"
                                 },
                                 {
+                                    "type": "2099",
+                                    "documents": [
+                                        {
+                                            "url": "/remisser/2026/12/remiss-av-promemoria-en-anpassning-av-bestammelserna-om-kontroll-av-ekologisk-produktion-till-eus-nya-forordning-om-ekologisk-produktion-och-markning-av-ekologiska-produkter/",
+                                            "inferred": true
+                                        }
+                                    ]
+                                },
+                                {
                                     "documents": [
                                         {
                                             "url": "/rattsliga-dokument/lagradsremiss/2021/03/andrade-regler-for-kontroll-av-ekologisk-produktion/"
@@ -123691,6 +123700,10 @@
                                     "documents": [
                                         {
                                             "url": "/remisser/2023/07/remiss-av-ds-202323-uppdrag-att-mojliggora-battre-tillgang-till-halso--och-sjukvard-i-hela-landet-genom-framjande-av-etablering-i-glesbygd/",
+                                            "inferred": true
+                                        },
+                                        {
+                                            "url": "/remisser/2026/12/remiss-ds-202623-battre-uppfoljning-av-barns-och-ungas-halsa/",
                                             "inferred": true
                                         }
                                     ]
