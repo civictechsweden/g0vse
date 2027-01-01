@@ -242,12 +242,6 @@ Regeringsärendenummer: III:3 · Diarienummer: S2025/ · Ansvarig chefstjänstem
 
 ### Utbildningsdepartementet
 
-#### Föredragande statsråd: **Parisa Liljestrand**
-
-##### Förordnande i styrelsen för Stiftelsen Svenska Institutet i Rom
-
-Regeringsärendenummer: II:1 · Diarienummer: U2026/ · Ansvarig chefstjänsteman: Karin Erlingsson · Utbildningsdepartementet
-
 #### Föredragande statsråd: **Lotta Edholm**
 
 ##### Begäran att få ta del av handling
@@ -257,6 +251,12 @@ Regeringsärendenummer: II:2 · Diarienummer: U2026/00097 · Ansvarig chefstjän
 ##### Riksdagsskrivelse 2024/25:184 med överlämnande av utbildningsutskottets betänkande Sveriges tillträde till konventionen om upprättande av Square Kilometre Array Observatory (bet. 2024/25:UbU16)
 
 Regeringsärendenummer: II:3 · Diarienummer: U2025/01227 · Ansvarig chefstjänsteman: Angela Öst · Utbildningsdepartementet
+
+#### Föredragande statsråd: **Parisa Liljestrand**
+
+##### Förordnande i styrelsen för Stiftelsen Svenska Institutet i Rom
+
+Regeringsärendenummer: II:1 · Diarienummer: U2026/ · Ansvarig chefstjänsteman: Karin Erlingsson · Utbildningsdepartementet
 
 ### Utrikesdepartementet
 
